@@ -1,0 +1,92 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:25:04.017742-05:00",
+ "prev_close": {
+  "SOXL": 36.57,
+  "SOXS": 52.94,
+  "NVDA": 150.49,
+  "AMD": 424.54,
+  "TSM": 353.34,
+  "QQQ": 650.99
+ },
+ "premarket": {
+  "SOXL": 38.67,
+  "SOXS": 50.2511,
+  "NVDA": 147.3991,
+  "AMD": 432.3,
+  "TSM": 364.8,
+  "QQQ": 654.8
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 5.742411812961445,
+   "SOXS": -5.079146203248952
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXL 프리장 +5.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -2.0538906239617294,
+  "AMD": 1.8278607433928507,
+  "TSM": 3.243335031414518,
+  "QQQ": 0.5852624464277367
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 20.4,
+  "prev_move": 12.13,
+  "gap_abs": 5.74,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-11-30T13:01:53Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Corsair Gaming and NVIDIA Collaborate on Enterprise XR and AI Infrastructure",
+   "summary": "Corsair Gaming and NVIDIA have announced a partnership focused on developing enterprise-grade extended reality (XR) and artificial intelligence (AI) infrastructure.",
+   "url": "https://www.marketscreener.com/news/corsair-gaming-nvidia-team-up-on-enterprise-xr-and-ai-infrastructure-ce7851dedf89f32c"
+  },
+  {
+   "time": "2026-11-30T12:31:18Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane",
+   "summary": "AMD Ventures has joined a $140 million funding round for UK-based quantum error correction startup Riverlane, which reached a $1.2 billion valuation.",
+   "url": "https://www.moomoo.com/news/post/1006134000/nvidia-and-amd-join-forces-to-back-uk-quantum-computing"
+  },
+  {
+   "time": "2026-11-30T12:31:17Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Morgan Stanley Adds Broadcom to High-Conviction Buy List",
+   "summary": "Morgan Stanley analyst Mike Wilson has added Broadcom (AVGO) to the firm's list of high-conviction stocks to buy, citing the potential for quality names to reach new highs.",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson"
+  },
+  {
+   "time": "2026-11-30T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Scheduled to Testify Before Senate Banking Committee",
+   "summary": "NVIDIA CEO Jensen Huang is scheduled to appear before the U.S. Senate Banking Committee on December 3, 2026.",
+   "url": "https://www.moomoo.com/th/news/post/1006127780/nvidia-hearings-payroll-data-what-to-watch-this-week-wsj"
+  },
+  {
+   "time": "2026-11-30T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Sereact, MS Direct, and BESTSECRET Launch NVIDIA-Powered Robotics for Fashion Returns",
+   "summary": "Sereact, MS Direct, and BESTSECRET have initiated live operations for an AI-powered dual-arm robotics program for fashion returns using NVIDIA technology.",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411665/0/en/sereact-ms-direct-and-bestsecret-start-live-operations-of-nvidia-powered-dual-arm-returns-handling-program-for-fashion.html"
+  }
+ ]
+}
