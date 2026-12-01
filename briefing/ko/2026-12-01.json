@@ -1,0 +1,18 @@
+{
+ "opinion": {
+  "lean": "SOXL",
+  "text": "SOXL 프리장 +6.6% 갭에 엔비디아·TSMC 美 5천억 달러 AI 인프라 확대 발표가 겹쳐 SOXL 쪽으로 기웁니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 변동폭 16%, 전일 +10% 급등으로 기준치(27%) 유지. 호재 뉴스 집중은 되돌림 여지."
+ },
+ "headlines": {
+  "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project": "퀘스트코프 마이닝·리버사이드 리소시스, 라 우니온 프로젝트 2B단계 시추 착수",
+  "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives": "엔비디아, 미국 내 제조 확대 및 신규 인력 교육 프로그램 발표",
+  "HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors": "HPE, 인텔 제온 6 기반 무중단 시스템 출시",
+  "TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion": "TSMC, 엔비디아와 함께 5천억 달러 규모 美 AI 인프라 확대 참여",
+  "NVIDIA Announces New Infrastructure and Software for AI Agents": "엔비디아, AI 에이전트용 신규 인프라·소프트웨어 발표",
+  "NVIDIA Launches Space Computing Platform with SpaceX": "엔비디아, 스페이스X와 우주 컴퓨팅 플랫폼 출시"
+ }
+}
