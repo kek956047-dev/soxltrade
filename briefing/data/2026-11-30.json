@@ -1,0 +1,213 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T20:10:06.042763-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 36.57,
+   "open": 39.03,
+   "high": 41.405,
+   "low": 38.34,
+   "close": 39.5823,
+   "change_pct": 8.237079573420836,
+   "open_gap_pct": 6.726825266611969,
+   "afterhours_last": 40.1,
+   "afterhours_pct": 1.3079078274885525
+  },
+  "SOXS": {
+   "prev_close": 52.94,
+   "open": 49.73,
+   "high": 50.74,
+   "low": 46.3,
+   "close": 48.895,
+   "change_pct": -7.640725349452204,
+   "open_gap_pct": -6.063468077068379,
+   "afterhours_last": 48.2224,
+   "afterhours_pct": -1.3756007771755896
+  },
+  "NVDA": {
+   "prev_close": 150.49,
+   "open": 147.32,
+   "high": 153.467,
+   "low": 146.875,
+   "close": 152.45,
+   "change_pct": 1.3024121204066486,
+   "open_gap_pct": -2.1064522559638643,
+   "afterhours_last": 152.2,
+   "afterhours_pct": -0.16398819285011745
+  },
+  "AMD": {
+   "prev_close": 424.54,
+   "open": 434.7,
+   "high": 437.32,
+   "low": 426.47,
+   "close": 427.13,
+   "change_pct": 0.6100720780138458,
+   "open_gap_pct": 2.393178499081361,
+   "afterhours_last": 429.99,
+   "afterhours_pct": 0.669585372134951
+  },
+  "AVGO": {
+   "prev_close": 312.34,
+   "open": 323.66,
+   "high": 329.815,
+   "low": 318.8032,
+   "close": 324.08,
+   "change_pct": 3.758724466927066,
+   "open_gap_pct": 3.6242556188768704,
+   "afterhours_last": 326.65,
+   "afterhours_pct": 0.7930140705998401
+  },
+  "MU": {
+   "prev_close": 646.95,
+   "open": 674.745,
+   "high": 703.4982,
+   "low": 669.84,
+   "close": 690.34,
+   "change_pct": 6.7068552438364515,
+   "open_gap_pct": 4.2963134709019135,
+   "afterhours_last": 695.47,
+   "afterhours_pct": 0.7431120896949306
+  },
+  "TSM": {
+   "prev_close": 353.34,
+   "open": 365.98,
+   "high": 369.69,
+   "low": 362.8,
+   "close": 365.03,
+   "change_pct": 3.3084281428652274,
+   "open_gap_pct": 3.577290994509541,
+   "afterhours_last": 367.0,
+   "afterhours_pct": 0.5396816699997364
+  },
+  "SOXX": {
+   "prev_close": 134.07,
+   "open": 137.15,
+   "high": 139.99,
+   "low": 136.26,
+   "close": 137.83,
+   "change_pct": 2.8045051092712825,
+   "open_gap_pct": 2.297307376743496,
+   "afterhours_last": 138.3,
+   "afterhours_pct": 0.3409997823405675
+  },
+  "QQQ": {
+   "prev_close": 650.99,
+   "open": 655.79,
+   "high": 661.76,
+   "low": 653.39,
+   "close": 658.03,
+   "change_pct": 1.0814298222706853,
+   "open_gap_pct": 0.7373385151845602,
+   "afterhours_last": 658.64,
+   "afterhours_pct": 0.0927009406866075
+  },
+  "SPY": {
+   "prev_close": 728.32,
+   "open": 731.85,
+   "high": 735.74,
+   "low": 728.83,
+   "close": 732.12,
+   "change_pct": 0.521748681898071,
+   "open_gap_pct": 0.484677065026351,
+   "afterhours_last": 733.64,
+   "afterhours_pct": 0.2076162377752322
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-11-30T19:01:29Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Morgan Stanley Names Broadcom as Top Semiconductor Pick",
+   "summary": "Morgan Stanley analyst Joseph Moore has designated Broadcom (AVGO) as his top pick in the semiconductor sector, replacing NVIDIA.",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113044/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot"
+  },
+  {
+   "time": "2026-11-30T19:01:22Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Announces Massive AI Infrastructure Buildout in Israel",
+   "summary": "NVIDIA is collaborating with partners to deploy over 200,000 GPUs across new AI factories in Israel, with infrastructure coming online in phases through 2030.",
+   "url": "https://www.moomoo.com/news/post/1006162635/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout"
+  },
+  {
+   "time": "2026-11-30T16:31:14Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Reports Transactions Under Share Buyback Program",
+   "summary": "ASML Holding N.V. disclosed its latest share repurchase transactions conducted between November 23 and November 27, 2026.",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411858/0/en/asml-reports-transactions-under-its-current-share-buyback-program.html"
+  },
+  {
+   "time": "2026-11-30T16:01:31Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Serve Robotics Expands Collaboration with NVIDIA",
+   "summary": "Serve Robotics has announced an expansion of its work with NVIDIA, focusing on autonomous vehicle connectivity and closed-loop simulation testing for robotics.",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411879/0/en/serve-robotics-advances-physical-ai-services-with-nvidia.html"
+  },
+  {
+   "time": "2026-11-30T14:31:21Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Expands National Security and Export Control Compliance Programs",
+   "summary": "NVIDIA has announced an expansion of its national security and export control compliance programs to strengthen oversight of its technology deployment and sales.",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html"
+  },
+  {
+   "time": "2026-11-30T13:01:53Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Corsair Gaming and NVIDIA Collaborate on Enterprise XR and AI Infrastructure",
+   "summary": "Corsair Gaming and NVIDIA have announced a partnership focused on developing enterprise-grade extended reality (XR) and artificial intelligence (AI) infrastructure.",
+   "url": "https://www.marketscreener.com/news/corsair-gaming-nvidia-team-up-on-enterprise-xr-and-ai-infrastructure-ce7851dedf89f32c"
+  },
+  {
+   "time": "2026-11-30T12:31:18Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane",
+   "summary": "AMD Ventures has joined a $140 million funding round for UK-based quantum error correction startup Riverlane, which reached a $1.2 billion valuation.",
+   "url": "https://www.moomoo.com/news/post/1006134000/nvidia-and-amd-join-forces-to-back-uk-quantum-computing"
+  },
+  {
+   "time": "2026-11-30T12:31:17Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Morgan Stanley Adds Broadcom to High-Conviction Buy List",
+   "summary": "Morgan Stanley analyst Mike Wilson has added Broadcom (AVGO) to the firm's list of high-conviction stocks to buy, citing the potential for quality names to reach new highs.",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson"
+  },
+  {
+   "time": "2026-11-30T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Scheduled to Testify Before Senate Banking Committee",
+   "summary": "NVIDIA CEO Jensen Huang is scheduled to appear before the U.S. Senate Banking Committee on December 3, 2026.",
+   "url": "https://www.moomoo.com/th/news/post/1006127780/nvidia-hearings-payroll-data-what-to-watch-this-week-wsj"
+  },
+  {
+   "time": "2026-11-30T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Sereact, MS Direct, and BESTSECRET Launch NVIDIA-Powered Robotics for Fashion Returns",
+   "summary": "Sereact, MS Direct, and BESTSECRET have initiated live operations for an AI-powered dual-arm robotics program for fashion returns using NVIDIA technology.",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411665/0/en/sereact-ms-direct-and-bestsecret-start-live-operations-of-nvidia-powered-dual-arm-returns-handling-program-for-fashion.html"
+  }
+ ]
+}
