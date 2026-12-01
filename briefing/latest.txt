@@ -1,21 +1,25 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-11-30, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-01, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 38.67 (prior close 36.57), +5.7%
-SOXS: 50.2511 (prior close 52.94), -5.1%
-Other premarket moves: NVDA -2.1%, AMD +1.8%, TSM +3.2%, QQQ +0.6%
-Rule-based call: SOXL - SOXL 프리장 +5.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 20.4%, prior-day SOXL move 12.13%, gap 5.74%)
+SOXL: 42.21 (prior close 39.6), +6.6%
+SOXS: 45.72 (prior close 48.93), -6.6%
+Other premarket moves: NVDA +3.4%, AMD +2.6%, TSM +2.1%, QQQ +0.5%
+Rule-based call: SOXL - SOXL 프리장 +6.6% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
+-6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 15.96%, prior-day SOXL move 10.24%, gap 6.59%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-11-30 13:01 UTC | NVDA | Corsair Gaming and NVIDIA Collaborate on Enterprise XR and AI Infrastructure
-  Corsair Gaming and NVIDIA have announced a partnership focused on developing enterprise-grade extended reality (XR) and artificial intelligence (AI) infrastructure.
-- 2026-11-30 12:31 UTC | AMD | AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane
-  AMD Ventures has joined a $140 million funding round for UK-based quantum error correction startup Riverlane, which reached a $1.2 billion valuation.
-- 2026-11-30 12:31 UTC | AVGO | Morgan Stanley Adds Broadcom to High-Conviction Buy List
-  Morgan Stanley analyst Mike Wilson has added Broadcom (AVGO) to the firm's list of high-conviction stocks to buy, citing the potential for quality names to reach new highs.
-- 2026-11-30 11:31 UTC | NVDA | NVIDIA CEO Jensen Huang Scheduled to Testify Before Senate Banking Committee
-  NVIDIA CEO Jensen Huang is scheduled to appear before the U.S. Senate Banking Committee on December 3, 2026.
-- 2026-11-30 11:31 UTC | NVDA | Sereact, MS Direct, and BESTSECRET Launch NVIDIA-Powered Robotics for Fashion Returns
-  Sereact, MS Direct, and BESTSECRET have initiated live operations for an AI-powered dual-arm robotics program for fashion returns using NVIDIA technology.
+- 2026-12-01 14:04 UTC | QQQ | Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project
+  Questcorp Mining Inc. and partner Riverside Resources have initiated Phase 2B drilling at the Luis Hill area of the La Union Project in Sonora, Mexico.
+- 2026-12-01 12:31 UTC | NVDA | NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives
+  NVIDIA is working with supply chain partners to expand U.S. production of computing systems and components while launching new workforce training programs.
+- 2026-12-01 12:31 UTC | INTC | HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors
+  Hewlett Packard Enterprise (HPE) has introduced three new fault-tolerant systems, the Nonstop Compute T40 X6, T50 X6, and T90 X6, which utilize Intel Xeon 6 processors to support mission-critical infrastructure.
+- 2026-12-01 12:01 UTC | TSM | TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion
+  TSMC is partnering with NVIDIA and other industry leaders to support a massive $500 billion initiative aimed at expanding AI infrastructure, semiconductor manufacturing, and advanced packaging in the United States.
+- 2026-12-01 11:31 UTC | NVDA | NVIDIA Announces New Infrastructure and Software for AI Agents
+  NVIDIA unveiled new infrastructure and software, including the Groq 3 LPX platform and Vera RTX PRO Server, to enhance the performance and governance of AI agents.
+- 2026-12-01 11:31 UTC | NVDA | NVIDIA Launches Space Computing Platform with SpaceX
+  NVIDIA announced the NVIDIA Space Computing platform, featuring Kyber Galaxy AI infrastructure designed for orbital data centers in partnership with SpaceX.
+- 2026-12-01 11:31 UTC | NVDA | NVIDIA Unveils Nemotron 4 Open Model Family
+  NVIDIA announced the upcoming Nemotron 4 open model family, featuring the high-efficiency Nemotron 4 Super model, set to debut in early 2027.

@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T09:25:03.655554-05:00",
+ "prev_close": {
+  "SOXL": 39.6,
+  "SOXS": 48.93,
+  "NVDA": 152.55,
+  "AMD": 427.78,
+  "TSM": 365.37,
+  "QQQ": 658.15
+ },
+ "premarket": {
+  "SOXL": 42.21,
+  "SOXS": 45.72,
+  "NVDA": 157.8,
+  "AMD": 439.0,
+  "TSM": 372.95,
+  "QQQ": 661.2
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 6.590909090909092,
+   "SOXS": -6.560392397302273
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXL 프리장 +6.6% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": 3.4414945919370776,
+  "AMD": 2.6228435176960163,
+  "TSM": 2.0746093001614785,
+  "QQQ": 0.46342019296514714
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 15.96,
+  "prev_move": 10.24,
+  "gap_abs": 6.59,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-01T14:04:55Z",
+   "symbols": [
+    "QQQ"
+   ],
+   "headline": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project",
+   "summary": "Questcorp Mining Inc. and partner Riverside Resources have initiated Phase 2B drilling at the Luis Hill area of the La Union Project in Sonora, Mexico.",
+   "url": "https://juniorminingstocks.org/drilling-updates/"
+  },
+  {
+   "time": "2026-12-01T12:31:32Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+   "summary": "NVIDIA is working with supply chain partners to expand U.S. production of computing systems and components while launching new workforce training programs.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html"
+  },
+  {
+   "time": "2026-12-01T12:31:30Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors",
+   "summary": "Hewlett Packard Enterprise (HPE) has introduced three new fault-tolerant systems, the Nonstop Compute T40 X6, T50 X6, and T90 X6, which utilize Intel Xeon 6 processors to support mission-critical infrastructure.",
+   "url": "https://www.varindia.com/news/hpe-announces-mission-critical-systems-with-analytics-and-enhanced-data-protection"
+  },
+  {
+   "time": "2026-12-01T12:01:18Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion",
+   "summary": "TSMC is partnering with NVIDIA and other industry leaders to support a massive $500 billion initiative aimed at expanding AI infrastructure, semiconductor manufacturing, and advanced packaging in the United States.",
+   "url": "https://www.moomoo.com/news/flash/1006263225/nvidia-partners-plan-to-produce-up-to-500-billion-in"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+   "summary": "NVIDIA unveiled new infrastructure and software, including the Groq 3 LPX platform and Vera RTX PRO Server, to enhance the performance and governance of AI agents.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+   "summary": "NVIDIA announced the NVIDIA Space Computing platform, featuring Kyber Galaxy AI infrastructure designed for orbital data centers in partnership with SpaceX.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Unveils Nemotron 4 Open Model Family",
+   "summary": "NVIDIA announced the upcoming Nemotron 4 open model family, featuring the high-efficiency Nemotron 4 Super model, set to debut in early 2027.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+  }
+ ]
+}
