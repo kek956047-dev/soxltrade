@@ -1,0 +1,10 @@
+{
+ "opinion": {"lean": "SOXS", "text": "SOXS 프리장 +7.0% 갭에 엔비디아 중국 칩 밀수 DOJ 소환 헤드라인이 겹쳐 SOXS 매수 쪽으로 기웁니다."},
+ "stop_risk": {"level": "높음", "text": "5일 평균 변동폭 16.6%·전일 15.4% 급변에 DOJ 헤드라인 번복 가능성이 겹쳐 기준선(27%) 유지."},
+ "headlines": {
+  "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe": "엔비디아 임직원, 美 법무부 칩 밀수 수사 관련 소환장 받아",
+  "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI": "SEW.AI·엔비디아, 버티컬 에이전틱 AI 전략적 파트너십 발표",
+  "AMD and HPE Expand AI Infrastructure Collaboration": "AMD·HPE, AI 인프라 협력 확대",
+  "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research": "엔비디아, 에너지·로보틱스·양자 연구용 산업별 AI 플랫폼 확대"
+ }
+}
