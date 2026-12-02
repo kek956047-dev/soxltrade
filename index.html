@@ -251,6 +251,13 @@
     <div class="table-scroll" id="flip-table" style="margin-top:12px"></div>
   </section>
 
+  <section class="card" id="eod-card">
+    <h2>장 마감 매도 시각 비교</h2>
+    <p class="card-sub">2026-12-03부터 장 마감 매도를 15:58 → 15:45(ET)로 옮겼습니다. 연 계좌가 15:45에 실제로 판 주식을 같은 수량으로 ① 15:58에 팔았다면 ② 15:43→15:45가 하락일 때만 15:45, 아니면 15:58에 팔았다면 얼마였을지 매일 기록합니다. 플러스면 그 방식이 실제(15:45)보다 나았다는 뜻입니다.</p>
+    <div id="eod-summary"></div>
+    <div class="table-scroll" id="eod-table" style="margin-top:12px"></div>
+  </section>
+
   <section class="card">
     <h2>한투 3계좌 누적 수익률 비교</h2>
     <p class="card-sub">계좌당 기준금액 대비 누적 수익률 (%) — 2026-11-16부터 200만→400만원 인상, 그 이전 날짜는 200만원 기준으로 계산</p>
@@ -375,6 +382,31 @@ function buildFlips() {
       <td><span class="reason-chip">${FLIP_REASON[r.reason] || r.reason || ''}</span></td></tr>`).join('');
   document.getElementById('flip-table').innerHTML = `<table class="daily-table"><thead><tr>
     <th>날짜</th><th>계좌</th><th>종목</th><th>수량</th><th>매수가</th><th>매도가</th><th>수익률</th><th>손익</th><th>정리 사유</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function buildEodCompare() {
+  const rows = (DATA.eod_compare || []).filter(r => r.diff_1558_krw !== '' && r.diff_1558_krw != null);
+  const summary = document.getElementById('eod-summary');
+  if (!rows.length) { summary.innerHTML = '<p class="card-sub">아직 기록이 없습니다. 15:45 매도가 시작된 날부터 쌓입니다.</p>'; document.getElementById('eod-table').style.display = 'none'; return; }
+  const sum = k => rows.reduce((x, r) => x + Number(r[k] || 0), 0);
+  const s58 = sum('diff_1558_krw'), sCond = sum('diff_cond_krw');
+  const better = (v) => v > 0 ? '실제(15:45)보다 나음' : v < 0 ? '실제(15:45)가 나음' : '같음';
+  const falling = rows.filter(r => r.falling === 'True').length;
+  summary.innerHTML = `
+    <div class="tiles tiles-4">
+      <div class="tile"><div class="label">기록한 날</div><div class="value">${rows.length}일</div><div class="sub">15:43→15:45 하락 ${falling}일</div></div>
+      <div class="tile"><div class="label">① 15:58에 팔았다면 (누적)</div><div class="value" style="color:${s58 >= 0 ? 'var(--good-text)' : 'var(--neg)'}">${s58 > 0 ? '+' : ''}${fmtKRW(s58)}</div><div class="sub">${better(s58)}</div></div>
+      <div class="tile"><div class="label">② 하락 시만 15:45 (누적)</div><div class="value" style="color:${sCond >= 0 ? 'var(--good-text)' : 'var(--neg)'}">${sCond > 0 ? '+' : ''}${fmtKRW(sCond)}</div><div class="sub">${better(sCond)}</div></div>
+      <div class="tile"><div class="label">15:45~16:00 손절</div><div class="value">${rows.filter(r => r.early_stop).length}회</div><div class="sub">15:58 방식이면 못 했을 손절</div></div>
+    </div>`;
+  const cell = v => v === '' || v == null ? '–' : Number(v).toFixed(2);
+  const krw = v => v === '' || v == null ? '–' : `<span class="trade-pct ${Number(v) >= 0 ? 'pos' : 'neg'}">${Number(v) > 0 ? '+' : ''}${fmtKRW(Number(v))}</span>`;
+  document.getElementById('eod-table').innerHTML = `<table class="daily-table"><thead><tr>
+    <th>날짜</th><th>종목</th><th>수량</th><th>15:43</th><th>15:44</th><th>15:45</th><th>실제 매도가</th><th>15:58</th><th>하락?</th><th>① 15:58이었다면</th><th>② 하락 시만</th><th>15:45~16:00 손절</th></tr></thead><tbody>
+    ${rows.slice().reverse().map(r => `<tr><td>${fmtDateWithWeekday(r.date)}</td><td>${r.symbol}</td><td>${r.quantity}</td>
+      <td>${cell(r.p1543)}</td><td>${cell(r.p1544)}</td><td>${cell(r.p1545)}</td><td>${cell(r.actual_price)}</td><td>${cell(r.p1558)}</td>
+      <td>${r.falling === 'True' ? '하락' : r.falling === 'False' ? '-' : '?'}</td><td>${krw(r.diff_1558_krw)}</td><td>${krw(r.diff_cond_krw)}</td><td>${r.early_stop || ''}</td></tr>`).join('')}
+    </tbody></table>`;
 }
 
 function buildTiles() {
@@ -711,6 +743,7 @@ async function init() {
   DATA.total = { label: '총계', currency: 'KRW', series: computeTotalSeries() };
   buildTiles();
   buildFlips();
+  buildEodCompare();
   buildLegend();
   buildCompareChart();
   buildLsChart();
