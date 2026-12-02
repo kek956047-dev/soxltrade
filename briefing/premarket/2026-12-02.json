@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T09:25:03.536989-05:00",
+ "prev_close": {
+  "SOXL": 45.67,
+  "SOXS": 41.48,
+  "NVDA": 156.67,
+  "AMD": 463.7,
+  "TSM": 378.32,
+  "QQQ": 670.01
+ },
+ "premarket": {
+  "SOXL": 42.46,
+  "SOXS": 44.4,
+  "NVDA": 154.22,
+  "AMD": 451.4,
+  "TSM": 372.06,
+  "QQQ": 666.04
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -7.028684037661481,
+   "SOXS": 7.039537126325945
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +7.0% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -1.5637965149677635,
+  "AMD": -2.652577097261166,
+  "TSM": -1.6546838655106755,
+  "QQQ": -0.5925284697243405
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 16.55,
+  "prev_move": 15.39,
+  "gap_abs": 7.04,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-02T11:32:17Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+   "summary": "NVIDIA officials have been subpoenaed by the US Department of Justice to provide testimony regarding potential criminal investigations into the smuggling of sensitive chips to China.",
+   "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21"
+  },
+  {
+   "time": "2026-12-02T11:32:17Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
+   "summary": "SEW.AI and NVIDIA have entered into a strategic partnership to develop and deploy Vertical Agentic AI solutions tailored for the energy and water industries.",
+   "url": "https://natlawreview.com/press-releases/sewai-and-nvidia-enter-strategic-partnership-accelerate-vertical-agentic-ai"
+  },
+  {
+   "time": "2026-12-02T11:31:30Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
+   "summary": "AMD and Hewlett Packard Enterprise (HPE) have announced an expanded partnership to deliver rack-scale AI infrastructure, including the new AMD Helios and Helion Agentic AI racks and servers powered by 6th Gen AMD EPYC processors.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html"
+  },
+  {
+   "time": "2026-12-01T21:31:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
+   "summary": "NVIDIA announced new platforms and software to drive productivity in energy management, robotics, and quantum computing.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html"
+  }
+ ]
+}
