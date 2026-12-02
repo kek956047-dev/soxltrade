@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T20:10:05.181891-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 39.6,
+   "open": 42.25,
+   "high": 46.395,
+   "low": 41.2208,
+   "close": 45.675,
+   "change_pct": 15.340909090909083,
+   "open_gap_pct": 6.691919191919182,
+   "afterhours_last": 44.76,
+   "afterhours_pct": -2.0032840722495893
+  },
+  "SOXS": {
+   "prev_close": 48.93,
+   "open": 45.69,
+   "high": 46.91,
+   "low": 40.5586,
+   "close": 41.45,
+   "change_pct": -15.287144900878802,
+   "open_gap_pct": -6.621704475781732,
+   "afterhours_last": 42.2799,
+   "afterhours_pct": 2.002171290711696
+  },
+  "NVDA": {
+   "prev_close": 152.55,
+   "open": 157.035,
+   "high": 159.98,
+   "low": 155.5701,
+   "close": 156.635,
+   "change_pct": 2.6778105539167374,
+   "open_gap_pct": 2.94001966568338,
+   "afterhours_last": 156.8991,
+   "afterhours_pct": 0.1686085485364197
+  },
+  "AMD": {
+   "prev_close": 427.78,
+   "open": 438.97,
+   "high": 467.6599,
+   "low": 434.68,
+   "close": 463.79,
+   "change_pct": 8.417878348683905,
+   "open_gap_pct": 2.6158305671139415,
+   "afterhours_last": 460.3,
+   "afterhours_pct": -0.7524957416071953
+  },
+  "AVGO": {
+   "prev_close": 324.3,
+   "open": 332.5,
+   "high": 346.06,
+   "low": 330.0,
+   "close": 342.35,
+   "change_pct": 5.565834104224487,
+   "open_gap_pct": 2.5285229725562797,
+   "afterhours_last": 340.0,
+   "afterhours_pct": -0.6864320140207436
+  },
+  "MU": {
+   "prev_close": 690.46,
+   "open": 707.65,
+   "high": 738.3,
+   "low": 686.64,
+   "close": 732.0,
+   "change_pct": 6.016279002404179,
+   "open_gap_pct": 2.489644584769568,
+   "afterhours_last": 729.4,
+   "afterhours_pct": -0.3551912568306004
+  },
+  "TSM": {
+   "prev_close": 365.37,
+   "open": 371.355,
+   "high": 379.24,
+   "low": 367.9,
+   "close": 378.09,
+   "change_pct": 3.481402413991286,
+   "open_gap_pct": 1.6380655226209129,
+   "afterhours_last": 376.8,
+   "afterhours_pct": -0.3411886058874769
+  },
+  "SOXX": {
+   "prev_close": 137.91,
+   "open": 140.965,
+   "high": 145.72,
+   "low": 139.72,
+   "close": 144.86,
+   "change_pct": 5.039518526575315,
+   "open_gap_pct": 2.215212819955048,
+   "afterhours_last": 143.6384,
+   "afterhours_pct": -0.843296976391017
+  },
+  "QQQ": {
+   "prev_close": 658.15,
+   "open": 661.35,
+   "high": 671.01,
+   "low": 659.5,
+   "close": 670.005,
+   "change_pct": 1.8012611106890564,
+   "open_gap_pct": 0.48621134999620175,
+   "afterhours_last": 669.11,
+   "afterhours_pct": -0.13358109267841423
+  },
+  "SPY": {
+   "prev_close": 732.92,
+   "open": 735.58,
+   "high": 740.24,
+   "low": 733.44,
+   "close": 739.13,
+   "change_pct": 0.8472957485128108,
+   "open_gap_pct": 0.36293183430662346,
+   "afterhours_last": 738.48,
+   "afterhours_pct": -0.08794122820071637
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-01T21:31:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
+   "summary": "NVIDIA announced new platforms and software to drive productivity in energy management, robotics, and quantum computing.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html"
+  },
+  {
+   "time": "2026-12-01T20:01:34Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements",
+   "summary": "At the UBS Global Technology and AI Conference, Micron CEO Sanjay Mehrotra stated that memory supply is expected to remain tight through 2028 and confirmed the signing of additional long-term customer supply agreements.",
+   "url": "https://www.marketscreener.com/news/micron-ceo-still-sees-memory-crunch-lasting-through-2028-ce7851dfd18af527"
+  },
+  {
+   "time": "2026-12-01T19:01:36Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet",
+   "summary": "Alphabet's Waymo has entered into a multiyear strategic partnership to use AMD's embedded computing technologies for its autonomous driving platform.",
+   "url": "https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet"
+  },
+  {
+   "time": "2026-12-01T16:01:20Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "GIGAIPC Launches New Industrial Computing Solutions Powered by Intel Core Ultra Series 3",
+   "summary": "GIGAIPC Co., Ltd. has introduced a new line of industrial and embedded computing products utilizing Intel's latest Core Ultra Series 3 processors.",
+   "url": "https://www.prnewswire.com/news-releases/gigaipc-introduces-new-industrial-computing-products-powered-by-intel-core-ultra-series-3-processors-302953906.html"
+  },
+  {
+   "time": "2026-12-01T14:04:55Z",
+   "symbols": [
+    "QQQ"
+   ],
+   "headline": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project",
+   "summary": "Questcorp Mining Inc. and partner Riverside Resources have initiated Phase 2B drilling at the Luis Hill area of the La Union Project in Sonora, Mexico.",
+   "url": "https://juniorminingstocks.org/drilling-updates/"
+  },
+  {
+   "time": "2026-12-01T12:31:32Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+   "summary": "NVIDIA is working with supply chain partners to expand U.S. production of computing systems and components while launching new workforce training programs.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html"
+  },
+  {
+   "time": "2026-12-01T12:31:30Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors",
+   "summary": "Hewlett Packard Enterprise (HPE) has introduced three new fault-tolerant systems, the Nonstop Compute T40 X6, T50 X6, and T90 X6, which utilize Intel Xeon 6 processors to support mission-critical infrastructure.",
+   "url": "https://www.varindia.com/news/hpe-announces-mission-critical-systems-with-analytics-and-enhanced-data-protection"
+  },
+  {
+   "time": "2026-12-01T12:01:18Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion",
+   "summary": "TSMC is partnering with NVIDIA and other industry leaders to support a massive $500 billion initiative aimed at expanding AI infrastructure, semiconductor manufacturing, and advanced packaging in the United States.",
+   "url": "https://www.moomoo.com/news/flash/1006263225/nvidia-partners-plan-to-produce-up-to-500-billion-in"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+   "summary": "NVIDIA unveiled new infrastructure and software, including the Groq 3 LPX platform and Vera RTX PRO Server, to enhance the performance and governance of AI agents.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+   "summary": "NVIDIA announced the NVIDIA Space Computing platform, featuring Kyber Galaxy AI infrastructure designed for orbital data centers in partnership with SpaceX.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html"
+  },
+  {
+   "time": "2026-12-01T11:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Unveils Nemotron 4 Open Model Family",
+   "summary": "NVIDIA announced the upcoming Nemotron 4 open model family, featuring the high-efficiency Nemotron 4 Super model, set to debut in early 2027.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+  }
+ ]
+}
