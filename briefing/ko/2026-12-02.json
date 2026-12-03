@@ -1,10 +1,26 @@
 {
- "opinion": {"lean": "SOXS", "text": "SOXS 프리장 +7.0% 갭에 엔비디아 중국 칩 밀수 DOJ 소환 헤드라인이 겹쳐 SOXS 매수 쪽으로 기웁니다."},
- "stop_risk": {"level": "높음", "text": "5일 평균 변동폭 16.6%·전일 15.4% 급변에 DOJ 헤드라인 번복 가능성이 겹쳐 기준선(27%) 유지."},
+ "opinion": {
+  "lean": "SOXS",
+  "text": "SOXS 프리장 +7.0% 갭에 엔비디아 중국 칩 밀수 DOJ 소환 헤드라인이 겹쳐 SOXS 매수 쪽으로 기웁니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "5일 평균 변동폭 16.6%·전일 15.4% 급변에 DOJ 헤드라인 번복 가능성이 겹쳐 기준선(27%) 유지."
+ },
  "headlines": {
   "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe": "엔비디아 임직원, 美 법무부 칩 밀수 수사 관련 소환장 받아",
   "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI": "SEW.AI·엔비디아, 버티컬 에이전틱 AI 전략적 파트너십 발표",
   "AMD and HPE Expand AI Infrastructure Collaboration": "AMD·HPE, AI 인프라 협력 확대",
-  "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research": "엔비디아, 에너지·로보틱스·양자 연구용 산업별 AI 플랫폼 확대"
+  "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research": "엔비디아, 에너지·로보틱스·양자 연구용 산업별 AI 플랫폼 확대",
+  "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing": "인텔, 테슬라와 맞춤형 AI 칩 제조 예비 협의",
+  "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports": "엔비디아 경영진, AI 칩 수출 관련 美 의회 증언",
+  "Mizuho Lowers Broadcom Price Target to $475": "미즈호, 브로드컴 목표주가 475달러로 하향",
+  "Oppenheimer Projects Upside for Broadcom Ahead of Earnings": "오펜하이머, 실적 앞둔 브로드컴 상승 여력 전망",
+  "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference": "젠슨 황, 엔비디아 GTC 콘퍼런스에 깜짝 등장",
+  "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety": "ALICE, 엔비디아와 협력해 프런티어 안전성 공개 평가 데이터셋 7종 공개",
+  "Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking": "마이크론, IFI S&P 100 특허 보유 상위 25위에 진입",
+  "AMD CTO Discusses Supply Chain and 2027 Outlook": "AMD CTO, 공급망과 2027년 전망 언급",
+  "SpaceX-Tesla Joint Venture Delays ASML Chipmaking Machine Delivery": "스페이스X·테슬라 합작사, ASML 반도체 장비 인도 2027년으로 연기",
+  "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings": "IFI CLAIMS, 브로드컴 특허 보유 감소 보고"
  }
 }
