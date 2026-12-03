@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T09:25:03.957465-05:00",
+ "prev_close": {
+  "SOXL": 42.1,
+  "SOXS": 44.65,
+  "NVDA": 151.72,
+  "AMD": 457.75,
+  "TSM": 370.61,
+  "QQQ": 666.26
+ },
+ "premarket": {
+  "SOXL": 42.3343,
+  "SOXS": 44.4557,
+  "NVDA": 146.4895,
+  "AMD": 463.89,
+  "TSM": 371.4,
+  "QQQ": 663.23
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": 0.5565320665082973,
+   "SOXS": -0.43516237402014823
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": -3.447469021882421,
+  "AMD": 1.3413435281266928,
+  "TSM": 0.21316208413155735,
+  "QQQ": -0.4547774142226735
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 14.4,
+  "prev_move": 7.85,
+  "gap_abs": 0.56,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-03T13:01:56Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Dutch Parliament Opposes US Bill Targeting ASML Exports to China",
+   "summary": "The Dutch Parliament has expressed opposition to a proposed US bill that seeks to further restrict ASML's ability to export semiconductor manufacturing equipment to China.",
+   "url": "https://www.marketscreener.com/news/asml-s-china-exports-at-risk-as-dutch-lawmakers-oppose-us-bill-ce7851ddda8ef427"
+  },
+  {
+   "time": "2026-12-03T13:01:49Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+   "summary": "New reports indicate that NVIDIA previously agreed to restrict certain technology access in the U.S. to secure Chinese regulatory approval for its acquisition of Mellanox Technologies.",
+   "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d"
+  },
+  {
+   "time": "2026-12-03T11:35:25Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific",
+   "summary": "Infomina Bhd has been named the exclusive distributor for Broadcom's infrastructure management software across 15 Asia-Pacific markets.",
+   "url": "https://themalaysianreserve.com/2026/12/03/infomina-named-exclusive-distributor-for-broadcom-software-in-15-asia-pacific-markets/"
+  },
+  {
+   "time": "2026-12-03T11:31:58Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Goldman Sachs Upgrades Micron Technology to Buy From Neutral",
+   "summary": "Goldman Sachs has upgraded its rating for Micron Technology from Neutral to Buy.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-micron-technology-to-buy-from-neutral-ce7851ddda88f021"
+  },
+  {
+   "time": "2026-12-03T11:01:26Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Ayar Labs and MediaTek Tape Out Optical Engines on TSMC's COUPE Platform",
+   "summary": "Ayar Labs and MediaTek have successfully taped out a portfolio of optical engines using TSMC's Compact Universal Photonic Engine (COUPE) platform.",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor"
+  },
+  {
+   "time": "2026-12-03T01:01:31Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing",
+   "summary": "Reports indicate Intel is in early-stage discussions with Tesla to potentially manufacture custom AI processors for the automaker.",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help"
+  },
+  {
+   "time": "2026-12-03T00:01:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
+   "summary": "NVIDIA CEO Jensen Huang and the company's general counsel appeared before U.S. lawmakers to address inquiries regarding the presence of NVIDIA's AI chips in China.",
+   "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/"
+  },
+  {
+   "time": "2026-12-02T21:31:38Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Mizuho Lowers Broadcom Price Target to $475",
+   "summary": "Mizuho has reduced its price target for Broadcom (AVGO) from $530 to $475 while maintaining an Outperform rating ahead of the company's upcoming earnings report.",
+   "url": "https://robinhood.com/us/en/stocks/AVGO/"
+  },
+  {
+   "time": "2026-12-02T21:31:38Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+   "summary": "Oppenheimer analysts expect Broadcom to exceed Wall Street's fiscal fourth-quarter expectations, driven by strong demand for custom AI chips and networking solutions.",
+   "url": "https://www.moomoo.com/news/post/1006466573/broadcom-poised-for-quarterly-beat-amid-robust-ai-demand-oppenheimer"
+  },
+  {
+   "time": "2026-12-02T21:31:37Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
+   "summary": "NVIDIA CEO Jensen Huang made his first major public appearance since his recent reinstatement, joining a panel at the company's GTC developer conference.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence"
+  }
+ ]
+}
