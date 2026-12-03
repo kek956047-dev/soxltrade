@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T20:10:05.923632-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 45.67,
+   "open": 42.64,
+   "high": 44.55,
+   "low": 40.3,
+   "close": 42.09,
+   "change_pct": -7.83884388000875,
+   "open_gap_pct": -6.634552222465517,
+   "afterhours_last": 41.2,
+   "afterhours_pct": -2.114516512235687
+  },
+  "SOXS": {
+   "prev_close": 41.48,
+   "open": 44.21,
+   "high": 46.36,
+   "low": 42.5,
+   "close": 44.7,
+   "change_pct": 7.762777242044372,
+   "open_gap_pct": 6.581485053037617,
+   "afterhours_last": 45.6731,
+   "afterhours_pct": 2.176957494407139
+  },
+  "NVDA": {
+   "prev_close": 156.67,
+   "open": 153.12,
+   "high": 153.43,
+   "low": 149.22,
+   "close": 151.83,
+   "change_pct": -3.089295972426098,
+   "open_gap_pct": -2.2659092359736954,
+   "afterhours_last": 150.3,
+   "afterhours_pct": -1.0077059869590954
+  },
+  "AMD": {
+   "prev_close": 463.7,
+   "open": 453.95,
+   "high": 469.64,
+   "low": 452.08,
+   "close": 457.84,
+   "change_pct": -1.263748113004104,
+   "open_gap_pct": -2.1026525770972637,
+   "afterhours_last": 454.67,
+   "afterhours_pct": -0.6923816180324893
+  },
+  "AVGO": {
+   "prev_close": 341.86,
+   "open": 340.04,
+   "high": 343.8799,
+   "low": 334.93,
+   "close": 340.29,
+   "change_pct": -0.4592523255133707,
+   "open_gap_pct": -0.5323816767097589,
+   "afterhours_last": 336.24,
+   "afterhours_pct": -1.1901613329806993
+  },
+  "MU": {
+   "prev_close": 731.58,
+   "open": 713.52,
+   "high": 759.72,
+   "low": 712.79,
+   "close": 720.0,
+   "change_pct": -1.5828754203231377,
+   "open_gap_pct": -2.468629541540235,
+   "afterhours_last": 715.4775,
+   "afterhours_pct": -0.6281250000000016
+  },
+  "TSM": {
+   "prev_close": 378.32,
+   "open": 373.02,
+   "high": 375.7,
+   "low": 365.5101,
+   "close": 370.61,
+   "change_pct": -2.037957284838232,
+   "open_gap_pct": -1.400930429266234,
+   "afterhours_last": 370.35,
+   "afterhours_pct": -0.07015460996734335
+  },
+  "SOXX": {
+   "prev_close": 144.86,
+   "open": 141.54,
+   "high": 143.68,
+   "low": 139.15,
+   "close": 141.08,
+   "change_pct": -2.6094159878503387,
+   "open_gap_pct": -2.2918680104929035,
+   "afterhours_last": 140.28,
+   "afterhours_pct": -0.5670541536716867
+  },
+  "QQQ": {
+   "prev_close": 670.01,
+   "open": 665.46,
+   "high": 669.61,
+   "low": 662.01,
+   "close": 666.24,
+   "change_pct": -0.5626781689825444,
+   "open_gap_pct": -0.6790943418754858,
+   "afterhours_last": 663.1,
+   "afterhours_pct": -0.4713016330451514
+  },
+  "SPY": {
+   "prev_close": 739.05,
+   "open": 737.95,
+   "high": 741.32,
+   "low": 736.7525,
+   "close": 738.82,
+   "change_pct": -0.03112103375954023,
+   "open_gap_pct": -0.148839726676131,
+   "afterhours_last": 736.22,
+   "afterhours_pct": -0.35191250913619854
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-03T01:01:31Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing",
+   "summary": "Reports indicate Intel is in early-stage discussions with Tesla to potentially manufacture custom AI processors for the automaker.",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help"
+  },
+  {
+   "time": "2026-12-03T00:01:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
+   "summary": "NVIDIA CEO Jensen Huang and the company's general counsel appeared before U.S. lawmakers to address inquiries regarding the presence of NVIDIA's AI chips in China.",
+   "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/"
+  },
+  {
+   "time": "2026-12-02T21:31:38Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Mizuho Lowers Broadcom Price Target to $475",
+   "summary": "Mizuho has reduced its price target for Broadcom (AVGO) from $530 to $475 while maintaining an Outperform rating ahead of the company's upcoming earnings report.",
+   "url": "https://robinhood.com/us/en/stocks/AVGO/"
+  },
+  {
+   "time": "2026-12-02T21:31:38Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+   "summary": "Oppenheimer analysts expect Broadcom to exceed Wall Street's fiscal fourth-quarter expectations, driven by strong demand for custom AI chips and networking solutions.",
+   "url": "https://www.moomoo.com/news/post/1006466573/broadcom-poised-for-quarterly-beat-amid-robust-ai-demand-oppenheimer"
+  },
+  {
+   "time": "2026-12-02T21:31:37Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
+   "summary": "NVIDIA CEO Jensen Huang made his first major public appearance since his recent reinstatement, joining a panel at the company's GTC developer conference.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence"
+  },
+  {
+   "time": "2026-12-02T20:01:21Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
+   "summary": "ALICE has released seven new evaluation datasets as part of the open Model Risk Bench, developed in collaboration with NVIDIA and partners.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html"
+  },
+  {
+   "time": "2026-12-02T19:01:21Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking",
+   "summary": "Micron Technology has been identified as a newcomer to the top 25 of the IFI S&P 100 patent ranking, reflecting the company's increased focus on innovation and intellectual property.",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
+  {
+   "time": "2026-12-02T16:01:50Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD CTO Discusses Supply Chain and 2027 Outlook",
+   "summary": "AMD Chief Technology Officer Mark Papermaster stated that the company has secured necessary memory, substrate, and packaging supplies to support its business growth through 2027 despite broader industry constraints.",
+   "url": "https://www.moomoo.com/news/post/1006439638/memory-shortage-to-persist-until-2030-amd-says-it-has"
+  },
+  {
+   "time": "2026-12-02T15:32:24Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "SpaceX-Tesla Joint Venture Delays ASML Chipmaking Machine Delivery",
+   "summary": "A joint venture between SpaceX and Tesla has postponed the delivery of a chipmaking machine from ASML to 2027.",
+   "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325"
+  },
+  {
+   "time": "2026-12-02T14:31:20Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings",
+   "summary": "A new report from IFI CLAIMS Patent Services highlights a year-over-year reduction in patent holdings for several major tech firms, including Broadcom.",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
+  {
+   "time": "2026-12-02T11:32:17Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+   "summary": "NVIDIA officials have been subpoenaed by the US Department of Justice to provide testimony regarding potential criminal investigations into the smuggling of sensitive chips to China.",
+   "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21"
+  },
+  {
+   "time": "2026-12-02T11:32:17Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
+   "summary": "SEW.AI and NVIDIA have entered into a strategic partnership to develop and deploy Vertical Agentic AI solutions tailored for the energy and water industries.",
+   "url": "https://natlawreview.com/press-releases/sewai-and-nvidia-enter-strategic-partnership-accelerate-vertical-agentic-ai"
+  },
+  {
+   "time": "2026-12-02T11:31:30Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
+   "summary": "AMD and Hewlett Packard Enterprise (HPE) have announced an expanded partnership to deliver rack-scale AI infrastructure, including the new AMD Helios and Helion Agentic AI racks and servers powered by 6th Gen AMD EPYC processors.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html"
+  }
+ ]
+}
