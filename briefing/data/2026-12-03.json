@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T20:10:05.988369-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 42.1,
+   "open": 42.82,
+   "high": 48.67,
+   "low": 42.69,
+   "close": 47.615,
+   "change_pct": 13.099762470308796,
+   "open_gap_pct": 1.7102137767220915,
+   "afterhours_last": 48.11,
+   "afterhours_pct": 1.0395883650110127
+  },
+  "SOXS": {
+   "prev_close": 44.65,
+   "open": 43.94,
+   "high": 44.09,
+   "low": 37.75,
+   "close": 38.84,
+   "change_pct": -13.012318029115333,
+   "open_gap_pct": -1.5901455767077244,
+   "afterhours_last": 38.4434,
+   "afterhours_pct": -1.0211122554068086
+  },
+  "NVDA": {
+   "prev_close": 151.72,
+   "open": 146.12,
+   "high": 152.33,
+   "low": 146.09,
+   "close": 150.5,
+   "change_pct": -0.8041128394410735,
+   "open_gap_pct": -3.6910097548114917,
+   "afterhours_last": 149.6536,
+   "afterhours_pct": -0.5623920265780624
+  },
+  "AMD": {
+   "prev_close": 457.75,
+   "open": 464.76,
+   "high": 492.77,
+   "low": 464.72,
+   "close": 490.29,
+   "change_pct": 7.10868377935554,
+   "open_gap_pct": 1.5314036045876556,
+   "afterhours_last": 492.71,
+   "afterhours_pct": 0.49358542903179536
+  },
+  "AVGO": {
+   "prev_close": 340.36,
+   "open": 343.57,
+   "high": 345.6699,
+   "low": 337.81,
+   "close": 344.07,
+   "change_pct": 1.090022329298379,
+   "open_gap_pct": 0.943119050417196,
+   "afterhours_last": 344.96,
+   "afterhours_pct": 0.25866829424243676
+  },
+  "MU": {
+   "prev_close": 719.51,
+   "open": 738.03,
+   "high": 774.8,
+   "low": 736.01,
+   "close": 760.8,
+   "change_pct": 5.738627677169172,
+   "open_gap_pct": 2.573973954496811,
+   "afterhours_last": 777.42,
+   "afterhours_pct": 2.1845425867507817
+  },
+  "TSM": {
+   "prev_close": 370.61,
+   "open": 372.26,
+   "high": 381.87,
+   "low": 372.1345,
+   "close": 375.87,
+   "change_pct": 1.4192817247240974,
+   "open_gap_pct": 0.44521194786972806,
+   "afterhours_last": 377.5,
+   "afterhours_pct": 0.4336605741346755
+  },
+  "SOXX": {
+   "prev_close": 141.16,
+   "open": 141.89,
+   "high": 148.45,
+   "low": 141.79,
+   "close": 147.28,
+   "change_pct": 4.335505809011053,
+   "open_gap_pct": 0.5171436667611218,
+   "afterhours_last": 147.86,
+   "afterhours_pct": 0.3938077131993456
+  },
+  "QQQ": {
+   "prev_close": 666.26,
+   "open": 663.53,
+   "high": 675.47,
+   "low": 663.42,
+   "close": 672.01,
+   "change_pct": 0.8630264461321424,
+   "open_gap_pct": -0.40974994746796334,
+   "afterhours_last": 672.69,
+   "afterhours_pct": 0.10118897040223285
+  },
+  "SPY": {
+   "prev_close": 738.86,
+   "open": 733.1,
+   "high": 740.735,
+   "low": 732.98,
+   "close": 739.06,
+   "change_pct": 0.027068727499113265,
+   "open_gap_pct": -0.7795793519746574,
+   "afterhours_last": 738.37,
+   "afterhours_pct": -0.09336183801044173
+  }
+ },
+ "events_today": [],
+ "events_next": [
+  "고용지표 발표 08:30"
+ ],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-03T21:31:25Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Comments on New Chip Export Rules",
+   "summary": "NVIDIA CEO Jensen Huang characterized the latest U.S. chip export regulations as a positive development for the industry.",
+   "url": "https://www.moomoo.com/news/post/1006590681/nvidia-ceo-huang-says-trump-s-new-chip-export-rules"
+  },
+  {
+   "time": "2026-12-03T13:01:56Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Dutch Parliament Opposes US Bill Targeting ASML Exports to China",
+   "summary": "The Dutch Parliament has expressed opposition to a proposed US bill that seeks to further restrict ASML's ability to export semiconductor manufacturing equipment to China.",
+   "url": "https://www.marketscreener.com/news/asml-s-china-exports-at-risk-as-dutch-lawmakers-oppose-us-bill-ce7851ddda8ef427"
+  },
+  {
+   "time": "2026-12-03T13:01:49Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+   "summary": "New reports indicate that NVIDIA previously agreed to restrict certain technology access in the U.S. to secure Chinese regulatory approval for its acquisition of Mellanox Technologies.",
+   "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d"
+  },
+  {
+   "time": "2026-12-03T11:35:25Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific",
+   "summary": "Infomina Bhd has been named the exclusive distributor for Broadcom's infrastructure management software across 15 Asia-Pacific markets.",
+   "url": "https://themalaysianreserve.com/2026/12/03/infomina-named-exclusive-distributor-for-broadcom-software-in-15-asia-pacific-markets/"
+  },
+  {
+   "time": "2026-12-03T11:31:58Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Goldman Sachs Upgrades Micron Technology to Buy From Neutral",
+   "summary": "Goldman Sachs has upgraded its rating for Micron Technology from Neutral to Buy.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-micron-technology-to-buy-from-neutral-ce7851ddda88f021"
+  },
+  {
+   "time": "2026-12-03T11:01:26Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Ayar Labs and MediaTek Tape Out Optical Engines on TSMC's COUPE Platform",
+   "summary": "Ayar Labs and MediaTek have successfully taped out a portfolio of optical engines using TSMC's Compact Universal Photonic Engine (COUPE) platform.",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor"
+  },
+  {
+   "time": "2026-12-03T01:01:31Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing",
+   "summary": "Reports indicate Intel is in early-stage discussions with Tesla to potentially manufacture custom AI processors for the automaker.",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help"
+  }
+ ]
+}
