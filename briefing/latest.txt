@@ -1,31 +1,21 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-03, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-04, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 42.3343 (prior close 42.1), +0.6%
-SOXS: 44.4557 (prior close 44.65), -0.4%
-Other premarket moves: NVDA -3.4%, AMD +1.3%, TSM +0.2%, QQQ -0.5%
-Rule-based call: HOLD (no gap >= 3%) - 두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)
--6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 14.4%, prior-day SOXL move 7.85%, gap 0.56%)
-Scheduled today (ET): none
+SOXL: 39.9095 (prior close 47.62), -16.2%
+SOXS: 45.1133 (prior close 38.84), +16.2%
+Other premarket moves: NVDA -6.9%, AMD -5.8%, TSM -4.5%, QQQ -1.8%
+Rule-based call: SOXS - SOXS 프리장 +16.2% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.62%, prior-day SOXL move 13.13%, gap 16.15%)
+Scheduled today (ET): 고용지표 발표 08:30
 
 [Overnight news, newest first]
-- 2026-12-03 13:01 UTC | ASML | Dutch Parliament Opposes US Bill Targeting ASML Exports to China
-  The Dutch Parliament has expressed opposition to a proposed US bill that seeks to further restrict ASML's ability to export semiconductor manufacturing equipment to China.
-- 2026-12-03 13:01 UTC | NVDA | Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions
-  New reports indicate that NVIDIA previously agreed to restrict certain technology access in the U.S. to secure Chinese regulatory approval for its acquisition of Mellanox Technologies.
-- 2026-12-03 11:35 UTC | AVGO | Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific
-  Infomina Bhd has been named the exclusive distributor for Broadcom's infrastructure management software across 15 Asia-Pacific markets.
-- 2026-12-03 11:31 UTC | MU | Goldman Sachs Upgrades Micron Technology to Buy From Neutral
-  Goldman Sachs has upgraded its rating for Micron Technology from Neutral to Buy.
-- 2026-12-03 11:01 UTC | TSM | Ayar Labs and MediaTek Tape Out Optical Engines on TSMC's COUPE Platform
-  Ayar Labs and MediaTek have successfully taped out a portfolio of optical engines using TSMC's Compact Universal Photonic Engine (COUPE) platform.
-- 2026-12-03 01:01 UTC | INTC | Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing
-  Reports indicate Intel is in early-stage discussions with Tesla to potentially manufacture custom AI processors for the automaker.
-- 2026-12-03 00:01 UTC | NVDA | NVIDIA Executives Testify Before Congress Regarding AI Chip Exports
-  NVIDIA CEO Jensen Huang and the company's general counsel appeared before U.S. lawmakers to address inquiries regarding the presence of NVIDIA's AI chips in China.
-- 2026-12-02 21:31 UTC | AVGO | Mizuho Lowers Broadcom Price Target to $475
-  Mizuho has reduced its price target for Broadcom (AVGO) from $530 to $475 while maintaining an Outperform rating ahead of the company's upcoming earnings report.
-- 2026-12-02 21:31 UTC | AVGO | Oppenheimer Projects Upside for Broadcom Ahead of Earnings
-  Oppenheimer analysts expect Broadcom to exceed Wall Street's fiscal fourth-quarter expectations, driven by strong demand for custom AI chips and networking solutions.
-- 2026-12-02 21:31 UTC | NVDA | Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference
-  NVIDIA CEO Jensen Huang made his first major public appearance since his recent reinstatement, joining a panel at the company's GTC developer conference.
+- 2026-12-04 14:02 UTC | ASML | Deutsche Bank Research Adjusts ASML Price Target
+  Deutsche Bank Research has lowered its price target for ASML while maintaining a 'Buy' rating on the stock.
+- 2026-12-04 11:31 UTC | AVGO | Fubon Securities Adjusts Price Target on Broadcom to $450 From $600
+  Fubon Securities has revised its price target for Broadcom Inc. downward from $600 to $450.
+- 2026-12-04 11:31 UTC | NVDA | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang
+  Senator Elizabeth Warren announced plans to initiate a process with the Senate Banking Committee to refer NVIDIA CEO Jensen Huang to the U.S. Department of Justice, alleging he provided false testimony to Congress.
+- 2026-12-04 11:02 UTC | TSM | TSMC to Reassess Taiwan Expansion Sites Following Longtan Park Approval
+  TSMC is re-evaluating its expansion plans for new fabrication facilities in Taiwan following the approval of the Longtan Park project.
+- 2026-12-03 21:31 UTC | NVDA | NVIDIA CEO Comments on New Chip Export Rules
+  NVIDIA CEO Jensen Huang characterized the latest U.S. chip export regulations as a positive development for the industry.
