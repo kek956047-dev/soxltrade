@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T20:10:08.401367-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 47.62,
+   "open": 40.33,
+   "high": 40.75,
+   "low": 37.02,
+   "close": 38.19,
+   "change_pct": -19.80260394792104,
+   "open_gap_pct": -15.308693826123477,
+   "afterhours_last": 36.2022,
+   "afterhours_pct": -5.205027494108405
+  },
+  "SOXS": {
+   "prev_close": 38.84,
+   "open": 44.77,
+   "high": 47.53,
+   "low": 44.44,
+   "close": 46.57,
+   "change_pct": 19.90216271884655,
+   "open_gap_pct": 15.267765190525239,
+   "afterhours_last": 48.9192,
+   "afterhours_pct": 5.044449216233615
+  },
+  "NVDA": {
+   "prev_close": 150.57,
+   "open": 140.03,
+   "high": 141.18,
+   "low": 136.51,
+   "close": 138.63,
+   "change_pct": -7.929866507272365,
+   "open_gap_pct": -7.00006641429235,
+   "afterhours_last": 133.91,
+   "afterhours_pct": -3.4047464473779154
+  },
+  "AMD": {
+   "prev_close": 490.43,
+   "open": 464.72,
+   "high": 466.0,
+   "low": 441.35,
+   "close": 450.63,
+   "change_pct": -8.115327365781056,
+   "open_gap_pct": -5.242338356136445,
+   "afterhours_last": 441.5,
+   "afterhours_pct": -2.0260524155071735
+  },
+  "AVGO": {
+   "prev_close": 344.08,
+   "open": 328.025,
+   "high": 328.9244,
+   "low": 312.8,
+   "close": 316.91,
+   "change_pct": -7.896419437340141,
+   "open_gap_pct": -4.666066031155546,
+   "afterhours_last": 312.35,
+   "afterhours_pct": -1.4388943233094587
+  },
+  "MU": {
+   "prev_close": 761.1,
+   "open": 719.5,
+   "high": 743.43,
+   "low": 705.61,
+   "close": 727.1065,
+   "change_pct": -4.46636447247406,
+   "open_gap_pct": -5.465773222966764,
+   "afterhours_last": 711.4,
+   "afterhours_pct": -2.1601374764219528
+  },
+  "TSM": {
+   "prev_close": 376.05,
+   "open": 360.415,
+   "high": 363.9325,
+   "low": 356.34,
+   "close": 358.5,
+   "change_pct": -4.666932588751493,
+   "open_gap_pct": -4.157691796303675,
+   "afterhours_last": 352.3,
+   "afterhours_pct": -1.7294281729428151
+  },
+  "SOXX": {
+   "prev_close": 147.3,
+   "open": 139.99,
+   "high": 140.28,
+   "low": 136.39,
+   "close": 137.59,
+   "change_pct": -6.591989137813991,
+   "open_gap_pct": -4.962661235573663,
+   "afterhours_last": 135.2,
+   "afterhours_pct": -1.7370448433752572
+  },
+  "QQQ": {
+   "prev_close": 672.16,
+   "open": 660.75,
+   "high": 663.93,
+   "low": 652.0605,
+   "close": 654.5561,
+   "change_pct": -2.6190044037133986,
+   "open_gap_pct": -1.6975124970245115,
+   "afterhours_last": 648.15,
+   "afterhours_pct": -0.9786938048549243
+  },
+  "SPY": {
+   "prev_close": 739.18,
+   "open": 734.11,
+   "high": 736.2,
+   "low": 725.665,
+   "close": 728.11,
+   "change_pct": -1.4976054546930295,
+   "open_gap_pct": -0.6858951811466674,
+   "afterhours_last": 723.85,
+   "afterhours_pct": -0.5850764307590905
+  }
+ },
+ "events_today": [
+  "고용지표 발표 08:30"
+ ],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-05T00:02:03Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Analyst Coverage Updates for Broadcom Inc.",
+   "summary": "Financial analysts from Fubon Securities and J.P. Morgan issued updated price targets and ratings for Broadcom Inc. on December 4, 2026.",
+   "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222"
+  },
+  {
+   "time": "2026-12-04T18:02:18Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML",
+   "summary": "The Dutch government has reportedly rejected new concessions proposed by Washington concerning export restrictions on ASML's business operations in China.",
+   "url": "https://www.marketscreener.com/news/asml-s-china-business-in-focus-as-netherlands-rejects-washington-s-latest-export-curb-concessions-ce7851d2dc8afe27"
+  },
+  {
+   "time": "2026-12-04T14:32:14Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "New Street Research Adjusts Micron Technology Price Target",
+   "summary": "New Street Research has updated its price target for Micron Technology, Inc., increasing it from $1,350 to $1,360.",
+   "url": "https://www.marketscreener.com/news/new-street-research-adjusts-micron-technology-pt-to-1-360-from-1-350-ce7851d2dd8afe2c"
+  },
+  {
+   "time": "2026-12-04T14:02:26Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Deutsche Bank Research Adjusts ASML Price Target",
+   "summary": "Deutsche Bank Research has lowered its price target for ASML while maintaining a 'Buy' rating on the stock.",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-research-cuts-asml-pt-keeps-buy-rating-ce7851d2dd89f42c"
+  },
+  {
+   "time": "2026-12-04T11:31:49Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Fubon Securities Adjusts Price Target on Broadcom to $450 From $600",
+   "summary": "Fubon Securities has revised its price target for Broadcom Inc. downward from $600 to $450.",
+   "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222"
+  },
+  {
+   "time": "2026-12-04T11:31:19Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
+   "summary": "Senator Elizabeth Warren announced plans to initiate a process with the Senate Banking Committee to refer NVIDIA CEO Jensen Huang to the U.S. Department of Justice, alleging he provided false testimony to Congress.",
+   "url": "https://www.moomoo.com/news/post/1006691289/nvidia-ceo-huang-may-be-referred-to-department-of-justice"
+  },
+  {
+   "time": "2026-12-04T11:02:19Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+   "summary": "TSMC is re-evaluating its expansion plans for new fabrication facilities in Taiwan following the approval of the Longtan Park project.",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-to-reassess-taiwan-expansion-sites-following-longtan-park-approva-ce7851d2d881fe26"
+  }
+ ]
+}
