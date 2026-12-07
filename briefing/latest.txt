@@ -1,21 +1,17 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-04, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-07, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 39.9095 (prior close 47.62), -16.2%
-SOXS: 45.1133 (prior close 38.84), +16.2%
-Other premarket moves: NVDA -6.9%, AMD -5.8%, TSM -4.5%, QQQ -1.8%
-Rule-based call: SOXS - SOXS 프리장 +16.2% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.62%, prior-day SOXL move 13.13%, gap 16.15%)
-Scheduled today (ET): 고용지표 발표 08:30
+SOXL: 33.8695 (prior close 38.2), -11.3%
+SOXS: 51.847 (prior close 46.41), +11.7%
+Other premarket moves: NVDA -5.9%, AMD -5.5%, TSM -3.7%, QQQ -1.1%
+Rule-based call: SOXS - SOXS 프리장 +11.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.66%, prior-day SOXL move 19.79%, gap 11.72%)
+Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-04 14:02 UTC | ASML | Deutsche Bank Research Adjusts ASML Price Target
-  Deutsche Bank Research has lowered its price target for ASML while maintaining a 'Buy' rating on the stock.
-- 2026-12-04 11:31 UTC | AVGO | Fubon Securities Adjusts Price Target on Broadcom to $450 From $600
-  Fubon Securities has revised its price target for Broadcom Inc. downward from $600 to $450.
-- 2026-12-04 11:31 UTC | NVDA | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang
-  Senator Elizabeth Warren announced plans to initiate a process with the Senate Banking Committee to refer NVIDIA CEO Jensen Huang to the U.S. Department of Justice, alleging he provided false testimony to Congress.
-- 2026-12-04 11:02 UTC | TSM | TSMC to Reassess Taiwan Expansion Sites Following Longtan Park Approval
-  TSMC is re-evaluating its expansion plans for new fabrication facilities in Taiwan following the approval of the Longtan Park project.
-- 2026-12-03 21:31 UTC | NVDA | NVIDIA CEO Comments on New Chip Export Rules
-  NVIDIA CEO Jensen Huang characterized the latest U.S. chip export regulations as a positive development for the industry.
+- 2026-12-07 12:31 UTC | INTC | Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions
+  Reply S.p.A. and Intel have partnered to help organizations migrate enterprise applications and develop AI solutions on Amazon Web Services.
+- 2026-12-07 12:31 UTC | NVDA | NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony
+  NVIDIA CEO Jensen Huang is reportedly scheduled to testify before the U.S. House Intelligence Committee on December 10, 2026.
+- 2026-12-07 11:31 UTC | MU | Bernstein Downgrades Micron Technology to Market-Perform
+  Bernstein analyst Mark Li downgraded Micron Technology, Inc. (MU) stock to market-perform from outperform and reduced the price target to $760.00 from $1300.00.

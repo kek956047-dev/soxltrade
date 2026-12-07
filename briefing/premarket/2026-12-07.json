@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T09:25:11.498604-05:00",
+ "prev_close": {
+  "SOXL": 38.2,
+  "SOXS": 46.41,
+  "NVDA": 138.81,
+  "AMD": 451.14,
+  "TSM": 358.41,
+  "QQQ": 654.41
+ },
+ "premarket": {
+  "SOXL": 33.8695,
+  "SOXS": 51.847,
+  "NVDA": 130.66,
+  "AMD": 426.172,
+  "TSM": 345.17,
+  "QQQ": 647.18
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -11.336387434554974,
+   "SOXS": 11.715147597500541
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +11.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -5.871334918233561,
+  "AMD": -5.5344239038879195,
+  "TSM": -3.6940933567701784,
+  "QQQ": -1.104811968032271
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 10.66,
+  "prev_move": 19.79,
+  "gap_abs": 11.72,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-07T12:31:48Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions",
+   "summary": "Reply S.p.A. and Intel have partnered to help organizations migrate enterprise applications and develop AI solutions on Amazon Web Services.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/reply-intel-collaborate-on-aws-cloud-modernization-and-ai-solutions-1036828117"
+  },
+  {
+   "time": "2026-12-07T12:31:32Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
+   "summary": "NVIDIA CEO Jensen Huang is reportedly scheduled to testify before the U.S. House Intelligence Committee on December 10, 2026.",
+   "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to"
+  },
+  {
+   "time": "2026-12-07T11:31:24Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+   "summary": "Bernstein analyst Mark Li downgraded Micron Technology, Inc. (MU) stock to market-perform from outperform and reduced the price target to $760.00 from $1300.00.",
+   "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip"
+  }
+ ]
+}
