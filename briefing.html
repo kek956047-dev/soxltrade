@@ -515,9 +515,9 @@ async function init() {
   show(DAYS.some(d => d.date === fromHash) ? fromHash : DAYS[0].date);
 }
 
-const GATE_PASSWORD = '1111';
+const GATE_PASSWORD = '3333';
 function unlock() {
-  try { sessionStorage.setItem('soxl-unlocked', '1'); } catch (e) {}
+  try { sessionStorage.setItem('soxl-unlocked-v2', '1'); } catch (e) {}
   document.getElementById('gate').remove();
   document.querySelector('.wrap').style.display = 'block';
   init();
@@ -529,7 +529,7 @@ document.getElementById('gate-form').addEventListener('submit', e => {
   else { document.getElementById('gate-err').textContent = '비밀번호가 올바르지 않습니다'; input.value = ''; input.focus(); }
 });
 let alreadyUnlocked = false;
-try { alreadyUnlocked = sessionStorage.getItem('soxl-unlocked') === '1'; } catch (e) {}
+try { alreadyUnlocked = sessionStorage.getItem('soxl-unlocked-v2') === '1'; } catch (e) {}
 if (alreadyUnlocked) unlock();
 </script>
 </body>

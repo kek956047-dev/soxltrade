@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KH 계좌 실적</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-page: #f9f9f7;
+    --surface-card: #fcfcfb;
+    --ink-primary: #0b0b0b;
+    --ink-secondary: #52514e;
+    --ink-muted: #898781;
+    --gridline: #e1e0d9;
+    --baseline: #c3c2b7;
+    --border: rgba(11,11,11,0.10);
+    --tooltip-bg: #ffffff;
+    --series-yeon: #2a78d6;
+    --series-jun:  #eb6834;
+    --series-hee:  #1baf7a;
+    --series-ls:   #6250d6;
+    --series-kh:   #b8860b;
+    --pos: #2a78d6;
+    --neg: #e34948;
+    --good-text: #006300;
+    --chip-bg: #f0efec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface-page: #0d0d0d;
+      --surface-card: #1a1a19;
+      --ink-primary: #f0efec;
+      --ink-secondary: #c3c2b7;
+      --ink-muted: #898781;
+      --gridline: #2c2c2a;
+      --baseline: #383835;
+      --border: rgba(255,255,255,0.10);
+      --tooltip-bg: #242423;
+      --series-yeon: #3987e5;
+      --series-jun:  #d95926;
+      --series-hee:  #199e70;
+      --series-ls:   #9085e9;
+      --series-kh:   #d9a93a;
+      --pos: #3987e5;
+      --neg: #e66767;
+      --good-text: #0ca30c;
+      --chip-bg: #242423;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface-page: #0d0d0d;
+    --surface-card: #1a1a19;
+    --ink-primary: #f0efec;
+    --ink-secondary: #c3c2b7;
+    --ink-muted: #898781;
+    --gridline: #2c2c2a;
+    --baseline: #383835;
+    --border: rgba(255,255,255,0.10);
+    --tooltip-bg: #242423;
+    --series-yeon: #3987e5;
+    --series-jun:  #d95926;
+    --series-hee:  #199e70;
+    --series-ls:   #9085e9;
+    --series-kh:   #d9a93a;
+    --pos: #3987e5;
+    --neg: #e66767;
+    --good-text: #0ca30c;
+    --chip-bg: #242423;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--surface-page);
+    color: var(--ink-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 24px 16px 48px;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  header.page-head { margin-bottom: 24px; }
+  header.page-head h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header.page-head p { margin: 0; color: var(--ink-secondary); font-size: 14px; }
+  header.page-head .asof { color: var(--ink-muted); font-size: 13px; margin-top: 6px; }
+  header.page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  nav.site-nav { display: flex; gap: 4px; background: var(--chip-bg); border-radius: 8px; padding: 3px; }
+  nav.site-nav a {
+    color: var(--ink-secondary); text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 6px 14px; border-radius: 6px;
+  }
+  nav.site-nav a[aria-current="page"] { background: var(--surface-card); color: var(--ink-primary); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
+  nav.site-nav a:focus-visible { outline: 2px solid var(--series-yeon); outline-offset: 1px; }
+
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .tiles.tiles-4 { grid-template-columns: repeat(4, 1fr); margin-bottom: 12px; }
+  @media (max-width: 760px) { .tiles, .tiles.tiles-4 { grid-template-columns: repeat(2, 1fr); } }
+
+  .tile {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .tile .tile-top { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .tile .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .tile .label { font-size: 13px; color: var(--ink-secondary); font-weight: 600; letter-spacing: 0.01em; }
+  .tile .value { font-size: 26px; font-weight: 700; line-height: 1.1; }
+  .tile .sub { font-size: 13px; color: var(--ink-secondary); margin-top: 4px; }
+  .tile .sub.good { color: var(--good-text); font-weight: 600; }
+  .tile .sub.bad { color: var(--neg); font-weight: 600; }
+  .tile .principal { font-size: 12px; color: var(--ink-muted); margin-top: 6px; }
+
+  .card {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .card h2 { font-size: 16px; font-weight: 700; margin: 0 0 2px; }
+  .card .card-sub { font-size: 13px; color: var(--ink-secondary); margin: 0 0 16px; }
+
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-secondary); }
+  .legend-item .key { width: 14px; height: 2px; border-radius: 1px; flex: none; }
+  .legend-item.dot .key { width: 8px; height: 8px; border-radius: 50%; }
+
+  svg.chart { width: 100%; height: auto; display: block; overflow: visible; }
+  svg.chart text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink-muted); }
+  svg.chart .axis-label { font-size: 11px; }
+  svg.chart .end-label { font-size: 12px; font-weight: 600; }
+  svg.chart .grid-line { stroke: var(--gridline); stroke-width: 1; }
+  svg.chart .baseline { stroke: var(--baseline); stroke-width: 1; }
+  svg.chart .crosshair { stroke: var(--ink-muted); stroke-width: 1; stroke-dasharray: 2 3; pointer-events: none; opacity: 0; }
+
+  .tooltip {
+    position: absolute;
+    pointer-events: none;
+    background: var(--tooltip-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    padding: 8px 10px;
+    font-size: 12.5px;
+    color: var(--ink-primary);
+    opacity: 0;
+    transition: opacity 80ms ease;
+    z-index: 10;
+    min-width: 120px;
+  }
+  .tooltip .tt-date { color: var(--ink-secondary); font-size: 11.5px; margin-bottom: 4px; font-weight: 600; }
+  .tooltip .tt-row { display: flex; align-items: center; gap: 6px; justify-content: space-between; }
+  .tooltip .tt-row + .tt-row { margin-top: 3px; }
+  .tooltip .tt-key { display: flex; align-items: center; gap: 5px; color: var(--ink-secondary); }
+  .tooltip .tt-key .stroke { width: 10px; height: 2px; border-radius: 1px; flex: none; }
+  .tooltip .tt-val { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .chart-wrap { position: relative; }
+
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+  .tab-btn {
+    appearance: none; border: none; background: none; cursor: pointer;
+    font-family: inherit; font-size: 14px; font-weight: 600; color: var(--ink-muted);
+    padding: 10px 14px; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  .tab-btn:hover { color: var(--ink-primary); }
+  .tab-btn.active { color: var(--ink-primary); border-bottom-color: var(--accent-active, var(--series-yeon)); }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  table.daily-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.daily-table th, table.daily-table td {
+    padding: 7px 10px; text-align: right; border-bottom: 1px solid var(--gridline);
+    font-variant-numeric: tabular-nums;
+  }
+  table.daily-table th:first-child, table.daily-table td:first-child { text-align: left; font-variant-numeric: normal; }
+  table.daily-table th { color: var(--ink-muted); font-weight: 600; font-size: 12px; letter-spacing: 0.02em; }
+  table.daily-table td.pnl.pos { color: var(--good-text); font-weight: 600; }
+  table.daily-table td.pnl.neg { color: var(--neg); font-weight: 600; }
+  .trade-pct { font-size: 12px; font-variant-numeric: tabular-nums; }
+  .trade-pct.pos { color: var(--good-text); }
+  .trade-pct.neg { color: var(--neg); }
+  .table-scroll { max-height: 360px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+  .table-scroll table.daily-table th { position: sticky; top: 0; background: var(--surface-card); }
+  .reason-chip {
+    display: inline-block; background: var(--chip-bg); color: var(--ink-secondary);
+    font-size: 11px; padding: 2px 6px; border-radius: 4px; font-weight: 600;
+  }
+
+  footer.note { font-size: 12.5px; color: var(--ink-muted); line-height: 1.6; margin-top: 8px; }
+  footer.note p { margin: 0 0 6px; }
+
+  #gate {
+    position: fixed; inset: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--surface-page);
+  }
+  #gate .box {
+    width: 100%; max-width: 320px; margin: 0 16px;
+    background: var(--surface-card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 28px 24px; text-align: center;
+  }
+  #gate h2 { font-size: 16px; font-weight: 700; margin: 0 0 16px; }
+  #gate input {
+    width: 100%; box-sizing: border-box; font-size: 20px; letter-spacing: 0.3em; text-align: center;
+    padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface-page); color: var(--ink-primary); font-variant-numeric: tabular-nums;
+  }
+  #gate input:focus { outline: 2px solid var(--series-yeon); outline-offset: 1px; }
+  #gate button {
+    width: 100%; margin-top: 10px; padding: 10px 12px; border-radius: 8px; border: none;
+    background: var(--series-yeon); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer;
+  }
+  #gate .err { color: var(--neg); font-size: 13px; margin-top: 8px; min-height: 16px; }
+  .wrap { display: none; }
+</style>
+</head>
+<body>
+<div id="gate">
+  <form class="box" id="gate-form">
+    <h2>비밀번호를 입력하세요</h2>
+    <input type="password" id="gate-input" inputmode="numeric" autocomplete="off" autofocus>
+    <button type="submit">확인</button>
+    <div class="err" id="gate-err"></div>
+  </form>
+</div>
+<div class="wrap">
+
+  <header class="page-head">
+    <div>
+      <h1>KH 계좌 실적</h1>
+      <p>SOXL/SOXS 데이트레이딩 전략 — 한투 실계좌, 1회 매수 예산 590만원 · 계좌에 1,000만원은 항상 남김</p>
+      <div class="asof" id="asof"></div>
+    </div>
+  </header>
+
+  <section class="tiles" id="tiles"></section>
+
+  <section class="card">
+    <h2>누적 손익</h2>
+    <p class="card-sub">2026-12-07 거래 시작부터의 실현 손익 (원) — 달러 손익은 환율 1,380원으로 환산</p>
+    <div class="chart-wrap">
+      <svg class="chart" id="chart-cum" viewBox="0 0 960 220" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="tooltip" id="tooltip-cum"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>일별 손익</h2>
+    <p class="card-sub">막대에 마우스를 올리면 그날의 매수가 → 매도가를 볼 수 있습니다</p>
+    <div class="chart-wrap" style="margin-bottom:16px;">
+      <svg class="chart" id="bar-kh" viewBox="0 0 960 220" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="tooltip" id="tooltip-bar-kh"></div>
+    </div>
+    <div class="table-scroll" id="daily-table"></div>
+  </section>
+
+  <section class="card">
+    <h2>반대매수 거래</h2>
+    <p class="card-sub">애프터장·주간거래 손절 뒤 반대 종목을 산 거래 — 위 손익에 이미 포함</p>
+    <div class="table-scroll" id="flip-table"></div>
+  </section>
+
+</div>
+
+<script>
+let DATA = null;
+const BASE_KRW = 5_900_000;
+const COLOR = 'var(--series-kh)';
+const FLIP_REASON = { FLIP_STOP: '손절 -4%', FLIP_DISASTER_STOP: '재난손절 -7%', FLIP_TIME_EXIT: '시간 정리', FLIP_EXIT_RETRY: '재시도 매도' };
+
+const fmtKRW = n => Math.round(n).toLocaleString('ko-KR') + '원';
+const fmtUSD = n => (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const fmtPct = n => (n > 0 ? '+' : '') + n.toFixed(1) + '%';
+const fmtDate = d => { const [y,m,day] = d.split('-'); return `${m}/${day}`; };
+const WEEKDAY_KO = ['일', '월', '화', '수', '목', '금', '토'];
+const weekday = d => WEEKDAY_KO[new Date(d + 'T00:00:00Z').getUTCDay()];
+const fmtDateWithWeekday = d => `${d} (${weekday(d)})`;
+
+function svgEl(tag, attrs) {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const k in attrs) el.setAttribute(k, attrs[k]);
+  return el;
+}
+
+function niceTicks(min, max, count) {
+  if (min === max) { min -= 1; max += 1; }
+  const span = max - min;
+  const rawStep = span / count;
+  const mag = Math.pow(10, Math.floor(Math.log10(rawStep)));
+  const norm = rawStep / mag;
+  const step = (norm < 1.5 ? 1 : norm < 3 ? 2 : norm < 7 ? 5 : 10) * mag;
+  const niceMin = Math.floor(min / step) * step;
+  const niceMax = Math.ceil(max / step) * step;
+  const ticks = [];
+  for (let v = niceMin; v <= niceMax + step / 2; v += step) ticks.push(v);
+  return ticks;
+}
+
+function drawLineChart(svgId, tooltipId, series, opts) {
+  const svg = document.getElementById(svgId);
+  const tooltip = document.getElementById(tooltipId);
+  const vb = svg.viewBox.baseVal;
+  const W = vb.width, H = vb.height;
+  const margin = { top: 16, right: 56, bottom: 28, left: 48 };
+  const plotW = W - margin.left - margin.right;
+  const plotH = H - margin.top - margin.bottom;
+
+  const dates = series[0].data.map(d => d.date);
+  const allVals = series.flatMap(s => s.data.map(d => d.value));
+  const vMin = Math.min(0, ...allVals), vMax = Math.max(0, ...allVals);
+  const ticks = niceTicks(vMin, vMax, 5);
+  const yMin = ticks[0], yMax = ticks[ticks.length - 1];
+
+  const x = i => margin.left + (dates.length === 1 ? 0 : i / (dates.length - 1)) * plotW;
+  const y = v => margin.top + (1 - (v - yMin) / (yMax - yMin)) * plotH;
+
+  svg.innerHTML = '';
+  const g = svgEl('g', {});
+  svg.appendChild(g);
+
+  // gridlines + y labels
+  ticks.forEach(t => {
+    g.appendChild(svgEl('line', { class: t === 0 ? 'baseline' : 'grid-line', x1: margin.left, x2: margin.left + plotW, y1: y(t), y2: y(t) }));
+    const lbl = svgEl('text', { class: 'axis-label', x: margin.left - 8, y: y(t) + 4, 'text-anchor': 'end' });
+    lbl.textContent = opts.yFmt(t);
+    g.appendChild(lbl);
+  });
+
+  // x labels: first, last, and a few in between
+  const xIdxs = [0, Math.floor((dates.length - 1) * 0.25), Math.floor((dates.length - 1) * 0.5), Math.floor((dates.length - 1) * 0.75), dates.length - 1];
+  [...new Set(xIdxs)].forEach(i => {
+    const lbl = svgEl('text', { class: 'axis-label', x: x(i), y: H - 6, 'text-anchor': 'middle' });
+    lbl.textContent = fmtDate(dates[i]);
+    g.appendChild(lbl);
+  });
+
+  // lines
+  series.forEach(s => {
+    const pts = s.data.map((d, i) => `${x(i)},${y(d.value)}`).join(' ');
+    g.appendChild(svgEl('polyline', { points: pts, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+    const lastPt = s.data[s.data.length - 1];
+    g.appendChild(svgEl('circle', { cx: x(s.data.length - 1), cy: y(lastPt.value), r: 4, fill: s.color, stroke: 'var(--surface-card)', 'stroke-width': 2 }));
+    const endLbl = svgEl('text', { class: 'end-label', x: x(s.data.length - 1) + 8, y: y(lastPt.value) + 4 });
+    endLbl.textContent = s.label;
+    endLbl.setAttribute('fill', s.color);
+    g.appendChild(endLbl);
+  });
+
+  // crosshair + hover
+  const crosshair = svgEl('line', { class: 'crosshair', x1: 0, x2: 0, y1: margin.top, y2: margin.top + plotH });
+  g.appendChild(crosshair);
+  const hitRect = svgEl('rect', { x: margin.left, y: margin.top, width: plotW, height: plotH, fill: 'transparent' });
+  g.appendChild(hitRect);
+
+  function showAt(i) {
+    crosshair.setAttribute('x1', x(i));
+    crosshair.setAttribute('x2', x(i));
+    crosshair.style.opacity = 1;
+    const rows = series.map(s => `
+      <div class="tt-row">
+        <span class="tt-key"><span class="stroke" style="background:${s.color}"></span>${s.label}</span>
+        <span class="tt-val">${opts.ttFmt(s.data[i].value)}</span>
+      </div>`).join('');
+    tooltip.innerHTML = `<div class="tt-date">${fmtDateWithWeekday(dates[i])}</div>${rows}`;
+    tooltip.style.opacity = 1;
+    const px = x(i) / W * svg.getBoundingClientRect().width;
+    const py = y(series[0].data[i].value) / H * svg.getBoundingClientRect().height;
+    tooltip.style.left = Math.min(px + 12, svg.getBoundingClientRect().width - 150) + 'px';
+    tooltip.style.top = Math.max(py - 50, 0) + 'px';
+  }
+  function hide() { crosshair.style.opacity = 0; tooltip.style.opacity = 0; }
+
+  hitRect.addEventListener('pointermove', e => {
+    const rect = svg.getBoundingClientRect();
+    const px = (e.clientX - rect.left) / rect.width * W;
+    let i = Math.round((px - margin.left) / plotW * (dates.length - 1));
+    i = Math.max(0, Math.min(dates.length - 1, i));
+    showAt(i);
+  });
+  hitRect.addEventListener('pointerleave', hide);
+}
+
+function drawBarChart(svgId, tooltipId, data, opts) {
+  const svg = document.getElementById(svgId);
+  const tooltip = document.getElementById(tooltipId);
+  const vb = svg.viewBox.baseVal;
+  const W = vb.width, H = vb.height;
+  const margin = { top: 16, right: 16, bottom: 28, left: 56 };
+  const plotW = W - margin.left - margin.right;
+  const plotH = H - margin.top - margin.bottom;
+
+  if (!data.length) {
+    svg.innerHTML = '';
+    const msg = svgEl('text', { class: 'axis-label', x: W / 2, y: H / 2, 'text-anchor': 'middle' });
+    msg.textContent = '아직 거래 기록이 없습니다';
+    svg.appendChild(msg);
+    return;
+  }
+  const vals = data.map(d => d.pnl);
+  const vMin = Math.min(0, ...vals), vMax = Math.max(0, ...vals);
+  const ticks = niceTicks(vMin, vMax, 5);
+  const yMin = ticks[0], yMax = ticks[ticks.length - 1];
+
+  const n = data.length;
+  const slot = plotW / n;
+  const barW = Math.min(24, slot * 0.6);
+  const x = i => margin.left + i * slot + slot / 2;
+  const y = v => margin.top + (1 - (v - yMin) / (yMax - yMin)) * plotH;
+  const y0 = y(0);
+
+  svg.innerHTML = '';
+  const g = svgEl('g', {});
+  svg.appendChild(g);
+
+  ticks.forEach(t => {
+    g.appendChild(svgEl('line', { class: t === 0 ? 'baseline' : 'grid-line', x1: margin.left, x2: margin.left + plotW, y1: y(t), y2: y(t) }));
+    const lbl = svgEl('text', { class: 'axis-label', x: margin.left - 8, y: y(t) + 4, 'text-anchor': 'end' });
+    lbl.textContent = opts.yFmt(t);
+    g.appendChild(lbl);
+  });
+
+  const xStep = Math.max(1, Math.ceil(n / 10));
+  data.forEach((d, i) => {
+    if (i % xStep === 0 || i === n - 1) {
+      const lbl = svgEl('text', { class: 'axis-label', x: x(i), y: H - 6, 'text-anchor': 'middle' });
+      lbl.textContent = fmtDate(d.date);
+      g.appendChild(lbl);
+    }
+  });
+
+  data.forEach((d, i) => {
+    const barY = Math.min(y0, y(d.pnl));
+    const barH = Math.max(1, Math.abs(y(d.pnl) - y0));
+    const rect = svgEl('rect', {
+      x: x(i) - barW / 2, y: barY, width: barW, height: barH,
+      rx: 4, fill: d.pnl >= 0 ? 'var(--pos)' : 'var(--neg)', opacity: 0.9,
+    });
+    g.appendChild(rect);
+    const hit = svgEl('rect', { x: margin.left + i * slot, y: margin.top, width: slot, height: plotH, fill: 'transparent' });
+    hit.addEventListener('pointerenter', () => rect.setAttribute('opacity', 1));
+    hit.addEventListener('pointerleave', () => { rect.setAttribute('opacity', 0.9); tooltip.style.opacity = 0; });
+    hit.addEventListener('pointermove', e => {
+      const tradeLines = (d.trades || []).map(t => {
+        const pct = (t.sell_price / t.buy_price - 1) * 100;
+        return `<div class="tt-row"><span class="tt-key">${t.symbol}</span><span class="tt-val">$${t.buy_price.toFixed(2)}→$${t.sell_price.toFixed(2)} (${pct >= 0 ? '+' : ''}${pct.toFixed(1)}%)</span></div>`;
+      }).join('');
+      tooltip.innerHTML = `<div class="tt-date">${fmtDateWithWeekday(d.date)}</div>
+        ${tradeLines}
+        <div class="tt-row"><span class="tt-key">일별 손익</span><span class="tt-val">${opts.ttFmt(d.pnl)}</span></div>
+        <div class="tt-row"><span class="tt-key">누적</span><span class="tt-val">${opts.ttFmt(d.cumulative)}</span></div>`;
+      tooltip.style.opacity = 1;
+      const rect2 = svg.getBoundingClientRect();
+      const px = x(i) / W * rect2.width;
+      tooltip.style.left = Math.min(px + 10, rect2.width - 160) + 'px';
+      tooltip.style.top = '0px';
+    });
+    g.appendChild(hit);
+  });
+}
+
+function buildTiles(s) {
+  const final = s.length ? s[s.length - 1].cumulative : 0;
+  const last = s.length ? s[s.length - 1] : null;
+  const wins = s.filter(r => r.pnl > 0).length;
+  const tone = v => v >= 0 ? 'good' : 'bad';
+  document.getElementById('tiles').innerHTML = `
+    <div class="tile">
+      <div class="tile-top"><span class="dot" style="background:${COLOR}"></span><span class="label">누적 손익</span></div>
+      <div class="value">${fmtKRW(final)}</div>
+      <div class="sub ${tone(final)}">${fmtPct(final / BASE_KRW * 100)}</div>
+      <div class="principal">원금 ${fmtKRW(BASE_KRW)}</div>
+    </div>
+    <div class="tile">
+      <div class="tile-top"><span class="label">최근 거래일 손익</span></div>
+      <div class="value">${last ? fmtKRW(last.pnl) : '–'}</div>
+      <div class="sub ${last ? tone(last.pnl) : ''}">${last ? fmtDateWithWeekday(last.date) : '아직 없음'}</div>
+    </div>
+    <div class="tile">
+      <div class="tile-top"><span class="label">승률</span></div>
+      <div class="value">${s.length ? (wins / s.length * 100).toFixed(0) + '%' : '–'}</div>
+      <div class="sub">${s.length}일 거래 · 수익 ${wins}일</div>
+    </div>`;
+}
+
+function fmtTrades(r) {
+  if (!r.trades || !r.trades.length) return '<span style="color:var(--ink-muted)">-</span>';
+  return r.trades.map(t => {
+    const pct = (t.sell_price / t.buy_price - 1) * 100;
+    return `<span class="reason-chip">${t.symbol}</span> $${t.buy_price.toFixed(2)} → $${t.sell_price.toFixed(2)} <span class="trade-pct ${pct >= 0 ? 'pos' : 'neg'}">(${pct >= 0 ? '+' : ''}${pct.toFixed(1)}%)</span>`;
+  }).join('<br>');
+}
+
+function buildCharts(s) {
+  if (s.length) {
+    drawLineChart('chart-cum', 'tooltip-cum', [{ label: 'KH', color: COLOR, data: s.map(r => ({ date: r.date, value: r.cumulative })) }], {
+      yFmt: v => Math.abs(v) >= 100000 ? (v/1000).toFixed(0) + 'K' : v.toFixed(0),
+      ttFmt: v => fmtKRW(v),
+    });
+  } else {
+    drawBarChart('chart-cum', 'tooltip-cum', [], {});
+  }
+  drawBarChart('bar-kh', 'tooltip-bar-kh', s, {
+    yFmt: v => Math.abs(v) >= 100000 ? (v/1000).toFixed(0)+'K' : v.toFixed(0),
+    ttFmt: v => fmtKRW(v),
+  });
+}
+
+function buildTables(s, flips) {
+  document.getElementById('daily-table').innerHTML = s.length ? `<table class="daily-table">
+    <thead><tr><th>날짜</th><th style="text-align:left;">매수 종목 / 매수가 → 매도가 (수익률)</th><th>일별 손익</th><th>누적 손익</th></tr></thead>
+    <tbody>${s.slice().reverse().map(r => `<tr><td>${fmtDateWithWeekday(r.date)}</td><td style="text-align:left;">${fmtTrades(r)}</td>
+      <td class="pnl ${r.pnl >= 0 ? 'pos' : 'neg'}">${r.pnl >= 0 ? '+' : ''}${fmtKRW(r.pnl)}</td><td>${fmtKRW(r.cumulative)}</td></tr>`).join('')}</tbody></table>`
+    : '<p class="card-sub">아직 거래 기록이 없습니다. 첫 거래일 장 마감 뒤에 표시됩니다.</p>';
+  document.getElementById('flip-table').innerHTML = flips.length ? `<table class="daily-table"><thead><tr>
+    <th>날짜</th><th>종목</th><th>수량</th><th>매수가</th><th>매도가</th><th>수익률</th><th>손익</th><th>정리 사유</th></tr></thead><tbody>
+    ${flips.slice().sort((a, b) => b.date.localeCompare(a.date)).map(r => `<tr><td>${fmtDateWithWeekday(r.date)}</td><td>${r.symbol}</td><td>${r.quantity}</td>
+      <td>${fmtUSD(r.buy_price)}</td><td>${fmtUSD(r.sell_price)}</td>
+      <td class="pnl ${r.return_pct >= 0 ? 'pos' : 'neg'}">${fmtPct(r.return_pct)}</td>
+      <td class="pnl ${r.pnl >= 0 ? 'pos' : 'neg'}">${fmtKRW(r.pnl)}</td>
+      <td><span class="reason-chip">${FLIP_REASON[r.reason] || r.reason || ''}</span></td></tr>`).join('')}</tbody></table>`
+    : '<p class="card-sub">아직 반대매수 거래가 없습니다.</p>';
+}
+
+async function init() {
+  try {
+    const res = await fetch('./data.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    DATA = await res.json();
+  } catch (err) {
+    document.querySelector('.wrap').insertAdjacentHTML('afterbegin',
+      '<div style="padding:16px;border-radius:8px;background:var(--neg);color:#fff;margin-bottom:16px;">데이터를 불러오지 못했습니다: ' + err.message + '</div>');
+    return;
+  }
+  const s = DATA.real6.series;
+  document.getElementById('asof').textContent = s.length ? `데이터 기준일: ${s[s.length - 1].date}` : '2026-12-07 거래 시작';
+  buildTiles(s);
+  buildCharts(s);
+  buildTables(s, DATA.flips || []);
+}
+
+const GATE_PASSWORD = '2222';
+
+function unlockPage() {
+  try { sessionStorage.setItem('soxl-kh-unlocked', '1'); } catch (e) {}
+  document.getElementById('gate').remove();
+  document.querySelector('.wrap').style.display = 'block';
+  init();
+}
+
+document.getElementById('gate-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const input = document.getElementById('gate-input');
+  if (input.value === GATE_PASSWORD) {
+    unlockPage();
+  } else {
+    document.getElementById('gate-err').textContent = '비밀번호가 올바르지 않습니다';
+    input.value = '';
+    input.focus();
+  }
+});
+let alreadyUnlocked = false;
+try { alreadyUnlocked = sessionStorage.getItem('soxl-kh-unlocked') === '1'; } catch (e) {}
+if (alreadyUnlocked) unlockPage();
+window.addEventListener('resize', () => { if (DATA) buildCharts(DATA.real6.series); });
+</script>
+</body>
+</html>
