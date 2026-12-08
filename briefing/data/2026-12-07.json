@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T20:10:12.344258-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 38.2,
+   "open": 33.765,
+   "high": 34.25,
+   "low": 31.6,
+   "close": 33.35,
+   "change_pct": -12.696335078534037,
+   "open_gap_pct": -11.609947643979057,
+   "afterhours_last": 33.11,
+   "afterhours_pct": -0.7196401799100527
+  },
+  "SOXS": {
+   "prev_close": 46.41,
+   "open": 51.91,
+   "high": 54.62,
+   "low": 51.33,
+   "close": 52.445,
+   "change_pct": 13.003663003663002,
+   "open_gap_pct": 11.850894203835383,
+   "afterhours_last": 52.7999,
+   "afterhours_pct": 0.6767089331680909
+  },
+  "NVDA": {
+   "prev_close": 138.81,
+   "open": 129.68,
+   "high": 132.46,
+   "low": 126.54,
+   "close": 130.82,
+   "change_pct": -5.756069447446155,
+   "open_gap_pct": -6.577335926806427,
+   "afterhours_last": 130.15,
+   "afterhours_pct": -0.5121541048769163
+  },
+  "AMD": {
+   "prev_close": 451.14,
+   "open": 425.74,
+   "high": 431.97,
+   "low": 417.72,
+   "close": 428.76,
+   "change_pct": -4.960766059316402,
+   "open_gap_pct": -5.6301813184377325,
+   "afterhours_last": 427.2,
+   "afterhours_pct": -0.3638399104394119
+  },
+  "AVGO": {
+   "prev_close": 317.18,
+   "open": 306.625,
+   "high": 311.495,
+   "low": 300.75,
+   "close": 310.32,
+   "change_pct": -2.16280976101898,
+   "open_gap_pct": -3.3277634150955304,
+   "afterhours_last": 309.8,
+   "afterhours_pct": -0.16756896107243957
+  },
+  "MU": {
+   "prev_close": 727.08,
+   "open": 682.125,
+   "high": 682.125,
+   "low": 653.88,
+   "close": 677.49,
+   "change_pct": -6.820432414589872,
+   "open_gap_pct": -6.182950982010238,
+   "afterhours_last": 677.59,
+   "afterhours_pct": 0.014760365466659486
+  },
+  "TSM": {
+   "prev_close": 358.41,
+   "open": 342.55,
+   "high": 346.25,
+   "low": 337.6702,
+   "close": 340.685,
+   "change_pct": -4.945453530872468,
+   "open_gap_pct": -4.425099746100836,
+   "afterhours_last": 342.36,
+   "afterhours_pct": 0.4916565155495656
+  },
+  "SOXX": {
+   "prev_close": 137.6,
+   "open": 132.24,
+   "high": 132.95,
+   "low": 129.72,
+   "close": 131.865,
+   "change_pct": -4.167877906976736,
+   "open_gap_pct": -3.8953488372092893,
+   "afterhours_last": 131.68,
+   "afterhours_pct": -0.1402949986728852
+  },
+  "QQQ": {
+   "prev_close": 654.41,
+   "open": 646.74,
+   "high": 648.66,
+   "low": 641.28,
+   "close": 644.06,
+   "change_pct": -1.581577298635417,
+   "open_gap_pct": -1.1720481043993813,
+   "afterhours_last": 643.3165,
+   "afterhours_pct": -0.11543955532091754
+  },
+  "SPY": {
+   "prev_close": 728.08,
+   "open": 724.81,
+   "high": 725.64,
+   "low": 718.92,
+   "close": 721.05,
+   "change_pct": -0.9655532359081564,
+   "open_gap_pct": -0.4491264696187325,
+   "afterhours_last": 720.15,
+   "afterhours_pct": -0.12481797378822712
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-07T21:31:23Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+   "summary": "NVIDIA announced it will miss the filing deadline for its quarterly report for the period ended October 25, 2026, citing material weaknesses in its internal control over financial reporting.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html"
+  },
+  {
+   "time": "2026-12-07T19:02:09Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "StoneX Lowers Broadcom Price Target to $425",
+   "summary": "StoneX has revised its price target for Broadcom Inc. shares, reducing it from $545 to $425.",
+   "url": "https://www.moomoo.com/stock/AVGO-US?chain_id=Name1K9-3FXPhg.1lhdifg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSMCI-US%22%7D"
+  },
+  {
+   "time": "2026-12-07T12:31:48Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions",
+   "summary": "Reply S.p.A. and Intel have partnered to help organizations migrate enterprise applications and develop AI solutions on Amazon Web Services.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/reply-intel-collaborate-on-aws-cloud-modernization-and-ai-solutions-1036828117"
+  },
+  {
+   "time": "2026-12-07T12:31:32Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
+   "summary": "NVIDIA CEO Jensen Huang is reportedly scheduled to testify before the U.S. House Intelligence Committee on December 10, 2026.",
+   "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to"
+  },
+  {
+   "time": "2026-12-07T11:31:24Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+   "summary": "Bernstein analyst Mark Li downgraded Micron Technology, Inc. (MU) stock to market-perform from outperform and reduced the price target to $760.00 from $1300.00.",
+   "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip"
+  }
+ ]
+}
