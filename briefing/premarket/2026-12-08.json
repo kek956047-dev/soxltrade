@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T09:25:11.305790-05:00",
+ "prev_close": {
+  "SOXL": 33.36,
+  "SOXS": 52.44,
+  "NVDA": 130.87,
+  "AMD": 428.69,
+  "TSM": 340.8,
+  "QQQ": 644.16
+ },
+ "premarket": {
+  "SOXL": 34.4269,
+  "SOXS": 50.71,
+  "NVDA": 132.0077,
+  "AMD": 435.64,
+  "TSM": 343.9,
+  "QQQ": 647.1275
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 3.1981414868105684,
+   "SOXS": -3.299008390541569
+  },
+  "confident": false,
+  "hit_rate": 64,
+  "reason": "SOXL 프리장 +3.2% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)"
+ },
+ "context": {
+  "NVDA": 0.8693359822724789,
+  "AMD": 1.6212181296507922,
+  "TSM": 0.9096244131455267,
+  "QQQ": 0.4606774714356776
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 10.66,
+  "prev_move": 12.67,
+  "gap_abs": 3.2,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-08T12:31:59Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Analysts Adjust Price Targets for Micron Technology",
+   "summary": "Financial analysts from Stifel and HSBC have updated their price targets for Micron Technology, reflecting current market assessments.",
+   "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-micron-technology-to-1-000-from-1-500-ce7850dad88bf223"
+  },
+  {
+   "time": "2026-12-08T12:31:59Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Exits 'Crucial' Consumer Business",
+   "summary": "Micron Technology has exited its 'Crucial' consumer brand business to focus on growing demand for AI-related memory solutions.",
+   "url": "https://www.varindia.com/news/Micron-exits-%E2%80%98Crucial%E2%80%99-consumer-business-as-AI-memory-demand-grows"
+  },
+  {
+   "time": "2026-12-08T12:31:37Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Expands into Physical AI with Robotec Deal",
+   "summary": "Advanced Micro Devices, Inc. has entered into a strategic agreement with Robotec to expand its presence in the physical artificial intelligence sector.",
+   "url": "https://www.sakustocks.com/stocks/amd"
+  },
+  {
+   "time": "2026-12-08T11:32:05Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+   "summary": "An investor has initiated legal action against the NVIDIA board, alleging a breach of fiduciary duties related to the reinstatement of CEO Jensen Huang.",
+   "url": "https://www.marketscreener.com/news/nvidia-investor-accuses-board-of-breaching-duties-in-reinstating-ceo-jensen-huang-ce7850dad98cf621"
+  },
+  {
+   "time": "2026-12-07T21:31:23Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+   "summary": "NVIDIA announced it will miss the filing deadline for its quarterly report for the period ended October 25, 2026, citing material weaknesses in its internal control over financial reporting.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html"
+  }
+ ]
+}

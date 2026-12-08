@@ -1,17 +1,21 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-07, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-08, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 33.8695 (prior close 38.2), -11.3%
-SOXS: 51.847 (prior close 46.41), +11.7%
-Other premarket moves: NVDA -5.9%, AMD -5.5%, TSM -3.7%, QQQ -1.1%
-Rule-based call: SOXS - SOXS 프리장 +11.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.66%, prior-day SOXL move 19.79%, gap 11.72%)
+SOXL: 34.4269 (prior close 33.36), +3.2%
+SOXS: 50.71 (prior close 52.44), -3.3%
+Other premarket moves: NVDA +0.9%, AMD +1.6%, TSM +0.9%, QQQ +0.5%
+Rule-based call: SOXL - SOXL 프리장 +3.2% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)
+-6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.66%, prior-day SOXL move 12.67%, gap 3.2%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-07 12:31 UTC | INTC | Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions
-  Reply S.p.A. and Intel have partnered to help organizations migrate enterprise applications and develop AI solutions on Amazon Web Services.
-- 2026-12-07 12:31 UTC | NVDA | NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony
-  NVIDIA CEO Jensen Huang is reportedly scheduled to testify before the U.S. House Intelligence Committee on December 10, 2026.
-- 2026-12-07 11:31 UTC | MU | Bernstein Downgrades Micron Technology to Market-Perform
-  Bernstein analyst Mark Li downgraded Micron Technology, Inc. (MU) stock to market-perform from outperform and reduced the price target to $760.00 from $1300.00.
+- 2026-12-08 12:31 UTC | MU | Analysts Adjust Price Targets for Micron Technology
+  Financial analysts from Stifel and HSBC have updated their price targets for Micron Technology, reflecting current market assessments.
+- 2026-12-08 12:31 UTC | MU | Micron Exits 'Crucial' Consumer Business
+  Micron Technology has exited its 'Crucial' consumer brand business to focus on growing demand for AI-related memory solutions.
+- 2026-12-08 12:31 UTC | AMD | AMD Expands into Physical AI with Robotec Deal
+  Advanced Micro Devices, Inc. has entered into a strategic agreement with Robotec to expand its presence in the physical artificial intelligence sector.
+- 2026-12-08 11:32 UTC | NVDA | NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement
+  An investor has initiated legal action against the NVIDIA board, alleging a breach of fiduciary duties related to the reinstatement of CEO Jensen Huang.
+- 2026-12-07 21:31 UTC | NVDA | NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting
+  NVIDIA announced it will miss the filing deadline for its quarterly report for the period ended October 25, 2026, citing material weaknesses in its internal control over financial reporting.
