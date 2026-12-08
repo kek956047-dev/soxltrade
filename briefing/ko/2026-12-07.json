@@ -1,9 +1,17 @@
 {
- "opinion": {"lean": "SOXS", "text": "SOXS 프리장 +11.7% 갭, 엔비디아·AMD 5%대 하락에 마이크론 투자의견 강등까지 겹쳐 SOXS 우세."},
- "stop_risk": {"level": "높음", "text": "5일 변동폭 10.7%·전일 19.8% 급변에 갭 11.7%, 강등 뉴스 하나가 갭 원인이라 기준(27%) 유지."},
+ "opinion": {
+  "lean": "SOXS",
+  "text": "SOXS 프리장 +11.7% 갭, 엔비디아·AMD 5%대 하락에 마이크론 투자의견 강등까지 겹쳐 SOXS 우세."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "5일 변동폭 10.7%·전일 19.8% 급변에 갭 11.7%, 강등 뉴스 하나가 갭 원인이라 기준(27%) 유지."
+ },
  "headlines": {
   "Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions": "리플라이와 인텔, AWS 클라우드 솔루션 위한 전략적 협력 발표",
   "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony": "엔비디아 젠슨 황 CEO, 12월 10일 하원 정보위원회 증언 예정",
-  "Bernstein Downgrades Micron Technology to Market-Perform": "번스타인, 마이크론 투자의견 시장수익률 수준으로 하향"
+  "Bernstein Downgrades Micron Technology to Market-Perform": "번스타인, 마이크론 투자의견 시장수익률 수준으로 하향",
+  "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting": "엔비디아, 재무보고 내부통제 중대 결함 공시하며 NT 10-Q 제출",
+  "StoneX Lowers Broadcom Price Target to $425": "StoneX, 브로드컴 목표주가 425달러로 하향"
  }
 }
