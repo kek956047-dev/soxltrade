@@ -1,0 +1,11 @@
+{
+ "opinion": {"lean": "HOLD", "text": "SOXL 갭 +3.2%로 경계선 수준이고 예정된 지표 발표도 없어 방향 근거가 약합니다."},
+ "stop_risk": {"level": "높음", "text": "최근 5일 변동폭 10.7%, 전일 12.7% 급등 탓에 기준치 높음 유지. 엔비디아 악재 뉴스는 변수."},
+ "headlines": {
+  "Analysts Adjust Price Targets for Micron Technology": "애널리스트들, 마이크론 목표주가 조정",
+  "Micron Exits 'Crucial' Consumer Business": "마이크론, '크루셜' 소비자 사업에서 철수",
+  "AMD Expands into Physical AI with Robotec Deal": "AMD, 로보텍 계약으로 피지컬 AI 분야 확대",
+  "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement": "엔비디아 투자자, CEO 복귀 관련 이사회 상대로 소송 제기",
+  "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting": "엔비디아, 재무보고 중대한 미비점 공시하며 NT 10-Q 제출"
+ }
+}
