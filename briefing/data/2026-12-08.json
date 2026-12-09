@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T20:10:02.746797-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 33.36,
+   "open": 34.33,
+   "high": 34.89,
+   "low": 31.7,
+   "close": 32.6766,
+   "change_pct": -2.0485611510791313,
+   "open_gap_pct": 2.907673860911264,
+   "afterhours_last": 32.2933,
+   "afterhours_pct": -1.1730106559433962
+  },
+  "SOXS": {
+   "prev_close": 52.44,
+   "open": 50.91,
+   "high": 55.0694,
+   "low": 50.02,
+   "close": 53.55,
+   "change_pct": 2.116704805491998,
+   "open_gap_pct": -2.91762013729977,
+   "afterhours_last": 54.1273,
+   "afterhours_pct": 1.0780578898226034
+  },
+  "NVDA": {
+   "prev_close": 130.87,
+   "open": 130.71,
+   "high": 132.93,
+   "low": 128.75,
+   "close": 129.72,
+   "change_pct": -0.8787346221441172,
+   "open_gap_pct": -0.12225873003743892,
+   "afterhours_last": 130.05,
+   "afterhours_pct": 0.25439407955598625
+  },
+  "AMD": {
+   "prev_close": 428.69,
+   "open": 433.2,
+   "high": 433.5899,
+   "low": 414.68,
+   "close": 418.9023,
+   "change_pct": -2.2831649910191487,
+   "open_gap_pct": 1.052042268305775,
+   "afterhours_last": 417.15,
+   "afterhours_pct": -0.41830756240776035
+  },
+  "AVGO": {
+   "prev_close": 310.22,
+   "open": 312.39,
+   "high": 315.1,
+   "low": 305.55,
+   "close": 312.045,
+   "change_pct": 0.5882921797434104,
+   "open_gap_pct": 0.6995035781058423,
+   "afterhours_last": 311.45,
+   "afterhours_pct": -0.19067762662436927
+  },
+  "MU": {
+   "prev_close": 678.12,
+   "open": 682.305,
+   "high": 688.56,
+   "low": 658.35,
+   "close": 665.0,
+   "change_pct": -1.9347608092962876,
+   "open_gap_pct": 0.6171474075384875,
+   "afterhours_last": 659.61,
+   "afterhours_pct": -0.8105263157894727
+  },
+  "TSM": {
+   "prev_close": 340.8,
+   "open": 343.35,
+   "high": 347.65,
+   "low": 337.42,
+   "close": 337.63,
+   "change_pct": -0.9301643192488274,
+   "open_gap_pct": 0.7482394366197243,
+   "afterhours_last": 337.552,
+   "afterhours_pct": -0.023102212481107554
+  },
+  "SOXX": {
+   "prev_close": 131.86,
+   "open": 133.27,
+   "high": 133.9,
+   "low": 129.6801,
+   "close": 130.94,
+   "change_pct": -0.6977096920976922,
+   "open_gap_pct": 1.0693159411496955,
+   "afterhours_last": 130.54,
+   "afterhours_pct": -0.3054834275240559
+  },
+  "QQQ": {
+   "prev_close": 644.16,
+   "open": 646.22,
+   "high": 652.18,
+   "low": 643.97,
+   "close": 649.66,
+   "change_pct": 0.8538251366120297,
+   "open_gap_pct": 0.31979632389469437,
+   "afterhours_last": 647.7155,
+   "afterhours_pct": -0.29931040852136936
+  },
+  "SPY": {
+   "prev_close": 721.14,
+   "open": 722.79,
+   "high": 725.8195,
+   "low": 719.36,
+   "close": 724.37,
+   "change_pct": 0.447901933050443,
+   "open_gap_pct": 0.22880439304433509,
+   "afterhours_last": 722.35,
+   "afterhours_pct": -0.2788630119966329
+  }
+ },
+ "events_today": [],
+ "events_next": [
+  "FOMC 금리결정 14:00"
+ ],
+ "bot_pick": "SOXL",
+ "bot_stopped": true,
+ "news": [
+  {
+   "time": "2026-12-08T22:31:29Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
+   "summary": "NVIDIA is reportedly cooperating with law enforcement and the US government regarding ongoing investigations.",
+   "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government"
+  },
+  {
+   "time": "2026-12-08T22:31:24Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Announces Executive Appointments and Organizational Changes",
+   "summary": "AMD has promoted several key executives to new leadership roles and announced planned retirements for 2027 as part of a strategic organizational shift.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html"
+  },
+  {
+   "time": "2026-12-08T19:02:06Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
+   "summary": "The U.S. Department of Justice has charged three individuals with conspiring to illegally divert advanced NVIDIA technology to China in violation of export restrictions.",
+   "url": "https://www.marketscreener.com/news/three-defendants-charged-by-doj-with-conspiring-to-divert-nvidia-technology-to-china-in-superseding-ce7850dadd8df12c"
+  },
+  {
+   "time": "2026-12-08T16:32:39Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions",
+   "summary": "The Dutch Trade Minister is visiting the United States to formally oppose proposed legislation that would further restrict ASML's ability to export semiconductor manufacturing equipment to China.",
+   "url": "https://www.marketscreener.com/news/dutch-trade-minister-heads-to-us-to-oppose-bill-further-tightening-asml-export-to-china-ce7850dada81f427"
+  },
+  {
+   "time": "2026-12-08T16:01:54Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI",
+   "summary": "Duality Technologies, Intel, and Red Hat have announced a collaboration to enable secure, customer-controlled sovereign AI across hybrid cloud environments.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261208ln14677/duality-collaborates-with-intel-and-red-hat-to-enable-customer-controlled-sovereign-ai-across-hybrid-environments"
+  },
+  {
+   "time": "2026-12-08T16:01:52Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Reco Announces Integration with NVIDIA OpenShell",
+   "summary": "Reco has launched a new security integration for NVIDIA OpenShell to help enforce security policies for AI agents.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417345/0/en/reco-builds-agent-runtime-security-integration-for-nvidia-openshell.html"
+  },
+  {
+   "time": "2026-12-08T14:31:26Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Participates in Funding Round for Ceres",
+   "summary": "Micron Technology participated in a funding round for Ceres, a company developing photonic silicon chips for AI inference workloads.",
+   "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html"
+  },
+  {
+   "time": "2026-12-08T12:31:59Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Analysts Adjust Price Targets for Micron Technology",
+   "summary": "Financial analysts from Stifel and HSBC have updated their price targets for Micron Technology, reflecting current market assessments.",
+   "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-micron-technology-to-1-000-from-1-500-ce7850dad88bf223"
+  },
+  {
+   "time": "2026-12-08T12:31:59Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Exits 'Crucial' Consumer Business",
+   "summary": "Micron Technology has exited its 'Crucial' consumer brand business to focus on growing demand for AI-related memory solutions.",
+   "url": "https://www.varindia.com/news/Micron-exits-%E2%80%98Crucial%E2%80%99-consumer-business-as-AI-memory-demand-grows"
+  },
+  {
+   "time": "2026-12-08T12:31:37Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Expands into Physical AI with Robotec Deal",
+   "summary": "Advanced Micro Devices, Inc. has entered into a strategic agreement with Robotec to expand its presence in the physical artificial intelligence sector.",
+   "url": "https://www.sakustocks.com/stocks/amd"
+  },
+  {
+   "time": "2026-12-08T11:32:05Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+   "summary": "An investor has initiated legal action against the NVIDIA board, alleging a breach of fiduciary duties related to the reinstatement of CEO Jensen Huang.",
+   "url": "https://www.marketscreener.com/news/nvidia-investor-accuses-board-of-breaching-duties-in-reinstating-ceo-jensen-huang-ce7850dad98cf621"
+  }
+ ]
+}
