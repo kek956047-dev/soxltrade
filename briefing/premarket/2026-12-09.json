@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T09:25:11.411346-05:00",
+ "prev_close": {
+  "SOXL": 32.65,
+  "SOXS": 53.51,
+  "NVDA": 129.86,
+  "AMD": 418.96,
+  "TSM": 337.64,
+  "QQQ": 649.73
+ },
+ "premarket": {
+  "SOXL": 32.1659,
+  "SOXS": 54.35,
+  "NVDA": 130.72,
+  "AMD": 417.351,
+  "TSM": 340.52,
+  "QQQ": 647.12
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": -1.482695252679933,
+   "SOXS": 1.56980003737619
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": 0.6622516556291203,
+  "AMD": -0.3840462096620145,
+  "TSM": 0.8529795047980127,
+  "QQQ": -0.401705323749868
+ },
+ "events": [
+  "FOMC 금리결정 14:00"
+ ],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 10.06,
+  "prev_move": 2.02,
+  "gap_abs": 1.57,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-09T13:01:36Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA and Nokia Advance Distributed Intelligence Networks",
+   "summary": "NVIDIA and Nokia are expanding their collaboration on AI-driven network optimization, utilizing digital twin technology to enhance 5G and future 6G network performance.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "2026-12-09T12:32:26Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "RBC Cuts Price Target on Micron Technology to $1,000 From $1,500",
+   "summary": "RBC has lowered its price target for Micron Technology, Inc. while maintaining an Outperform rating.",
+   "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-micron-technology-to-1-000-from-1-500-keeps-outperform-rating-ce7850dad08efe2c"
+  },
+  {
+   "time": "2026-12-09T12:31:38Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
+   "summary": "Nokia and SK Telecom are utilizing NVIDIA's Aerial Omniverse Digital Twin platform to simulate and optimize 5G network performance.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "2026-12-09T12:01:23Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Executive Reports Insider Share Purchase",
+   "summary": "Chue-San Yoo, a Vice President at Taiwan Semiconductor Manufacturing Company Limited, reported the purchase of 54 shares of the company's stock.",
+   "url": "https://www.quantisnow.com/insight/vp-chue-san-yoo-bought-3788-worth-of-shares-54-units-6821676"
+  },
+  {
+   "time": "2026-12-09T11:31:36Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion",
+   "summary": "Micron Technology has promoted Lu Donghui to the position of Senior Vice President, where he will oversee the company's global manufacturing expansion and capacity construction initiatives.",
+   "url": "https://news.pchome.com.tw/cat/finance"
+  },
+  {
+   "time": "2026-12-09T10:01:30Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
+   "summary": "ASML has publicly stated its concern regarding potential new US trade restrictions on semiconductor equipment exports.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372"
+  },
+  {
+   "time": "2026-12-08T22:31:29Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
+   "summary": "NVIDIA is reportedly cooperating with law enforcement and the US government regarding ongoing investigations.",
+   "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government"
+  },
+  {
+   "time": "2026-12-08T22:31:24Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Announces Executive Appointments and Organizational Changes",
+   "summary": "AMD has promoted several key executives to new leadership roles and announced planned retirements for 2027 as part of a strategic organizational shift.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html"
+  }
+ ]
+}
