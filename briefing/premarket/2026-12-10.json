@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T09:25:11.077319-05:00",
+ "prev_close": {
+  "SOXL": 36.05,
+  "SOXS": 47.62,
+  "NVDA": 132.82,
+  "AMD": 437.85,
+  "TSM": 341.43,
+  "QQQ": 653.69
+ },
+ "premarket": {
+  "SOXL": 33.8596,
+  "SOXS": 50.8153,
+  "NVDA": 130.96,
+  "AMD": 426.48,
+  "TSM": 334.7,
+  "QQQ": 644.715
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -6.076005547850205,
+   "SOXS": 6.709995800084001
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +6.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -1.4003915073031115,
+  "AMD": -2.5967797190818764,
+  "TSM": -1.9711214597428528,
+  "QQQ": -1.3729749575486894
+ },
+ "events": [
+  "CPI 발표 08:30"
+ ],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 10.78,
+  "prev_move": 10.89,
+  "gap_abs": 6.71,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-10T13:02:49Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+   "summary": "NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26"
+  },
+  {
+   "time": "2026-12-10T12:35:40Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+   "summary": "Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction"
+  },
+  {
+   "time": "2026-12-10T12:32:08Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Citigroup Adjusts Intel Price Target to $90",
+   "summary": "Citigroup has lowered its price target for Intel Corporation from $100 to $90 while maintaining a Buy rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intel-to-90-from-100-keeps-buy-rating-ce7850dbd088f421"
+  },
+  {
+   "time": "2026-12-10T12:32:05Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Citigroup Adjusts Price Target on Micron Technology",
+   "summary": "Citigroup has revised its price target for Micron Technology, Inc. from $1,300 to $1,000 while maintaining a \"Buy\" rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-micron-technology-to-1-000-from-1-300-keeps-buy-rating-ce7850dbd08bf020"
+  },
+  {
+   "time": "2026-12-10T12:31:51Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Citigroup Adjusts Price Target on Advanced Micro Devices to $720",
+   "summary": "Citigroup has lowered its price target for Advanced Micro Devices, Inc. from $800 to $720 while maintaining a \"Buy\" rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-advanced-micro-devices-to-720-from-800-keeps-buy-rating-ce7850dbd088f621"
+  },
+  {
+   "time": "2026-12-10T11:01:26Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Q3 2026 Market Share and Revenue Growth",
+   "summary": "TSMC's global foundry market share reached 74% in the third quarter of 2026, with quarterly revenue rising 16.2% to $46.7 billion.",
+   "url": "https://www.moomoo.com/news/post/1007227822/chip-giant-dominates-taiwan-semiconductor-s-foundry-market-share-rises"
+  },
+  {
+   "time": "2026-12-10T09:31:49Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Reports November 2026 Revenue Growth",
+   "summary": "TSMC announced its revenue for November 2026, reporting a significant year-over-year increase driven by strong demand for artificial intelligence chips.",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-s-revenue-rises-in-november-ce7850dbde80f524"
+  },
+  {
+   "time": "2026-12-10T03:01:33Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
+   "summary": "AMD has officially appointed AI expert Fei-Fei Li as Executive Vice President and Chief Scientist to lead the company's research division.",
+   "url": "https://www.moomoo.com/news/post/1007181763/fei-fei-li-assumes-new-role-appointed-as-amd-vice"
+  },
+  {
+   "time": "2026-12-10T03:01:29Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron",
+   "summary": "RBC Capital Markets analyst Srini Pajjuri stated that the DRAM upcycle is likely to continue for another four to five quarters, citing strong demand from the artificial intelligence sector.",
+   "url": "https://news.futunn.com/hk/post/1006950396/micron-s-stock-is-bouncing-back-from-a-bruising-selloff"
+  },
+  {
+   "time": "2026-12-10T01:01:18Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Warns of Prolonged PC Industry Downturn",
+   "summary": "Intel has cautioned that the personal computer industry may face its worst two-year period on record as AI infrastructure investments drive up memory prices.",
+   "url": "https://www.bigstocks.com/release/60892"
+  }
+ ]
+}

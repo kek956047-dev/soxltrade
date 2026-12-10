@@ -1,27 +1,31 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-09, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-10, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 32.1659 (prior close 32.65), -1.5%
-SOXS: 54.35 (prior close 53.51), +1.6%
-Other premarket moves: NVDA +0.7%, AMD -0.4%, TSM +0.9%, QQQ -0.4%
-Rule-based call: HOLD (no gap >= 3%) - 두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.06%, prior-day SOXL move 2.02%, gap 1.57%)
-Scheduled today (ET): FOMC 금리결정 14:00
+SOXL: 33.8596 (prior close 36.05), -6.1%
+SOXS: 50.8153 (prior close 47.62), +6.7%
+Other premarket moves: NVDA -1.4%, AMD -2.6%, TSM -2.0%, QQQ -1.4%
+Rule-based call: SOXS - SOXS 프리장 +6.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.78%, prior-day SOXL move 10.89%, gap 6.71%)
+Scheduled today (ET): CPI 발표 08:30
 
 [Overnight news, newest first]
-- 2026-12-09 13:01 UTC | NVDA | NVIDIA and Nokia Advance Distributed Intelligence Networks
-  NVIDIA and Nokia are expanding their collaboration on AI-driven network optimization, utilizing digital twin technology to enhance 5G and future 6G network performance.
-- 2026-12-09 12:32 UTC | MU | RBC Cuts Price Target on Micron Technology to $1,000 From $1,500
-  RBC has lowered its price target for Micron Technology, Inc. while maintaining an Outperform rating.
-- 2026-12-09 12:31 UTC | NVDA | Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology
-  Nokia and SK Telecom are utilizing NVIDIA's Aerial Omniverse Digital Twin platform to simulate and optimize 5G network performance.
-- 2026-12-09 12:01 UTC | TSM | TSMC Executive Reports Insider Share Purchase
-  Chue-San Yoo, a Vice President at Taiwan Semiconductor Manufacturing Company Limited, reported the purchase of 54 shares of the company's stock.
-- 2026-12-09 11:31 UTC | MU | Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion
-  Micron Technology has promoted Lu Donghui to the position of Senior Vice President, where he will oversee the company's global manufacturing expansion and capacity construction initiatives.
-- 2026-12-09 10:01 UTC | ASML | ASML Expresses Concern Over Potential Tightening of US Export Controls
-  ASML has publicly stated its concern regarding potential new US trade restrictions on semiconductor equipment exports.
-- 2026-12-08 22:31 UTC | NVDA | NVIDIA Cooperating with Law Enforcement and US Government
-  NVIDIA is reportedly cooperating with law enforcement and the US government regarding ongoing investigations.
-- 2026-12-08 22:31 UTC | AMD | AMD Announces Executive Appointments and Organizational Changes
-  AMD has promoted several key executives to new leadership roles and announced planned retirements for 2027 as part of a strategic organizational shift.
+- 2026-12-10 13:02 UTC | NVDA | NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks
+  NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.
+- 2026-12-10 12:35 UTC | NVDA | NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia
+  Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.
+- 2026-12-10 12:32 UTC | INTC | Citigroup Adjusts Intel Price Target to $90
+  Citigroup has lowered its price target for Intel Corporation from $100 to $90 while maintaining a Buy rating.
+- 2026-12-10 12:32 UTC | MU | Citigroup Adjusts Price Target on Micron Technology
+  Citigroup has revised its price target for Micron Technology, Inc. from $1,300 to $1,000 while maintaining a "Buy" rating.
+- 2026-12-10 12:31 UTC | AMD | Citigroup Adjusts Price Target on Advanced Micro Devices to $720
+  Citigroup has lowered its price target for Advanced Micro Devices, Inc. from $800 to $720 while maintaining a "Buy" rating.
+- 2026-12-10 11:01 UTC | TSM | TSMC Q3 2026 Market Share and Revenue Growth
+  TSMC's global foundry market share reached 74% in the third quarter of 2026, with quarterly revenue rising 16.2% to $46.7 billion.
+- 2026-12-10 09:31 UTC | TSM | TSMC Reports November 2026 Revenue Growth
+  TSMC announced its revenue for November 2026, reporting a significant year-over-year increase driven by strong demand for artificial intelligence chips.
+- 2026-12-10 03:01 UTC | AMD | Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist
+  AMD has officially appointed AI expert Fei-Fei Li as Executive Vice President and Chief Scientist to lead the company's research division.
+- 2026-12-10 03:01 UTC | MU | RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron
+  RBC Capital Markets analyst Srini Pajjuri stated that the DRAM upcycle is likely to continue for another four to five quarters, citing strong demand from the artificial intelligence sector.
+- 2026-12-10 01:01 UTC | INTC | Intel Warns of Prolonged PC Industry Downturn
+  Intel has cautioned that the personal computer industry may face its worst two-year period on record as AI infrastructure investments drive up memory prices.
