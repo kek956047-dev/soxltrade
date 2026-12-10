@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T20:10:11.213113-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 32.65,
+   "open": 32.03,
+   "high": 36.31,
+   "low": 31.97,
+   "close": 36.235,
+   "change_pct": 10.980091883614085,
+   "open_gap_pct": -1.8989280245022888,
+   "afterhours_last": 36.67,
+   "afterhours_pct": 1.2004967572788905
+  },
+  "SOXS": {
+   "prev_close": 53.51,
+   "open": 54.45,
+   "high": 54.61,
+   "low": 47.57,
+   "close": 47.61,
+   "change_pct": -11.025976452999442,
+   "open_gap_pct": 1.756680994206694,
+   "afterhours_last": 47.13,
+   "afterhours_pct": -1.00819155639571
+  },
+  "NVDA": {
+   "prev_close": 129.86,
+   "open": 129.96,
+   "high": 134.39,
+   "low": 128.76,
+   "close": 132.91,
+   "change_pct": 2.3486831972893807,
+   "open_gap_pct": 0.07700600646849409,
+   "afterhours_last": 134.75,
+   "afterhours_pct": 1.3843954555714522
+  },
+  "AMD": {
+   "prev_close": 418.96,
+   "open": 415.51,
+   "high": 438.28,
+   "low": 414.67,
+   "close": 437.98,
+   "change_pct": 4.539812869963722,
+   "open_gap_pct": -0.8234676341416836,
+   "afterhours_last": 440.3366,
+   "afterhours_pct": 0.538061098680287
+  },
+  "AVGO": {
+   "prev_close": 312.04,
+   "open": 311.56,
+   "high": 318.05,
+   "low": 306.69,
+   "close": 316.44,
+   "change_pct": 1.4100756313293106,
+   "open_gap_pct": -0.15382643250866357,
+   "afterhours_last": 325.71,
+   "afterhours_pct": 2.9294653014789507
+  },
+  "MU": {
+   "prev_close": 665.15,
+   "open": 664.01,
+   "high": 739.76,
+   "low": 664.01,
+   "close": 739.1,
+   "change_pct": 11.117792979027286,
+   "open_gap_pct": -0.17138991204991294,
+   "afterhours_last": 739.0,
+   "afterhours_pct": -0.013529968881076382
+  },
+  "TSM": {
+   "prev_close": 337.64,
+   "open": 338.875,
+   "high": 342.295,
+   "low": 332.3,
+   "close": 341.21,
+   "change_pct": 1.057339177822536,
+   "open_gap_pct": 0.3657741973699835,
+   "afterhours_last": 343.75,
+   "afterhours_pct": 0.7444096011254064
+  },
+  "SOXX": {
+   "prev_close": 130.95,
+   "open": 130.16,
+   "high": 135.88,
+   "low": 130.09,
+   "close": 135.81,
+   "change_pct": 3.711340206185576,
+   "open_gap_pct": -0.6032836960671917,
+   "afterhours_last": 136.33,
+   "afterhours_pct": 0.3828878580369732
+  },
+  "QQQ": {
+   "prev_close": 649.73,
+   "open": 646.68,
+   "high": 655.39,
+   "low": 641.4,
+   "close": 653.84,
+   "change_pct": 0.6325704523417519,
+   "open_gap_pct": -0.4694257614701547,
+   "afterhours_last": 653.89,
+   "afterhours_pct": 0.007647130796528678
+  },
+  "SPY": {
+   "prev_close": 724.36,
+   "open": 722.22,
+   "high": 727.64,
+   "low": 714.55,
+   "close": 724.64,
+   "change_pct": 0.038654812524163695,
+   "open_gap_pct": -0.2954332100060686,
+   "afterhours_last": 724.52,
+   "afterhours_pct": -0.016559947008165654
+  }
+ },
+ "events_today": [
+  "FOMC 금리결정 14:00"
+ ],
+ "events_next": [
+  "CPI 발표 08:30"
+ ],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-10T01:01:18Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Warns of Prolonged PC Industry Downturn",
+   "summary": "Intel has cautioned that the personal computer industry may face its worst two-year period on record as AI infrastructure investments drive up memory prices.",
+   "url": "https://www.bigstocks.com/release/60892"
+  },
+  {
+   "time": "2026-12-09T22:31:37Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
+   "summary": "NVIDIA has filed its Form 10-Q for the quarter ended October 25, 2026, following a previously requested extension, disclosing material weaknesses in financial reporting and information regarding CEO Jensen Huang's personal relationships.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q"
+  },
+  {
+   "time": "2026-12-09T22:31:27Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Reports Fiscal Fourth-Quarter 2026 Financial Results and Announces $20 Billion Buyback Authorization",
+   "summary": "Broadcom beat analyst expectations for its fiscal fourth quarter with $35.44 billion in revenue and $3.91 adjusted EPS, while also authorizing a new $20 billion share repurchase program.",
+   "url": "https://www.morningstar.com/news/dow-jones/202612099216/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-4q-revenue"
+  },
+  {
+   "time": "2026-12-09T21:32:06Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Reports Fiscal Q4 2026 Financial Results and Increases Dividend",
+   "summary": "Broadcom announced fiscal fourth-quarter 2026 results that exceeded analyst expectations for both revenue and earnings, while providing a strong revenue outlook for the first quarter of 2027.",
+   "url": "https://www.marketscreener.com/news/broadcom-fiscal-q4-adjusted-earnings-revenue-rise-guides-q1-ce7850dbdd88f22d"
+  },
+  {
+   "time": "2026-12-09T19:03:09Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology Share Repurchase Restrictions Expire",
+   "summary": "Micron Technology's share repurchase restrictions, previously imposed due to CHIPS Act subsidies, have expired, allowing the company to execute its $35.16 billion buyback authorization.",
+   "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1lhj28g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FByteDance-Ecosystem-BK1266%22%7D"
+  },
+  {
+   "time": "2026-12-09T13:01:36Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA and Nokia Advance Distributed Intelligence Networks",
+   "summary": "NVIDIA and Nokia are expanding their collaboration on AI-driven network optimization, utilizing digital twin technology to enhance 5G and future 6G network performance.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "2026-12-09T12:32:26Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "RBC Cuts Price Target on Micron Technology to $1,000 From $1,500",
+   "summary": "RBC has lowered its price target for Micron Technology, Inc. while maintaining an Outperform rating.",
+   "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-micron-technology-to-1-000-from-1-500-keeps-outperform-rating-ce7850dad08efe2c"
+  },
+  {
+   "time": "2026-12-09T12:31:38Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
+   "summary": "Nokia and SK Telecom are utilizing NVIDIA's Aerial Omniverse Digital Twin platform to simulate and optimize 5G network performance.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "2026-12-09T12:01:23Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Executive Reports Insider Share Purchase",
+   "summary": "Chue-San Yoo, a Vice President at Taiwan Semiconductor Manufacturing Company Limited, reported the purchase of 54 shares of the company's stock.",
+   "url": "https://www.quantisnow.com/insight/vp-chue-san-yoo-bought-3788-worth-of-shares-54-units-6821676"
+  },
+  {
+   "time": "2026-12-09T11:31:36Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion",
+   "summary": "Micron Technology has promoted Lu Donghui to the position of Senior Vice President, where he will oversee the company's global manufacturing expansion and capacity construction initiatives.",
+   "url": "https://news.pchome.com.tw/cat/finance"
+  },
+  {
+   "time": "2026-12-09T10:01:30Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
+   "summary": "ASML has publicly stated its concern regarding potential new US trade restrictions on semiconductor equipment exports.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372"
+  }
+ ]
+}
