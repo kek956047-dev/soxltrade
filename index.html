@@ -775,10 +775,10 @@ async function init() {
   setAsOf();
 }
 
-const GATE_PASSWORD = '3333';
+const GATE_PASSWORD = '5000';
 
 function unlockDashboard() {
-  try { sessionStorage.setItem('soxl-unlocked-v2', '1'); } catch (e) {}  // shared with briefing.html
+  try { sessionStorage.setItem('soxl-unlocked-v3', '1'); } catch (e) {}  // shared with briefing.html
   document.getElementById('gate').remove();
   document.querySelector('.wrap').style.display = 'block';
   init();
@@ -796,7 +796,7 @@ document.getElementById('gate-form').addEventListener('submit', e => {
   }
 });
 let alreadyUnlocked = false;
-try { alreadyUnlocked = sessionStorage.getItem('soxl-unlocked-v2') === '1'; } catch (e) {}
+try { alreadyUnlocked = sessionStorage.getItem('soxl-unlocked-v3') === '1'; } catch (e) {}
 if (alreadyUnlocked) unlockDashboard();
 window.addEventListener('resize', () => { if (!DATA) return; buildCompareChart(); buildLsChart(); drawBarForTab(document.querySelector('.tab-btn.active').dataset.key); });
 </script>
