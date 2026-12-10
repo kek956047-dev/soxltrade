@@ -1,0 +1,12 @@
+{
+ "opinion": {"lean": "SOXS", "text": "SOXS 프리장 +6.7% 갭에 엔비디아 수출통제 점검·씨티 목표가 하향 헤드라인이 겹쳐 SOXS 우세 흐름."},
+ "stop_risk": {"level": "높음", "text": "최근 변동성 큼·큰 갭, 엔비디아 규제 이슈가 장중 번복될 여지로 기준선 유지."},
+ "headlines": {
+  "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks": "엔비디아, 규제·소송 위험 속 대만 납품분 내부 점검",
+  "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia": "엔비디아 투자 Nscale, 웨스트버지니아 데이터센터 건설 중단",
+  "Citigroup Adjusts Intel Price Target to $90": "씨티그룹, 인텔 목표주가 90달러로 조정",
+  "Citigroup Adjusts Price Target on Micron Technology": "씨티그룹, 마이크론 목표주가 조정",
+  "Citigroup Adjusts Price Target on Advanced Micro Devices to $720": "씨티그룹, AMD 목표주가 720달러로 조정",
+  "TSMC Q3 2026 Market Share and Revenue Growth": "TSMC, 2026년 3분기 점유율·매출 성장세 기록"
+ }
+}
