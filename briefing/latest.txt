@@ -1,31 +1,23 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-10, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-11, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 33.8596 (prior close 36.05), -6.1%
-SOXS: 50.8153 (prior close 47.62), +6.7%
-Other premarket moves: NVDA -1.4%, AMD -2.6%, TSM -2.0%, QQQ -1.4%
-Rule-based call: SOXS - SOXS 프리장 +6.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.78%, prior-day SOXL move 10.89%, gap 6.71%)
-Scheduled today (ET): CPI 발표 08:30
+SOXL: 31.5205 (prior close 30.56), +3.1%
+SOXS: 53.3281 (prior close 54.81), -2.7%
+Other premarket moves: NVDA +0.4%, AMD +0.9%, TSM -0.2%, QQQ +0.2%
+Rule-based call: SOXL - SOXL 프리장 +3.1% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)
+-6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.99%, prior-day SOXL move 15.68%, gap 3.14%)
+Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-10 13:02 UTC | NVDA | NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks
-  NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.
-- 2026-12-10 12:35 UTC | NVDA | NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia
-  Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.
-- 2026-12-10 12:32 UTC | INTC | Citigroup Adjusts Intel Price Target to $90
-  Citigroup has lowered its price target for Intel Corporation from $100 to $90 while maintaining a Buy rating.
-- 2026-12-10 12:32 UTC | MU | Citigroup Adjusts Price Target on Micron Technology
-  Citigroup has revised its price target for Micron Technology, Inc. from $1,300 to $1,000 while maintaining a "Buy" rating.
-- 2026-12-10 12:31 UTC | AMD | Citigroup Adjusts Price Target on Advanced Micro Devices to $720
-  Citigroup has lowered its price target for Advanced Micro Devices, Inc. from $800 to $720 while maintaining a "Buy" rating.
-- 2026-12-10 11:01 UTC | TSM | TSMC Q3 2026 Market Share and Revenue Growth
-  TSMC's global foundry market share reached 74% in the third quarter of 2026, with quarterly revenue rising 16.2% to $46.7 billion.
-- 2026-12-10 09:31 UTC | TSM | TSMC Reports November 2026 Revenue Growth
-  TSMC announced its revenue for November 2026, reporting a significant year-over-year increase driven by strong demand for artificial intelligence chips.
-- 2026-12-10 03:01 UTC | AMD | Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist
-  AMD has officially appointed AI expert Fei-Fei Li as Executive Vice President and Chief Scientist to lead the company's research division.
-- 2026-12-10 03:01 UTC | MU | RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron
-  RBC Capital Markets analyst Srini Pajjuri stated that the DRAM upcycle is likely to continue for another four to five quarters, citing strong demand from the artificial intelligence sector.
-- 2026-12-10 01:01 UTC | INTC | Intel Warns of Prolonged PC Industry Downturn
-  Intel has cautioned that the personal computer industry may face its worst two-year period on record as AI infrastructure investments drive up memory prices.
+- 2026-12-11 13:02 UTC | NVDA | President Capital Adjusts NVIDIA Price Target to $185
+  President Capital has lowered its price target for NVIDIA Corporation from $220 to $185.
+- 2026-12-11 11:32 UTC | MU | Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory
+  Micron Technology has announced the dispatch of qualified samples of its LPDDR6 memory, marking a key step in the rollout of its next-generation memory technology.
+- 2026-12-11 11:31 UTC | NVDA | NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal
+  NVIDIA CEO Jensen Huang appeared before a closed-door Congressional hearing to address security failures involving the diversion of high-end AI chips to China.
+- 2026-12-11 01:01 UTC | NVDA | CEO Jensen Huang Testifies Before House Intelligence Committee
+  NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.
+- 2026-12-11 01:01 UTC | AVGO | Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance
+  Broadcom reported October-quarter revenue of $35.4 billion, exceeding analyst expectations, and raised its 2027 AI revenue outlook to $125 billion.
+- 2026-12-10 22:31 UTC | NVDA | NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers
+  NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.

@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T09:25:11.944265-05:00",
+ "prev_close": {
+  "SOXL": 30.56,
+  "SOXS": 54.81,
+  "NVDA": 125.57,
+  "AMD": 407.45,
+  "TSM": 324.26,
+  "QQQ": 632.6
+ },
+ "premarket": {
+  "SOXL": 31.5205,
+  "SOXS": 53.3281,
+  "NVDA": 126.12,
+  "AMD": 411.0,
+  "TSM": 323.7,
+  "QQQ": 634.16
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 3.142997382198942,
+   "SOXS": -2.703703703703708
+  },
+  "confident": false,
+  "hit_rate": 64,
+  "reason": "SOXL 프리장 +3.1% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)"
+ },
+ "context": {
+  "NVDA": 0.4380027076531068,
+  "AMD": 0.8712725487789896,
+  "TSM": -0.17270091901560036,
+  "QQQ": 0.2466013278533019
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 11.99,
+  "prev_move": 15.68,
+  "gap_abs": 3.14,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-11T13:02:33Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "President Capital Adjusts NVIDIA Price Target to $185",
+   "summary": "President Capital has lowered its price target for NVIDIA Corporation from $220 to $185.",
+   "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d"
+  },
+  {
+   "time": "2026-12-11T11:32:20Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
+   "summary": "Micron Technology has announced the dispatch of qualified samples of its LPDDR6 memory, marking a key step in the rollout of its next-generation memory technology.",
+   "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324"
+  },
+  {
+   "time": "2026-12-11T11:31:23Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+   "summary": "NVIDIA CEO Jensen Huang appeared before a closed-door Congressional hearing to address security failures involving the diversion of high-end AI chips to China.",
+   "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/"
+  },
+  {
+   "time": "2026-12-11T01:01:41Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+   "summary": "NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.",
+   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence"
+  },
+  {
+   "time": "2026-12-11T01:01:36Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+   "summary": "Broadcom reported October-quarter revenue of $35.4 billion, exceeding analyst expectations, and raised its 2027 AI revenue outlook to $125 billion.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client"
+  },
+  {
+   "time": "2026-12-10T22:31:57Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+   "summary": "NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.",
+   "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323"
+  }
+ ]
+}
