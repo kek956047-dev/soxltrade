@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T20:10:11.692463-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 36.05,
+   "open": 34.44,
+   "high": 37.35,
+   "low": 30.45,
+   "close": 30.555,
+   "change_pct": -15.242718446601932,
+   "open_gap_pct": -4.466019417475731,
+   "afterhours_last": 30.28,
+   "afterhours_pct": -0.9000163639338865
+  },
+  "SOXS": {
+   "prev_close": 47.62,
+   "open": 50.01,
+   "high": 55.24,
+   "low": 46.1718,
+   "close": 55.115,
+   "change_pct": 15.739185216295692,
+   "open_gap_pct": 5.018899622007567,
+   "afterhours_last": 55.6994,
+   "afterhours_pct": 1.0603284042456584
+  },
+  "NVDA": {
+   "prev_close": 132.82,
+   "open": 130.735,
+   "high": 132.89,
+   "low": 125.08,
+   "close": 125.52,
+   "change_pct": -5.496160216834811,
+   "open_gap_pct": -1.5697937057671862,
+   "afterhours_last": 125.15,
+   "afterhours_pct": -0.2947737412364537
+  },
+  "AMD": {
+   "prev_close": 437.85,
+   "open": 430.04,
+   "high": 446.5,
+   "low": 404.1,
+   "close": 407.02,
+   "change_pct": -7.041224163526327,
+   "open_gap_pct": -1.7837158844353107,
+   "afterhours_last": 405.95,
+   "afterhours_pct": -0.2628863446513696
+  },
+  "AVGO": {
+   "prev_close": 316.37,
+   "open": 323.915,
+   "high": 345.7,
+   "low": 322.03,
+   "close": 322.24,
+   "change_pct": 1.8554224483990245,
+   "open_gap_pct": 2.384865821664506,
+   "afterhours_last": 320.3,
+   "afterhours_pct": -0.6020357497517392
+  },
+  "MU": {
+   "prev_close": 739.08,
+   "open": 725.5,
+   "high": 776.73,
+   "low": 705.0,
+   "close": 708.95,
+   "change_pct": -4.076689938842881,
+   "open_gap_pct": -1.8374194945066868,
+   "afterhours_last": 711.37,
+   "afterhours_pct": 0.34134988363072605
+  },
+  "TSM": {
+   "prev_close": 341.43,
+   "open": 334.5,
+   "high": 340.58,
+   "low": 323.66,
+   "close": 324.305,
+   "change_pct": -5.01566939050464,
+   "open_gap_pct": -2.0296986205078693,
+   "afterhours_last": 323.2,
+   "afterhours_pct": -0.3407286350811778
+  },
+  "SOXX": {
+   "prev_close": 135.55,
+   "open": 133.55,
+   "high": 137.2,
+   "low": 128.56,
+   "close": 128.72,
+   "change_pct": -5.038731095536708,
+   "open_gap_pct": -1.4754703061600871,
+   "afterhours_last": 128.3,
+   "afterhours_pct": -0.326289620882525
+  },
+  "QQQ": {
+   "prev_close": 653.69,
+   "open": 646.71,
+   "high": 657.43,
+   "low": 631.66,
+   "close": 632.42,
+   "change_pct": -3.2538359161070396,
+   "open_gap_pct": -1.0677844238094591,
+   "afterhours_last": 630.37,
+   "afterhours_pct": -0.3241516713576309
+  },
+  "SPY": {
+   "prev_close": 724.75,
+   "open": 717.96,
+   "high": 725.58,
+   "low": 702.75,
+   "close": 703.42,
+   "change_pct": -2.943083822007597,
+   "open_gap_pct": -0.9368747844084147,
+   "afterhours_last": 702.81,
+   "afterhours_pct": -0.08671917204515767
+  }
+ },
+ "events_today": [
+  "CPI 발표 08:30"
+ ],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": true,
+ "news": [
+  {
+   "time": "2026-12-11T01:01:41Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+   "summary": "NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.",
+   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence"
+  },
+  {
+   "time": "2026-12-11T01:01:36Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+   "summary": "Broadcom reported October-quarter revenue of $35.4 billion, exceeding analyst expectations, and raised its 2027 AI revenue outlook to $125 billion.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client"
+  },
+  {
+   "time": "2026-12-10T22:31:57Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+   "summary": "NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.",
+   "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323"
+  },
+  {
+   "time": "2026-12-10T20:01:22Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security",
+   "summary": "Aleria, an NVIDIA Cloud Partner, announced plans to implement the NVIDIA OpenShell Reference Architecture to enhance AI agent security for government and enterprise clients in the Gulf Cooperation Council (GCC) region.",
+   "url": "https://www.finanzwire.com/press-release/aleria-to-adopt-nvidia-openshell-reference-architecture-to-advance-ai-agent-security-across-the-gcc-8PdpUCvKZBj"
+  },
+  {
+   "time": "2026-12-10T14:31:32Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
+   "summary": "NVIDIA has disclosed that CEO Jensen Huang is prohibited from participating in cash incentive plans through fiscal 2028 and forfeited unvested equity awards upon his resignation in November.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on"
+  },
+  {
+   "time": "2026-12-10T13:02:49Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+   "summary": "NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26"
+  },
+  {
+   "time": "2026-12-10T12:35:40Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+   "summary": "Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction"
+  },
+  {
+   "time": "2026-12-10T12:32:08Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Citigroup Adjusts Intel Price Target to $90",
+   "summary": "Citigroup has lowered its price target for Intel Corporation from $100 to $90 while maintaining a Buy rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intel-to-90-from-100-keeps-buy-rating-ce7850dbd088f421"
+  },
+  {
+   "time": "2026-12-10T12:32:05Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Citigroup Adjusts Price Target on Micron Technology",
+   "summary": "Citigroup has revised its price target for Micron Technology, Inc. from $1,300 to $1,000 while maintaining a \"Buy\" rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-micron-technology-to-1-000-from-1-300-keeps-buy-rating-ce7850dbd08bf020"
+  },
+  {
+   "time": "2026-12-10T12:31:51Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Citigroup Adjusts Price Target on Advanced Micro Devices to $720",
+   "summary": "Citigroup has lowered its price target for Advanced Micro Devices, Inc. from $800 to $720 while maintaining a \"Buy\" rating.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-advanced-micro-devices-to-720-from-800-keeps-buy-rating-ce7850dbd088f621"
+  },
+  {
+   "time": "2026-12-10T11:01:26Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Q3 2026 Market Share and Revenue Growth",
+   "summary": "TSMC's global foundry market share reached 74% in the third quarter of 2026, with quarterly revenue rising 16.2% to $46.7 billion.",
+   "url": "https://www.moomoo.com/news/post/1007227822/chip-giant-dominates-taiwan-semiconductor-s-foundry-market-share-rises"
+  },
+  {
+   "time": "2026-12-10T09:31:49Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Reports November 2026 Revenue Growth",
+   "summary": "TSMC announced its revenue for November 2026, reporting a significant year-over-year increase driven by strong demand for artificial intelligence chips.",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-s-revenue-rises-in-november-ce7850dbde80f524"
+  },
+  {
+   "time": "2026-12-10T03:01:33Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
+   "summary": "AMD has officially appointed AI expert Fei-Fei Li as Executive Vice President and Chief Scientist to lead the company's research division.",
+   "url": "https://www.moomoo.com/news/post/1007181763/fei-fei-li-assumes-new-role-appointed-as-amd-vice"
+  },
+  {
+   "time": "2026-12-10T03:01:29Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron",
+   "summary": "RBC Capital Markets analyst Srini Pajjuri stated that the DRAM upcycle is likely to continue for another four to five quarters, citing strong demand from the artificial intelligence sector.",
+   "url": "https://news.futunn.com/hk/post/1006950396/micron-s-stock-is-bouncing-back-from-a-bruising-selloff"
+  },
+  {
+   "time": "2026-12-10T01:01:18Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Warns of Prolonged PC Industry Downturn",
+   "summary": "Intel has cautioned that the personal computer industry may face its worst two-year period on record as AI infrastructure investments drive up memory prices.",
+   "url": "https://www.bigstocks.com/release/60892"
+  }
+ ]
+}
