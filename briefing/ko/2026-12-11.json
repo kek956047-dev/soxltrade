@@ -1,9 +1,24 @@
-{"opinion":{"lean":"SOXL","text":"브로드컴 실적·AI 매출 전망 상향에 SOXL 프리장 +3.1% 갭. 갭 유지 시 SOXL 매수 쪽으로 기움."},
-"stop_risk":{"level":"높음","text":"최근 5일 변동폭 12%, 전일 +15.7% 급등으로 기준치(27%) 유지. 엔비디아 청문회 뉴스 변수."},
-"headlines":{
-"President Capital Adjusts NVIDIA Price Target to $185":"프레지던트 캐피털, 엔비디아 목표주가 $220→$185로 하향",
-"Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory":"마이크론, LPDDR6 메모리 인증 샘플 출하 예정",
-"NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal":"엔비디아 젠슨 황 CEO, 칩 밀반입 논란 관련 의회 증언",
-"CEO Jensen Huang Testifies Before House Intelligence Committee":"젠슨 황 CEO, 하원 정보위원회 증언",
-"Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance":"브로드컴, 10월 분기 실적 발표…AI 매출 전망 상향",
-"NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers":"엔비디아, 지역 클라우드 업체 공급 컴퓨터 소유권 유지"}}
+{
+ "opinion": {
+  "lean": "SOXL",
+  "text": "브로드컴 실적·AI 매출 전망 상향에 SOXL 프리장 +3.1% 갭. 갭 유지 시 SOXL 매수 쪽으로 기움."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 변동폭 12%, 전일 +15.7% 급등으로 기준치(27%) 유지. 엔비디아 청문회 뉴스 변수."
+ },
+ "headlines": {
+  "President Capital Adjusts NVIDIA Price Target to $185": "프레지던트 캐피털, 엔비디아 목표주가 $220→$185로 하향",
+  "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory": "마이크론, LPDDR6 메모리 인증 샘플 출하 예정",
+  "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal": "엔비디아 젠슨 황 CEO, 칩 밀반입 논란 관련 의회 증언",
+  "CEO Jensen Huang Testifies Before House Intelligence Committee": "젠슨 황 CEO, 하원 정보위원회 증언",
+  "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance": "브로드컴, 10월 분기 실적 발표…AI 매출 전망 상향",
+  "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers": "엔비디아, 지역 클라우드 업체 공급 컴퓨터 소유권 유지",
+  "Rothschild & Co Redburn Adjusts Broadcom Price Target": "로스차일드 레드번, 브로드컴 목표주가 $398.47→$403.34로 조정",
+  "NVIDIA Faces Securities Class Action Lawsuits": "엔비디아, 증권 집단소송 직면",
+  "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks": "엔비디아, 지연된 FY2027 3분기 10-Q 제출…내부통제·규제 리스크 공시",
+  "AMD and Sabi Announce Collaboration for Brain-AI Interface": "AMD, 사비와 뇌-AI 인터페이스 협력 발표",
+  "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao": "엔비디아 연계 메가스피드, 슈웨이 샤오와 거래한 것으로 보도",
+  "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips": "헌터브룩 조사, AMD 칩 서버의 잠재적 규정 준수 우려 지적"
+ }
+}
