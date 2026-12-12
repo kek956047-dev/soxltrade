@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T20:10:11.686918-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 30.56,
+   "open": 31.486,
+   "high": 34.76,
+   "low": 30.54,
+   "close": 34.1033,
+   "change_pct": 11.594568062827214,
+   "open_gap_pct": 3.030104712041881,
+   "afterhours_last": 34.28,
+   "afterhours_pct": 0.5181316764066857
+  },
+  "SOXS": {
+   "prev_close": 54.81,
+   "open": 53.54,
+   "high": 55.1441,
+   "low": 47.55,
+   "close": 48.73,
+   "change_pct": -11.092866265280065,
+   "open_gap_pct": -2.317095420543702,
+   "afterhours_last": 48.4,
+   "afterhours_pct": -0.6772009029345383
+  },
+  "NVDA": {
+   "prev_close": 125.57,
+   "open": 125.345,
+   "high": 128.92,
+   "low": 123.88,
+   "close": 127.41,
+   "change_pct": 1.4653181492394696,
+   "open_gap_pct": -0.17918292585807905,
+   "afterhours_last": 128.19,
+   "afterhours_pct": 0.6121968448316473
+  },
+  "AMD": {
+   "prev_close": 407.45,
+   "open": 408.31,
+   "high": 424.4,
+   "low": 402.69,
+   "close": 420.4,
+   "change_pct": 3.1783040863909706,
+   "open_gap_pct": 0.21106884280279736,
+   "afterhours_last": 421.49,
+   "afterhours_pct": 0.2592768791627176
+  },
+  "AVGO": {
+   "prev_close": 322.66,
+   "open": 329.77,
+   "high": 353.22,
+   "low": 329.5,
+   "close": 350.705,
+   "change_pct": 8.69181181429366,
+   "open_gap_pct": 2.2035579247504877,
+   "afterhours_last": 351.99,
+   "afterhours_pct": 0.36640481316205786
+  },
+  "MU": {
+   "prev_close": 709.77,
+   "open": 727.62,
+   "high": 764.42,
+   "low": 719.56,
+   "close": 756.45,
+   "change_pct": 6.576778393000549,
+   "open_gap_pct": 2.5148991926962294,
+   "afterhours_last": 764.99,
+   "afterhours_pct": 1.1289576310397287
+  },
+  "TSM": {
+   "prev_close": 324.26,
+   "open": 323.21,
+   "high": 332.0699,
+   "low": 321.81,
+   "close": 330.75,
+   "change_pct": 2.001480293591573,
+   "open_gap_pct": -0.3238142231542618,
+   "afterhours_last": 331.88,
+   "afterhours_pct": 0.3416477702191889
+  },
+  "SOXX": {
+   "prev_close": 128.74,
+   "open": 130.03,
+   "high": 134.69,
+   "low": 128.76,
+   "close": 133.76,
+   "change_pct": 3.8993319869504273,
+   "open_gap_pct": 1.002019574335855,
+   "afterhours_last": 134.3,
+   "afterhours_pct": 0.40370813397130334
+  },
+  "QQQ": {
+   "prev_close": 632.6,
+   "open": 633.65,
+   "high": 645.28,
+   "low": 631.675,
+   "close": 640.39,
+   "change_pct": 1.2314258615238716,
+   "open_gap_pct": 0.1659816629781874,
+   "afterhours_last": 642.07,
+   "afterhours_pct": 0.2623401364793443
+  },
+  "SPY": {
+   "prev_close": 703.5,
+   "open": 702.88,
+   "high": 711.43,
+   "low": 701.79,
+   "close": 705.37,
+   "change_pct": 0.26581378820185186,
+   "open_gap_pct": -0.08813077469793651,
+   "afterhours_last": 708.19,
+   "afterhours_pct": 0.3997901810397497
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-12T01:01:57Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Rothschild & Co Redburn Adjusts Broadcom Price Target",
+   "summary": "Rothschild & Co Redburn updated its price target for Broadcom Inc. to $403.34 from $398.47.",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-broadcom-price-target-to-403-34-from-398-47-ce7850d9d98bf226"
+  },
+  {
+   "time": "2026-12-12T01:01:38Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Faces Securities Class Action Lawsuits",
+   "summary": "Multiple law firms have announced class-action lawsuits against NVIDIA following disclosures regarding internal control failures and export-compliance risks.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "2026-12-11T22:31:31Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
+   "summary": "NVIDIA filed its delayed quarterly report, confirming ineffective disclosure controls and ongoing investigations by federal and state authorities.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "2026-12-11T19:02:01Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface",
+   "summary": "Sabi and AMD have announced a collaboration to integrate Sabi's Brain-AI interface technology with AMD Ryzen AI processors for local personal AI inference.",
+   "url": "https://www.quantisnow.com/insight/sabi-builds-on-device-ai-models-for-brain-computer-interfaces-powered-by-6825477"
+  },
+  {
+   "time": "2026-12-11T14:32:41Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
+   "summary": "Reports indicate that Megaspeed, a company linked to NVIDIA, engaged in business dealings with Shuwei Shao despite prior denials of such involvement.",
+   "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c"
+  },
+  {
+   "time": "2026-12-11T14:31:40Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
+   "summary": "An investigation by Hunterbrook revealed that several server manufacturers are selling products built with AMD chips that contain firmware nearly identical to that of a blacklisted company.",
+   "url": "https://natlawreview.com/press-releases/kaplan-fox-kilsheimer-llp-alerts-investors-advanced-micro-devices-inc-amd"
+  },
+  {
+   "time": "2026-12-11T13:02:33Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "President Capital Adjusts NVIDIA Price Target to $185",
+   "summary": "President Capital has lowered its price target for NVIDIA Corporation from $220 to $185.",
+   "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d"
+  },
+  {
+   "time": "2026-12-11T11:32:20Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
+   "summary": "Micron Technology has announced the dispatch of qualified samples of its LPDDR6 memory, marking a key step in the rollout of its next-generation memory technology.",
+   "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324"
+  },
+  {
+   "time": "2026-12-11T11:31:23Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+   "summary": "NVIDIA CEO Jensen Huang appeared before a closed-door Congressional hearing to address security failures involving the diversion of high-end AI chips to China.",
+   "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/"
+  },
+  {
+   "time": "2026-12-11T01:01:41Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+   "summary": "NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.",
+   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence"
+  },
+  {
+   "time": "2026-12-11T01:01:36Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+   "summary": "Broadcom reported October-quarter revenue of $35.4 billion, exceeding analyst expectations, and raised its 2027 AI revenue outlook to $125 billion.",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client"
+  }
+ ]
+}
