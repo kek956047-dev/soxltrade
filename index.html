@@ -20,7 +20,6 @@
     --series-jun:  #eb6834;
     --series-hee:  #1baf7a;
     --series-ls:   #6250d6;
-    --series-kh:   #b8860b;
     --pos: #2a78d6;
     --neg: #e34948;
     --good-text: #006300;
@@ -42,7 +41,6 @@
       --series-jun:  #d95926;
       --series-hee:  #199e70;
       --series-ls:   #9085e9;
-      --series-kh:   #d9a93a;
       --pos: #3987e5;
       --neg: #e66767;
       --good-text: #0ca30c;
@@ -64,7 +62,6 @@
     --series-jun:  #d95926;
     --series-hee:  #199e70;
     --series-ls:   #9085e9;
-    --series-kh:   #d9a93a;
     --pos: #3987e5;
     --neg: #e66767;
     --good-text: #0ca30c;
@@ -236,7 +233,7 @@
   <header class="page-head">
     <div>
       <h1>드롭아웃 트레이더 실적</h1>
-      <p>SOXL/SOXS 데이트레이딩 전략 — 한투 실계좌 3개(연·준·희) + LS증권 미러 계좌 · KH 계좌는 별도(총계 제외)</p>
+      <p>SOXL/SOXS 데이트레이딩 전략 — 한투 실계좌 3개(연·준·희) + LS증권 미러 계좌</p>
       <div class="asof" id="asof"></div>
     </div>
     <nav class="site-nav" aria-label="페이지">
@@ -317,9 +314,6 @@ const ACCOUNTS = [
   { key: 'real3', color: 'var(--series-jun)',  raw: '#eb6834', baseHistory: [['0000-00-00', 2_000_000], ['2026-11-16', 4_000_000]] },
   { key: 'real4', color: 'var(--series-hee)',  raw: '#1baf7a', baseHistory: [['0000-00-00', 2_000_000], ['2026-11-16', 4_000_000]] },
 ];
-// 2026-12-07: KH -- shown on its own (tile + tab), never in the total, the
-// flip card or the 3-account comparison chart. Fixed 590만원 budget.
-const KH = { key: 'real6', color: 'var(--series-kh)', raw: '#b8860b', base: 5_900_000 };
 const baseAt = (history, date) => {
   let b = history[0][1];
   for (const [d, v] of history) { if (date >= d) b = v; else break; }
@@ -433,16 +427,6 @@ function buildTiles() {
         <div class="principal">원금 ${fmtKRW(curBase)}</div>
       </div>`);
   });
-  const kh = DATA[KH.key], khS = kh ? kh.series : [];
-  const khFinal = khS.length ? khS[khS.length - 1].cumulative : 0;
-  const khWins = khS.filter(r => r.pnl > 0).length;
-  rows.push(`
-    <div class="tile">
-      <div class="tile-top"><span class="dot" style="background:${KH.color}"></span><span class="label">KH 계좌 (별도)</span></div>
-      <div class="value">${fmtKRW(khFinal)}</div>
-      <div class="sub ${khFinal >= 0 ? 'good' : 'bad'}">${khS.length ? `${fmtPct(khFinal / KH.base * 100)} · 승률 ${(khWins/khS.length*100).toFixed(0)}% (${khS.length}일)` : '12/07부터 거래 시작'}</div>
-      <div class="principal">원금 ${fmtKRW(KH.base)} · 총계 제외</div>
-    </div>`);
   const ls = DATA.ls_mirror, lsS = ls.series;
   const lsFinal = lsS[lsS.length - 1].cumulative;
   const lsPct = lsFinal / LS_BASE_KRW * 100;
@@ -461,7 +445,7 @@ function buildTiles() {
     <div class="tile" style="border-color:var(--ink-primary);">
       <div class="tile-top"><span class="dot" style="background:var(--ink-primary)"></span><span class="label">총계 (4계좌 합산)</span></div>
       <div class="value">${fmtKRW(totalFinal)}</div>
-      <div class="sub ${totalFinal >= 0 ? 'good' : 'bad'}">연+준+희+LS (KH 제외)</div>
+      <div class="sub ${totalFinal >= 0 ? 'good' : 'bad'}">연+준+희+LS</div>
     </div>`);
   wrap.innerHTML = rows.join('');
 }
@@ -684,7 +668,6 @@ function buildTabs() {
   const panelsWrap = document.getElementById('tab-panels');
   const defs = [
     ...ACCOUNTS.map(a => ({ key: a.key, label: DATA[a.key].label, color: a.raw, currency: 'KRW' })),
-    ...(DATA[KH.key] ? [{ key: KH.key, label: 'KH', color: KH.raw, currency: 'KRW' }] : []),
     { key: 'ls_mirror', label: 'LS', color: '#6250d6', currency: 'KRW' },
     { key: 'total', label: '총계', color: 'var(--ink-primary)', currency: 'KRW' },
   ];
