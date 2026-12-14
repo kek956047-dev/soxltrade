@@ -1,0 +1,10 @@
+{
+ "opinion": {"lean": "HOLD", "text": "SOXL 갭 +1.6%, SOXS -0.3%로 3% 미만이고 예정 이벤트도 없어 09:30~09:35 움직임에 달려 있습니다."},
+ "stop_risk": {"level": "높음", "text": "최근 5일 평균 변동폭 12.8%, 전일 11.6% 급등락으로 기준선(높음) 유지, 뉴스는 중립적입니다."},
+ "headlines": {
+  "ASML Supplier Sindhauser Materials Removed From China Sanctions List": "ASML 공급사 신하우저 머티리얼즈, 중국 제재 명단서 제외",
+  "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400": "웨드부시, 마이크론 목표주가 $1,400에서 $1,200으로 하향",
+  "BofA Global Research Adjusts AMD Price Target": "BofA 글로벌리서치, AMD 목표주가 조정",
+  "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore": "브로드컴 후원 벤처, 싱가포르에 유리 기판 시범 라인 구축 계획"
+ }
+}
