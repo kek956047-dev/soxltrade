@@ -1,23 +1,19 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-11, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-14, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 31.5205 (prior close 30.56), +3.1%
-SOXS: 53.3281 (prior close 54.81), -2.7%
-Other premarket moves: NVDA +0.4%, AMD +0.9%, TSM -0.2%, QQQ +0.2%
-Rule-based call: SOXL - SOXL 프리장 +3.1% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)
--6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.99%, prior-day SOXL move 15.68%, gap 3.14%)
+SOXL: 34.2603 (prior close 33.73), +1.6%
+SOXS: 48.46 (prior close 48.62), -0.3%
+Other premarket moves: NVDA -0.1%, AMD +0.2%, TSM +0.2%, QQQ +0.2%
+Rule-based call: HOLD (no gap >= 3%) - 두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)
+-6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 12.83%, prior-day SOXL move 11.61%, gap 1.57%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-11 13:02 UTC | NVDA | President Capital Adjusts NVIDIA Price Target to $185
-  President Capital has lowered its price target for NVIDIA Corporation from $220 to $185.
-- 2026-12-11 11:32 UTC | MU | Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory
-  Micron Technology has announced the dispatch of qualified samples of its LPDDR6 memory, marking a key step in the rollout of its next-generation memory technology.
-- 2026-12-11 11:31 UTC | NVDA | NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal
-  NVIDIA CEO Jensen Huang appeared before a closed-door Congressional hearing to address security failures involving the diversion of high-end AI chips to China.
-- 2026-12-11 01:01 UTC | NVDA | CEO Jensen Huang Testifies Before House Intelligence Committee
-  NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.
-- 2026-12-11 01:01 UTC | AVGO | Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance
-  Broadcom reported October-quarter revenue of $35.4 billion, exceeding analyst expectations, and raised its 2027 AI revenue outlook to $125 billion.
-- 2026-12-10 22:31 UTC | NVDA | NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers
-  NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.
+- 2026-12-14 13:01 UTC | ASML | ASML Supplier Sindhauser Materials Removed From China Sanctions List
+  Beijing has lifted export restrictions on Sindhauser Materials GmbH, a German company that supplies components to ASML Holding N.V.
+- 2026-12-14 12:31 UTC | MU | Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400
+  Wedbush has lowered its price target for Micron Technology, Inc. from $1,400 to $1,200 while maintaining an Outperform rating.
+- 2026-12-14 12:31 UTC | AMD | BofA Global Research Adjusts AMD Price Target
+  BofA Global Research has lowered its price objective for Advanced Micro Devices, Inc. from $700 to $550.
+- 2026-12-14 11:31 UTC | AVGO | Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore
+  Advanced Substrate Technologies, a venture backed by Broadcom and Toppan, plans to establish a glass substrate pilot line in Singapore in 2027.

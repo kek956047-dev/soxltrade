@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T09:25:11.779586-05:00",
+ "prev_close": {
+  "SOXL": 33.73,
+  "SOXS": 48.62,
+  "NVDA": 127.53,
+  "AMD": 420.28,
+  "TSM": 330.97,
+  "QQQ": 640.57
+ },
+ "premarket": {
+  "SOXL": 34.2603,
+  "SOXS": 48.46,
+  "NVDA": 127.3464,
+  "AMD": 421.1,
+  "TSM": 331.6298,
+  "QQQ": 642.1712
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": 1.5721909279573287,
+   "SOXS": -0.32908268202385127
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": -0.14396612561750066,
+  "AMD": 0.19510802322262322,
+  "TSM": 0.19935341571741816,
+  "QQQ": 0.24996487503317066
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 12.83,
+  "prev_move": 11.61,
+  "gap_abs": 1.57,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-14T13:01:40Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+   "summary": "Beijing has lifted export restrictions on Sindhauser Materials GmbH, a German company that supplies components to ASML Holding N.V.",
+   "url": "https://www.marketscreener.com/news/asml-supplier-sindhauser-materials-removed-from-china-sanctions-list-ce7850d9d08dff2c"
+  },
+  {
+   "time": "2026-12-14T12:31:48Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400",
+   "summary": "Wedbush has lowered its price target for Micron Technology, Inc. from $1,400 to $1,200 while maintaining an Outperform rating.",
+   "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121"
+  },
+  {
+   "time": "2026-12-14T12:31:30Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "BofA Global Research Adjusts AMD Price Target",
+   "summary": "BofA Global Research has lowered its price objective for Advanced Micro Devices, Inc. from $700 to $550.",
+   "url": "https://www.moomoo.com/hans/news/flash/1007519053/advanced-micro-devices-bofa-global-research-cuts-price-objective-to"
+  },
+  {
+   "time": "2026-12-14T11:31:29Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore",
+   "summary": "Advanced Substrate Technologies, a venture backed by Broadcom and Toppan, plans to establish a glass substrate pilot line in Singapore in 2027.",
+   "url": "https://www.koreaherald.com/article/10969134"
+  }
+ ]
+}
