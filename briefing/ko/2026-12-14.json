@@ -1,10 +1,22 @@
 {
- "opinion": {"lean": "HOLD", "text": "SOXL 갭 +1.6%, SOXS -0.3%로 3% 미만이고 예정 이벤트도 없어 09:30~09:35 움직임에 달려 있습니다."},
- "stop_risk": {"level": "높음", "text": "최근 5일 평균 변동폭 12.8%, 전일 11.6% 급등락으로 기준선(높음) 유지, 뉴스는 중립적입니다."},
+ "opinion": {
+  "lean": "HOLD",
+  "text": "SOXL 갭 +1.6%, SOXS -0.3%로 3% 미만이고 예정 이벤트도 없어 09:30~09:35 움직임에 달려 있습니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 평균 변동폭 12.8%, 전일 11.6% 급등락으로 기준선(높음) 유지, 뉴스는 중립적입니다."
+ },
  "headlines": {
   "ASML Supplier Sindhauser Materials Removed From China Sanctions List": "ASML 공급사 신하우저 머티리얼즈, 중국 제재 명단서 제외",
   "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400": "웨드부시, 마이크론 목표주가 $1,400에서 $1,200으로 하향",
   "BofA Global Research Adjusts AMD Price Target": "BofA 글로벌리서치, AMD 목표주가 조정",
-  "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore": "브로드컴 후원 벤처, 싱가포르에 유리 기판 시범 라인 구축 계획"
+  "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore": "브로드컴 후원 벤처, 싱가포르에 유리 기판 시범 라인 구축 계획",
+  "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner": "엔비디아 젠슨 황 CEO, G20 정상회의 만찬 참석",
+  "Stifel Maintains Buy Rating and $725 Price Target for AMD": "스티펠, AMD 매수 의견·목표주가 $725 유지",
+  "Micron Technology Officer Proposes Sale of Common Stock": "마이크론 임원, 보통주 매도 계획 제출",
+  "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200": "모건스탠리, 마이크론 목표주가 $1,200에서 $1,080으로 조정",
+  "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware": "엑사스케일 랩스, 엔비디아 하드웨어 활용 5,900만 달러 규모 GPU 컴퓨팅 계약 발표",
+  "QuickLogic Announces Contract for eFPGA IP on Intel 18A-P Process": "퀵로직, 인텔 18A-P 공정 기반 eFPGA IP 계약 발표"
  }
 }
