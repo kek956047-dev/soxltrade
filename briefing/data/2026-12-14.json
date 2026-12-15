@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T20:10:11.704701-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 33.73,
+   "open": 33.84,
+   "high": 36.41,
+   "low": 30.63,
+   "close": 30.64,
+   "change_pct": -9.160984286984874,
+   "open_gap_pct": 0.3261191817373499,
+   "afterhours_last": 31.3595,
+   "afterhours_pct": 2.348237597911229
+  },
+  "SOXS": {
+   "prev_close": 48.62,
+   "open": 49.09,
+   "high": 53.66,
+   "low": 45.45,
+   "close": 53.65,
+   "change_pct": 10.345536816125044,
+   "open_gap_pct": 0.966680378445095,
+   "afterhours_last": 52.43,
+   "afterhours_pct": -2.2739981360671013
+  },
+  "NVDA": {
+   "prev_close": 127.53,
+   "open": 127.31,
+   "high": 129.67,
+   "low": 123.54,
+   "close": 123.55,
+   "change_pct": -3.120834313494869,
+   "open_gap_pct": -0.1725084293891621,
+   "afterhours_last": 123.93,
+   "afterhours_pct": 0.30756778632132775
+  },
+  "AMD": {
+   "prev_close": 420.28,
+   "open": 417.26,
+   "high": 438.98,
+   "low": 407.78,
+   "close": 408.435,
+   "change_pct": -2.8183591891120185,
+   "open_gap_pct": -0.7185685733320568,
+   "afterhours_last": 411.2,
+   "afterhours_pct": 0.6769743043568699
+  },
+  "AVGO": {
+   "prev_close": 350.8,
+   "open": 353.01,
+   "high": 366.17,
+   "low": 348.07,
+   "close": 348.12,
+   "change_pct": -0.7639680729760512,
+   "open_gap_pct": 0.6299885974914377,
+   "afterhours_last": 351.21,
+   "afterhours_pct": 0.8876249569113925
+  },
+  "MU": {
+   "prev_close": 756.75,
+   "open": 764.71,
+   "high": 806.34,
+   "low": 738.27,
+   "close": 739.36,
+   "change_pct": -2.2979848034357486,
+   "open_gap_pct": 1.0518665345226275,
+   "afterhours_last": 749.01,
+   "afterhours_pct": 1.3051828608526161
+  },
+  "TSM": {
+   "prev_close": 330.97,
+   "open": 330.04,
+   "high": 335.4599,
+   "low": 322.96,
+   "close": 323.1,
+   "change_pct": -2.377859020455031,
+   "open_gap_pct": -0.280992234945765,
+   "afterhours_last": 324.0,
+   "afterhours_pct": 0.278551532033422
+  },
+  "SOXX": {
+   "prev_close": 133.75,
+   "open": 133.41,
+   "high": 136.815,
+   "low": 129.25,
+   "close": 129.26,
+   "change_pct": -3.357009345794404,
+   "open_gap_pct": -0.254205607476643,
+   "afterhours_last": 130.2997,
+   "afterhours_pct": 0.8043478260869596
+  },
+  "QQQ": {
+   "prev_close": 640.57,
+   "open": 641.58,
+   "high": 650.16,
+   "low": 631.76,
+   "close": 631.8,
+   "change_pct": -1.3690931514120375,
+   "open_gap_pct": 0.15767207330970034,
+   "afterhours_last": 634.27,
+   "afterhours_pct": 0.3909465020576208
+  },
+  "SPY": {
+   "prev_close": 705.29,
+   "open": 707.55,
+   "high": 711.64,
+   "low": 697.35,
+   "close": 697.44,
+   "change_pct": -1.113017340384792,
+   "open_gap_pct": 0.3204355655120672,
+   "afterhours_last": 699.8,
+   "afterhours_pct": 0.33838036246844894
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": true,
+ "news": [
+  {
+   "time": "2026-12-14T22:32:01Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
+   "summary": "NVIDIA CEO Jensen Huang is scheduled to attend a dinner with President Trump at the upcoming G20 Summit.",
+   "url": "https://www.marketscreener.com/news/nvidia-ceo-jensen-huang-to-attend-trump-s-g20-summit-dinner-ce7850dedd88ff23"
+  },
+  {
+   "time": "2026-12-14T22:31:36Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
+   "summary": "Stifel analyst Ruben Roy has reaffirmed a 'Buy' rating and a $725 price target for Advanced Micro Devices, Inc.",
+   "url": "https://www.moomoo.com/news/post/1007526069/stifel-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+  },
+  {
+   "time": "2026-12-14T19:01:57Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology Officer Proposes Sale of Common Stock",
+   "summary": "A Micron Technology officer, Scott J. Deboer, has filed a Form 144 indicating an intent to sell 57,088 shares of company common stock.",
+   "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D"
+  },
+  {
+   "time": "2026-12-14T16:02:11Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
+   "summary": "Morgan Stanley has revised its price target for Micron Technology, lowering it from $1,200 to $1,080.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-micron-technology-to-1-080-from-1-200-ce7850ded888f426"
+  },
+  {
+   "time": "2026-12-14T16:01:22Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware",
+   "summary": "Exascale Labs Holdings Inc. has entered into two three-year compute service agreements with Fluxion AI, Inc. that will utilize 416 NVIDIA B300 GPUs.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9895156/exascale-announces-approximately-59-million-in-three-year-gpu-compute-agreements-with-fluxion-ai"
+  },
+  {
+   "time": "2026-12-14T14:31:31Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "QuickLogic Announces Contract for eFPGA IP on Intel 18A-P Process",
+   "summary": "QuickLogic Corporation has secured a mid-six-figure contract for its floating-point libraries supporting its eFPGA technology on Intel's 18A-P process node.",
+   "url": "https://www.prnewswire.com/news-releases/quicklogic-announces-new-contract-for-signal-processing-ip-supporting-its-efpga-on-intel-18a-p-302966352.html"
+  },
+  {
+   "time": "2026-12-14T13:01:40Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+   "summary": "Beijing has lifted export restrictions on Sindhauser Materials GmbH, a German company that supplies components to ASML Holding N.V.",
+   "url": "https://www.marketscreener.com/news/asml-supplier-sindhauser-materials-removed-from-china-sanctions-list-ce7850d9d08dff2c"
+  },
+  {
+   "time": "2026-12-14T12:31:48Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400",
+   "summary": "Wedbush has lowered its price target for Micron Technology, Inc. from $1,400 to $1,200 while maintaining an Outperform rating.",
+   "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121"
+  },
+  {
+   "time": "2026-12-14T12:31:30Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "BofA Global Research Adjusts AMD Price Target",
+   "summary": "BofA Global Research has lowered its price objective for Advanced Micro Devices, Inc. from $700 to $550.",
+   "url": "https://www.moomoo.com/hans/news/flash/1007519053/advanced-micro-devices-bofa-global-research-cuts-price-objective-to"
+  },
+  {
+   "time": "2026-12-14T11:31:29Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore",
+   "summary": "Advanced Substrate Technologies, a venture backed by Broadcom and Toppan, plans to establish a glass substrate pilot line in Singapore in 2027.",
+   "url": "https://www.koreaherald.com/article/10969134"
+  }
+ ]
+}
