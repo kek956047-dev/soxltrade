@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T09:25:11.829490-05:00",
+ "prev_close": {
+  "SOXL": 30.71,
+  "SOXS": 53.47,
+  "NVDA": 123.62,
+  "AMD": 408.5,
+  "TSM": 323.2,
+  "QQQ": 631.8
+ },
+ "premarket": {
+  "SOXL": 31.5592,
+  "SOXS": 52.06,
+  "NVDA": 123.85,
+  "AMD": 414.0,
+  "TSM": 323.266,
+  "QQQ": 637.8
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": 2.765223054379673,
+   "SOXS": -2.6369927061903775
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": 0.18605403656366537,
+  "AMD": 1.346389228886169,
+  "TSM": 0.020420792079223204,
+  "QQQ": 0.9496676163342821
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 14.67,
+  "prev_move": 10.16,
+  "gap_abs": 2.77,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-15T14:02:14Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Bank of America Updates ASML Forecasts Amid Memory Downturn Concerns",
+   "summary": "Bank of America lowered its 2028 earnings forecasts and price target for ASML, citing concerns over a potential memory industry downturn and weak upgrade demand.",
+   "url": "https://www.marketscreener.com/news/bofa-updates-asml-forecasts-amid-fy28-memory-downturn-concerns-ce7850ded08cf421"
+  },
+  {
+   "time": "2026-12-15T13:01:39Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "UBS Lowers Price Target for ASML",
+   "summary": "UBS analyst Francois-Xavier Bouvignies reduced the price target for ASML from 2400 to 1800 euros while maintaining a 'Buy' rating.",
+   "url": "https://www.finanzen.ch/analyse/asml-nv-buy-1125440"
+  },
+  {
+   "time": "2026-12-15T12:31:48Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "DZ Bank Adjusts AMD Fair Value Target",
+   "summary": "DZ Bank lowered its fair value target for AMD from $620 to $550 while maintaining a \"Buy\" rating.",
+   "url": "https://www.finanzen.ch/analyse/amd-advanced-micro-devices--kaufen-1125449"
+  },
+  {
+   "time": "2026-12-15T12:31:48Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Jefferies Maintains Buy Rating on AMD",
+   "summary": "Jefferies analyst Blayne Curtis maintained a \"Buy\" rating and a $650 price target on AMD.",
+   "url": "https://www.moomoo.com/news/post/1007623525/jefferies-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+  },
+  {
+   "time": "2026-12-15T12:31:44Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
+   "summary": "SWI Compute has partnered with GIGABYTE to deploy nearly 9,000 NVIDIA GPUs across its European AI infrastructure.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe"
+  },
+  {
+   "time": "2026-12-15T11:32:17Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Partners with Toray Engineering for Chip-Packaging Technology",
+   "summary": "Intel is collaborating with Toray Engineering to develop customized chip-packaging machines aimed at resolving manufacturing bottlenecks.",
+   "url": "https://www.marketscreener.com/news/intel-joins-toray-engineering-in-tackling-chip-packaging-bottleneck-ce7850ded18bf422"
+  },
+  {
+   "time": "2026-12-15T11:32:04Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Extends Payment Terms for Key Cloud Partners",
+   "summary": "NVIDIA has reportedly allowed major cloud customers, including Amazon and Meta, to delay payments for AI chip purchases.",
+   "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721"
+  },
+  {
+   "time": "2026-12-15T11:32:04Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Halts Shipments of Lower-End Chips to China",
+   "summary": "NVIDIA has reportedly stopped the shipment of certain lower-end chip models to the Chinese market.",
+   "url": "https://www.marketscreener.com/news/nvidia-halts-shipments-of-lower-end-chips-to-china-ce7850dede80f22d"
+  },
+  {
+   "time": "2026-12-14T22:32:01Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
+   "summary": "NVIDIA CEO Jensen Huang is scheduled to attend a dinner with President Trump at the upcoming G20 Summit.",
+   "url": "https://www.marketscreener.com/news/nvidia-ceo-jensen-huang-to-attend-trump-s-g20-summit-dinner-ce7850dedd88ff23"
+  },
+  {
+   "time": "2026-12-14T22:31:36Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
+   "summary": "Stifel analyst Ruben Roy has reaffirmed a 'Buy' rating and a $725 price target for Advanced Micro Devices, Inc.",
+   "url": "https://www.moomoo.com/news/post/1007526069/stifel-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+  }
+ ]
+}
