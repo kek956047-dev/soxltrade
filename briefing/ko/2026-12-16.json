@@ -1,0 +1,12 @@
+{
+ "opinion": {"lean": "SOXL", "text": "SOXL 프리장 +14.2% 갭, AMD +6.7%·TSM +3.4% 동반 강세. 뉴스상 특별한 반전 요인은 없음."},
+ "stop_risk": {"level": "높음", "text": "5일 평균 변동폭 14.7%에 갭 14.2%로 기준선 높음. 장중 예정 이벤트는 없어 그대로 유지."},
+ "headlines": {
+  "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips": "폰태나 경찰, 2억 달러 넘는 도난 엔비디아 칩 회수",
+  "Cantor Fitzgerald Lowers Intel Price Target to $60.00": "캔터 피츠제럴드, 인텔 목표주가 $60.00로 하향",
+  "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings": "엔비디아, CEO 관계·사업 거래 관련 뉴욕 당국 조사 직면",
+  "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition": "EU 법원, 엔비디아 Run:ai 인수에 대한 집행위 심사 취소",
+  "Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight": "브로드컴, 광자 칩 스타트업 하이퍼라이트에 500만 달러 투자",
+  "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus": "TSMC, 226억 달러 규모 칩 생산 단지 부지로 텍사스 선정"
+ }
+}
