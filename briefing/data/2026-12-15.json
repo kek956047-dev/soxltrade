@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T20:10:11.699770-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 30.71,
+   "open": 31.38,
+   "high": 33.13,
+   "low": 30.12,
+   "close": 30.14,
+   "change_pct": -1.8560729404102916,
+   "open_gap_pct": 2.1816997720612186,
+   "afterhours_last": 29.89,
+   "afterhours_pct": -0.8294625082946205
+  },
+  "SOXS": {
+   "prev_close": 53.47,
+   "open": 52.29,
+   "high": 54.53,
+   "low": 49.25,
+   "close": 54.51,
+   "change_pct": 1.945015896764546,
+   "open_gap_pct": -2.2068449597905326,
+   "afterhours_last": 54.9427,
+   "afterhours_pct": 0.7937993028802159
+  },
+  "NVDA": {
+   "prev_close": 123.62,
+   "open": 123.12,
+   "high": 123.565,
+   "low": 119.12,
+   "close": 119.13,
+   "change_pct": -3.6320983659602124,
+   "open_gap_pct": -0.40446529687753197,
+   "afterhours_last": 117.84,
+   "afterhours_pct": -1.0828506673381977
+  },
+  "AMD": {
+   "prev_close": 408.5,
+   "open": 410.35,
+   "high": 426.25,
+   "low": 403.6879,
+   "close": 415.59,
+   "change_pct": 1.735618115055071,
+   "open_gap_pct": 0.45287637698898653,
+   "afterhours_last": 412.9,
+   "afterhours_pct": -0.64727255227508
+  },
+  "AVGO": {
+   "prev_close": 348.12,
+   "open": 352.53,
+   "high": 359.22,
+   "low": 349.71,
+   "close": 349.88,
+   "change_pct": 0.5055727909916152,
+   "open_gap_pct": 1.2668045501551095,
+   "afterhours_last": 348.0,
+   "afterhours_pct": -0.5373270835715038
+  },
+  "MU": {
+   "prev_close": 739.65,
+   "open": 757.78,
+   "high": 776.59,
+   "low": 742.0,
+   "close": 743.75,
+   "change_pct": 0.5543162306496319,
+   "open_gap_pct": 2.451159332116548,
+   "afterhours_last": 743.0,
+   "afterhours_pct": -0.10084033613445564
+  },
+  "TSM": {
+   "prev_close": 323.2,
+   "open": 321.39,
+   "high": 325.76,
+   "low": 317.3,
+   "close": 317.5,
+   "change_pct": -1.7636138613861374,
+   "open_gap_pct": -0.5600247524752522,
+   "afterhours_last": 316.22,
+   "afterhours_pct": -0.4031496062992024
+  },
+  "SOXX": {
+   "prev_close": 129.36,
+   "open": 130.19,
+   "high": 132.57,
+   "low": 128.34,
+   "close": 128.38,
+   "change_pct": -0.757575757575768,
+   "open_gap_pct": 0.6416202844774066,
+   "afterhours_last": 128.03,
+   "afterhours_pct": -0.27262813522355156
+  },
+  "QQQ": {
+   "prev_close": 631.8,
+   "open": 637.32,
+   "high": 639.23,
+   "low": 626.34,
+   "close": 626.37,
+   "change_pct": -0.8594491927825132,
+   "open_gap_pct": 0.8736942070275644,
+   "afterhours_last": 625.43,
+   "afterhours_pct": -0.15007104427097184
+  },
+  "SPY": {
+   "prev_close": 697.43,
+   "open": 701.14,
+   "high": 701.89,
+   "low": 688.45,
+   "close": 688.535,
+   "change_pct": -1.2753968140171712,
+   "open_gap_pct": 0.5319530275439854,
+   "afterhours_last": 687.59,
+   "afterhours_pct": -0.13724792494207438
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": true,
+ "news": [
+  {
+   "time": "2026-12-15T21:31:33Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Faces Expanded Securities Class Action Lawsuit",
+   "summary": "A federal securities class action lawsuit against Intel Corporation has been expanded to include a broader class period, alleging that the company failed to disclose material risks regarding its PC market performance.",
+   "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302967446.html"
+  },
+  {
+   "time": "2026-12-15T19:01:31Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Bernstein Names Broadcom Its Top Chip Pick",
+   "summary": "Bernstein's semiconductor research team has designated Broadcom (AVGO) as its top stock pick in the sector, citing strong AI revenue growth driven by major labs.",
+   "url": "https://www.barchart.com/story/news/9293620/bernstein-names-broadcom-its-top-chip-pick-as-openai-and-anthropic-drive-75-of-its-ai-revenue-outlook"
+  },
+  {
+   "time": "2026-12-15T14:31:38Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "New Reverse-Engineered Broadcom Linux Driver 'BRCMAX' Released",
+   "summary": "A new open-source Linux networking driver, BRCMAX, has been posted to the kernel mailing list as a reverse-engineered solution for Broadcom hardware.",
+   "url": "https://lxer.com/module/newswire/view/370243/index.html"
+  },
+  {
+   "time": "2026-12-15T14:02:14Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "Bank of America Updates ASML Forecasts Amid Memory Downturn Concerns",
+   "summary": "Bank of America lowered its 2028 earnings forecasts and price target for ASML, citing concerns over a potential memory industry downturn and weak upgrade demand.",
+   "url": "https://www.marketscreener.com/news/bofa-updates-asml-forecasts-amid-fy28-memory-downturn-concerns-ce7850ded08cf421"
+  },
+  {
+   "time": "2026-12-15T13:01:39Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "UBS Lowers Price Target for ASML",
+   "summary": "UBS analyst Francois-Xavier Bouvignies reduced the price target for ASML from 2400 to 1800 euros while maintaining a 'Buy' rating.",
+   "url": "https://www.finanzen.ch/analyse/asml-nv-buy-1125440"
+  },
+  {
+   "time": "2026-12-15T12:31:48Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "DZ Bank Adjusts AMD Fair Value Target",
+   "summary": "DZ Bank lowered its fair value target for AMD from $620 to $550 while maintaining a \"Buy\" rating.",
+   "url": "https://www.finanzen.ch/analyse/amd-advanced-micro-devices--kaufen-1125449"
+  },
+  {
+   "time": "2026-12-15T12:31:48Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Jefferies Maintains Buy Rating on AMD",
+   "summary": "Jefferies analyst Blayne Curtis maintained a \"Buy\" rating and a $650 price target on AMD.",
+   "url": "https://www.moomoo.com/news/post/1007623525/jefferies-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+  },
+  {
+   "time": "2026-12-15T12:31:44Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
+   "summary": "SWI Compute has partnered with GIGABYTE to deploy nearly 9,000 NVIDIA GPUs across its European AI infrastructure.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe"
+  },
+  {
+   "time": "2026-12-15T11:32:17Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Partners with Toray Engineering for Chip-Packaging Technology",
+   "summary": "Intel is collaborating with Toray Engineering to develop customized chip-packaging machines aimed at resolving manufacturing bottlenecks.",
+   "url": "https://www.marketscreener.com/news/intel-joins-toray-engineering-in-tackling-chip-packaging-bottleneck-ce7850ded18bf422"
+  },
+  {
+   "time": "2026-12-15T11:32:04Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Extends Payment Terms for Key Cloud Partners",
+   "summary": "NVIDIA has reportedly allowed major cloud customers, including Amazon and Meta, to delay payments for AI chip purchases.",
+   "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721"
+  },
+  {
+   "time": "2026-12-15T11:32:04Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Halts Shipments of Lower-End Chips to China",
+   "summary": "NVIDIA has reportedly stopped the shipment of certain lower-end chip models to the Chinese market.",
+   "url": "https://www.marketscreener.com/news/nvidia-halts-shipments-of-lower-end-chips-to-china-ce7850dede80f22d"
+  }
+ ]
+}
