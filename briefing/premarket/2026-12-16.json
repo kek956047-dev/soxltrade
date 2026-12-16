@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T09:25:11.796929-05:00",
+ "prev_close": {
+  "SOXL": 30.14,
+  "SOXS": 54.46,
+  "NVDA": 119.22,
+  "AMD": 415.79,
+  "TSM": 317.41,
+  "QQQ": 626.53
+ },
+ "premarket": {
+  "SOXL": 34.4195,
+  "SOXS": 46.7691,
+  "NVDA": 121.26,
+  "AMD": 443.6079,
+  "TSM": 328.05,
+  "QQQ": 634.8231
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 14.198739216987377,
+   "SOXS": -14.122107969151665
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXL 프리장 +14.2% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": 1.7111222949169669,
+  "AMD": 6.6903725438322015,
+  "TSM": 3.352131312813067,
+  "QQQ": 1.3236556908687414
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 14.73,
+  "prev_move": 1.63,
+  "gap_abs": 14.2,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-16T12:32:15Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips",
+   "summary": "Law enforcement in Fontana, California, successfully recovered a shipment of NVIDIA chips valued at more than $200 million.",
+   "url": "https://www.marketscreener.com/news/nvidia-s-over-200-million-stolen-chips-recovered-by-fontana-police-ce7850dfd180f422"
+  },
+  {
+   "time": "2026-12-16T12:31:35Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Cantor Fitzgerald Lowers Intel Price Target to $60.00",
+   "summary": "Cantor Fitzgerald has reduced its price target for Intel Corporation shares from $90.00 to $60.00.",
+   "url": "https://www.moomoo.com/hans/news/post/1007779088/intel-price-target-cut-to-60-00-share-from-90"
+  },
+  {
+   "time": "2026-12-16T11:32:03Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
+   "summary": "NVIDIA is reportedly under investigation by New York authorities concerning CEO Jensen Huang's personal relationships and specific business dealings referred to as 'Megaspeed'.",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124"
+  },
+  {
+   "time": "2026-12-16T11:32:03Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
+   "summary": "A European court has ruled in favor of NVIDIA, annulling the European Commission's decision to review the company's acquisition of the AI startup Run:ai.",
+   "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c"
+  },
+  {
+   "time": "2026-12-16T11:31:49Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight",
+   "summary": "Broadcom has made a $5 million investment in Hyperlight, a startup specializing in optical technologies for AI data centers.",
+   "url": "https://www.marketscreener.com/news/broadcom-invests-5-million-in-photonic-chip-startup-hyperlight-ce7850dfd18df320"
+  },
+  {
+   "time": "2026-12-16T09:31:15Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus",
+   "summary": "TSMC has announced the selection of Brazos County, Texas, for a new $22.6 billion semiconductor manufacturing campus, supported by $261 million in state grants.",
+   "url": "https://www.marketscreener.com/news/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-ce7850dfde81f724"
+  },
+  {
+   "time": "2026-12-16T03:01:40Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
+   "summary": "Advanced Micro Devices, Inc. executive officer Forrest E. Norrod has filed a Form 144 notice with the SEC indicating an intent to sell 10,000 shares of company common stock.",
+   "url": "https://www.moomoo.com/news/flash/1007684874/form-144-advanced-micro-devices-amdus-officer-proposes-to-sell"
+  },
+  {
+   "time": "2026-12-15T21:31:33Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Faces Expanded Securities Class Action Lawsuit",
+   "summary": "A federal securities class action lawsuit against Intel Corporation has been expanded to include a broader class period, alleging that the company failed to disclose material risks regarding its PC market performance.",
+   "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302967446.html"
+  }
+ ]
+}
