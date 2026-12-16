@@ -1,12 +1,23 @@
 {
- "opinion": {"lean": "HOLD", "text": "SOXL 갭 +2.77%로 3% 미만이고 예정된 지표도 없어 09:35 이후 움직임을 미리 가늠하기 어렵습니다."},
- "stop_risk": {"level": "높음", "text": "최근 5일 변동폭 14.7%, 전일 10% 등락으로 기준선 높음 유지, 메모리 우려 뉴스도 변수."},
+ "opinion": {
+  "lean": "HOLD",
+  "text": "SOXL 갭 +2.77%로 3% 미만이고 예정된 지표도 없어 09:35 이후 움직임을 미리 가늠하기 어렵습니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 변동폭 14.7%, 전일 10% 등락으로 기준선 높음 유지, 메모리 우려 뉴스도 변수."
+ },
  "headlines": {
   "Bank of America Updates ASML Forecasts Amid Memory Downturn Concerns": "BofA, 메모리 하강 우려 속 ASML 전망 조정",
   "UBS Lowers Price Target for ASML": "UBS, ASML 목표주가 하향",
   "DZ Bank Adjusts AMD Fair Value Target": "DZ뱅크, AMD 적정가치 목표 조정",
   "Jefferies Maintains Buy Rating on AMD": "제프리스, AMD 매수 의견 유지",
   "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories": "SWI 컴퓨트, 유럽 AI 팩토리 주력 OEM으로 기가바이트 선정",
-  "Intel Partners with Toray Engineering for Chip-Packaging Technology": "인텔, 도레이 엔지니어링과 칩 패키징 기술 협력"
+  "Intel Partners with Toray Engineering for Chip-Packaging Technology": "인텔, 도레이 엔지니어링과 칩 패키징 기술 협력",
+  "Intel Faces Expanded Securities Class Action Lawsuit": "인텔, 증권 집단소송 대상 기간 확대",
+  "Bernstein Names Broadcom Its Top Chip Pick": "번스타인, 브로드컴을 최선호 반도체주로 지목",
+  "New Reverse-Engineered Broadcom Linux Driver 'BRCMAX' Released": "브로드컴 하드웨어용 리버스 엔지니어링 리눅스 드라이버 'BRCMAX' 공개",
+  "NVIDIA Extends Payment Terms for Key Cloud Partners": "엔비디아, 주요 클라우드 고객에 결제 기한 연장",
+  "NVIDIA Halts Shipments of Lower-End Chips to China": "엔비디아, 중국행 저가형 칩 출하 중단"
  }
 }
