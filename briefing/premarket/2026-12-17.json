@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T09:25:06.065532-05:00",
+ "prev_close": {
+  "SOXL": 35.96,
+  "SOXS": 43.95,
+  "NVDA": 123.28,
+  "AMD": 454.45,
+  "TSM": 333.4,
+  "QQQ": 638.94
+ },
+ "premarket": {
+  "SOXL": 39.69,
+  "SOXS": 39.485,
+  "NVDA": 130.16,
+  "AMD": 471.2607,
+  "TSM": 344.85,
+  "QQQ": 649.93
+ },
+ "prediction": {
+  "symbol": "SOXL",
+  "gaps": {
+   "SOXL": 10.3726362625139,
+   "SOXS": -10.159271899886246
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXL 프리장 +10.4% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": 5.580791693705378,
+  "AMD": 3.699130817471663,
+  "TSM": 3.4343131373725466,
+  "QQQ": 1.7200363101386396
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 14.52,
+  "prev_move": 19.36,
+  "gap_abs": 10.37,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-17T13:02:24Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+   "summary": "NVIDIA chips were reportedly stolen from an Ingrasys facility, a subsidiary of Foxconn, in Taiwan.",
+   "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d"
+  },
+  {
+   "time": "2026-12-17T13:02:23Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Wells Fargo Adjusts Price Target on Intel",
+   "summary": "Wells Fargo has revised its price target for Intel Corporation, lowering it from $80 to $50.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-intel-to-50-from-80-ce7850ddd980f321"
+  },
+  {
+   "time": "2026-12-17T13:01:57Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
+   "summary": "Wells Fargo has downgraded Micron Technology's stock rating from Overweight to Equalweight.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725"
+  },
+  {
+   "time": "2026-12-17T12:31:55Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Reports of SpaceX-Broadcom AI Chip Partnership Denied",
+   "summary": "Media reports suggesting a collaboration between SpaceX and Broadcom to develop a proprietary AI chip were subsequently denied by Elon Musk.",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  },
+  {
+   "time": "2026-12-17T12:31:40Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
+   "summary": "Representative Jamie Raskin has requested that the DOJ and FBI brief the House Judiciary Committee on the status of investigations into NVIDIA and CEO Jensen Huang regarding chip smuggling.",
+   "url": "https://michaelwest.com.au/top-democrat-probes-whether-doj-fbi-shielded-huang-aap/"
+  },
+  {
+   "time": "2026-12-17T11:31:44Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "SpaceX Developing AI Chip With Broadcom",
+   "summary": "SpaceX is collaborating with Broadcom to develop a new artificial intelligence chip.",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  }
+ ]
+}
