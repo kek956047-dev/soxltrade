@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T20:10:11.676162-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 30.14,
+   "open": 34.69,
+   "high": 37.06,
+   "low": 32.72,
+   "close": 35.975,
+   "change_pct": 19.35965494359655,
+   "open_gap_pct": 15.096217650962164,
+   "afterhours_last": 36.64,
+   "afterhours_pct": 1.8485059068797716
+  },
+  "SOXS": {
+   "prev_close": 54.46,
+   "open": 46.3,
+   "high": 49.82,
+   "low": 42.0,
+   "close": 43.955,
+   "change_pct": -19.28938670583915,
+   "open_gap_pct": -14.983474109438122,
+   "afterhours_last": 43.1,
+   "afterhours_pct": -1.9451711978159425
+  },
+  "NVDA": {
+   "prev_close": 119.22,
+   "open": 121.57,
+   "high": 124.44,
+   "low": 118.25,
+   "close": 123.06,
+   "change_pct": 3.220936084549586,
+   "open_gap_pct": 1.9711457809092447,
+   "afterhours_last": 124.66,
+   "afterhours_pct": 1.3001787745815063
+  },
+  "AMD": {
+   "prev_close": 415.79,
+   "open": 445.27,
+   "high": 460.44,
+   "low": 429.73,
+   "close": 454.095,
+   "change_pct": 9.212583275211038,
+   "open_gap_pct": 7.090117607446067,
+   "afterhours_last": 458.19,
+   "afterhours_pct": 0.9017936775344237
+  },
+  "AVGO": {
+   "prev_close": 349.95,
+   "open": 362.935,
+   "high": 368.52,
+   "low": 352.065,
+   "close": 359.73,
+   "change_pct": 2.794684954993576,
+   "open_gap_pct": 3.7105300757251047,
+   "afterhours_last": 364.9,
+   "afterhours_pct": 1.4371890028632484
+  },
+  "MU": {
+   "prev_close": 743.26,
+   "open": 788.53,
+   "high": 811.11,
+   "low": 777.7,
+   "close": 801.16,
+   "change_pct": 7.790006188951382,
+   "open_gap_pct": 6.090735408874415,
+   "afterhours_last": 809.15,
+   "afterhours_pct": 0.9973039093314595
+  },
+  "TSM": {
+   "prev_close": 317.41,
+   "open": 328.2,
+   "high": 335.94,
+   "low": 326.09,
+   "close": 333.21,
+   "change_pct": 4.977788979553255,
+   "open_gap_pct": 3.3993888031252917,
+   "afterhours_last": 335.11,
+   "afterhours_pct": 0.5702109780618914
+  },
+  "SOXX": {
+   "prev_close": 128.4,
+   "open": 134.89,
+   "high": 138.25,
+   "low": 132.085,
+   "close": 136.68,
+   "change_pct": 6.448598130841132,
+   "open_gap_pct": 5.054517133956371,
+   "afterhours_last": 137.55,
+   "afterhours_pct": 0.636523266022837
+  },
+  "QQQ": {
+   "prev_close": 626.53,
+   "open": 635.36,
+   "high": 641.92,
+   "low": 627.83,
+   "close": 638.85,
+   "change_pct": 1.9663862863709802,
+   "open_gap_pct": 1.4093499114168573,
+   "afterhours_last": 640.48,
+   "afterhours_pct": 0.25514596540658907
+  },
+  "SPY": {
+   "prev_close": 688.57,
+   "open": 691.9,
+   "high": 698.62,
+   "low": 687.76,
+   "close": 696.11,
+   "change_pct": 1.0950230187199539,
+   "open_gap_pct": 0.4836109618484574,
+   "afterhours_last": 697.3,
+   "afterhours_pct": 0.17094999353548523
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": true,
+ "news": [
+  {
+   "time": "2026-12-16T19:01:59Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
+   "summary": "Intel has appointed Bechtel as the engineering, procurement, and construction partner to finish its Fab 62 semiconductor facility in Chandler, Arizona.",
+   "url": "https://www.prnewswire.com/news-releases/bechtel-to-complete-intels-arizona-chipmaking-facility-302969397.html"
+  },
+  {
+   "time": "2026-12-16T19:01:56Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+   "summary": "Micron Technology has pledged $90 million to fund the Lake Hazel Road Extension and Orchard Street Realignment projects in Boise, Idaho, to support local infrastructure development.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html"
+  },
+  {
+   "time": "2026-12-16T19:01:52Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services",
+   "summary": "Broadcom has introduced enhanced security features for its TrueSource Data Services, including automated vulnerability scanning and advanced encryption tools.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422637/19933/en/broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterprises-run-in-production.html"
+  },
+  {
+   "time": "2026-12-16T16:01:47Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Deloitte and AMD Announce Strategic Relationship",
+   "summary": "Deloitte and Advanced Micro Devices, Inc. have entered into a strategic collaboration to develop enterprise solutions for compute modernization, cloud migration, and artificial intelligence transformation.",
+   "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323"
+  },
+  {
+   "time": "2026-12-16T14:31:53Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
+   "summary": "NVIDIA and HERE Technologies are collaborating to combine the NVIDIA Alpamayo Stack with HERE's geospatial data for automotive applications.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422612/0/en/here-technologies-and-nvidia-expand-collaboration-on-integrated-automated-driving-solution.html"
+  },
+  {
+   "time": "2026-12-16T14:31:53Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
+   "summary": "Rapid7 and NVIDIA have announced a collaboration to integrate NVIDIA's open-source AI vulnerability scanner, Garak, into the Metasploit Framework.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896696/rapid7-collaborates-with-nvidia-to-bring-ai-security-testing-capability-to-metasploit"
+  },
+  {
+   "time": "2026-12-16T14:31:53Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Tech Investor Dan Niles Liquidates NVIDIA Position",
+   "summary": "Wall Street tech veteran Dan Niles has liquidated his entire stock position in NVIDIA, citing a need for more realistic earnings expectations.",
+   "url": "https://www.moomoo.com/news/post/1007756165/sell-off-intensifies-wall-street-tech-veteran-liquidates-nvidia-holdings"
+  },
+  {
+   "time": "2026-12-16T14:31:36Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
+   "summary": "Micron Technology and Apple have entered into a series of strategic agreements involving approximately $8.5 billion in financial commitments to develop memory solutions for Apple's in-house 5G cellular modems.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html"
+  },
+  {
+   "time": "2026-12-16T12:32:15Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips",
+   "summary": "Law enforcement in Fontana, California, successfully recovered a shipment of NVIDIA chips valued at more than $200 million.",
+   "url": "https://www.marketscreener.com/news/nvidia-s-over-200-million-stolen-chips-recovered-by-fontana-police-ce7850dfd180f422"
+  },
+  {
+   "time": "2026-12-16T12:31:35Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Cantor Fitzgerald Lowers Intel Price Target to $60.00",
+   "summary": "Cantor Fitzgerald has reduced its price target for Intel Corporation shares from $90.00 to $60.00.",
+   "url": "https://www.moomoo.com/hans/news/post/1007779088/intel-price-target-cut-to-60-00-share-from-90"
+  },
+  {
+   "time": "2026-12-16T11:32:03Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
+   "summary": "NVIDIA is reportedly under investigation by New York authorities concerning CEO Jensen Huang's personal relationships and specific business dealings referred to as 'Megaspeed'.",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124"
+  },
+  {
+   "time": "2026-12-16T11:32:03Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
+   "summary": "A European court has ruled in favor of NVIDIA, annulling the European Commission's decision to review the company's acquisition of the AI startup Run:ai.",
+   "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c"
+  },
+  {
+   "time": "2026-12-16T11:31:49Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight",
+   "summary": "Broadcom has made a $5 million investment in Hyperlight, a startup specializing in optical technologies for AI data centers.",
+   "url": "https://www.marketscreener.com/news/broadcom-invests-5-million-in-photonic-chip-startup-hyperlight-ce7850dfd18df320"
+  },
+  {
+   "time": "2026-12-16T09:31:15Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus",
+   "summary": "TSMC has announced the selection of Brazos County, Texas, for a new $22.6 billion semiconductor manufacturing campus, supported by $261 million in state grants.",
+   "url": "https://www.marketscreener.com/news/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-ce7850dfde81f724"
+  },
+  {
+   "time": "2026-12-16T03:01:40Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
+   "summary": "Advanced Micro Devices, Inc. executive officer Forrest E. Norrod has filed a Form 144 notice with the SEC indicating an intent to sell 10,000 shares of company common stock.",
+   "url": "https://www.moomoo.com/news/flash/1007684874/form-144-advanced-micro-devices-amdus-officer-proposes-to-sell"
+  }
+ ]
+}
