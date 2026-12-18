@@ -1,23 +1,29 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-17, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-18, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 39.69 (prior close 35.96), +10.4%
-SOXS: 39.485 (prior close 43.95), -10.2%
-Other premarket moves: NVDA +5.6%, AMD +3.7%, TSM +3.4%, QQQ +1.7%
-Rule-based call: SOXL - SOXL 프리장 +10.4% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXL is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 14.52%, prior-day SOXL move 19.36%, gap 10.37%)
+SOXL: 42.84 (prior close 45.1), -5.0%
+SOXS: 34.24 (prior close 32.29), +6.0%
+Other premarket moves: NVDA -0.9%, AMD -0.9%, TSM -1.6%, QQQ -0.4%
+Rule-based call: SOXS - SOXS 프리장 +6.0% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 13.45%, prior-day SOXL move 26.5%, gap 6.04%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-17 13:02 UTC | NVDA | Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan
-  NVIDIA chips were reportedly stolen from an Ingrasys facility, a subsidiary of Foxconn, in Taiwan.
-- 2026-12-17 13:02 UTC | INTC | Wells Fargo Adjusts Price Target on Intel
-  Wells Fargo has revised its price target for Intel Corporation, lowering it from $80 to $50.
-- 2026-12-17 13:01 UTC | MU | Wells Fargo Downgrades Micron Technology to Equalweight
-  Wells Fargo has downgraded Micron Technology's stock rating from Overweight to Equalweight.
-- 2026-12-17 12:31 UTC | AVGO | Reports of SpaceX-Broadcom AI Chip Partnership Denied
-  Media reports suggesting a collaboration between SpaceX and Broadcom to develop a proprietary AI chip were subsequently denied by Elon Musk.
-- 2026-12-17 12:31 UTC | NVDA | House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation
-  Representative Jamie Raskin has requested that the DOJ and FBI brief the House Judiciary Committee on the status of investigations into NVIDIA and CEO Jensen Huang regarding chip smuggling.
-- 2026-12-17 11:31 UTC | AVGO | SpaceX Developing AI Chip With Broadcom
-  SpaceX is collaborating with Broadcom to develop a new artificial intelligence chip.
+- 2026-12-18 12:32 UTC | NVDA | US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe
+  The US Department of Justice is reportedly seeking to question a senior Commerce official as part of its ongoing investigation into NVIDIA's export practices with China.
+- 2026-12-18 12:31 UTC | MU | Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program
+  Micron Technology, Inc. reported record revenue and earnings for the first quarter of fiscal 2027, beating analyst expectations, and announced a new $36 billion share repurchase program alongside a quarterly dividend.
+- 2026-12-18 11:31 UTC | INTC | Intel Releases Slim Bootloader 26.06
+  Intel has released version 26.06 of its open-source Slim Bootloader, introducing new platform support and enhanced capabilities.
+- 2026-12-18 11:31 UTC | INTC | DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026
+  DFI is showcasing new Edge-AI platforms developed in collaboration with Intel, featuring Intel Core Ultra processors and integrated AI acceleration.
+- 2026-12-18 08:31 UTC | TSM | Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations
+  The 920 MW Greater Changhua 2b and 4 offshore wind farms in Taiwan have officially entered commercial operation, fulfilling a long-term power supply agreement with TSMC.
+- 2026-12-18 01:01 UTC | MU | Micron and Wolfspeed Announce $600 Million Strategic Collaboration
+  Micron Technology and Wolfspeed have entered a $600 million agreement involving a cleanroom lease, equity investment, and joint development of silicon carbide and gallium nitride technologies.
+- 2026-12-17 22:32 UTC | NVDA | NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers
+  NVIDIA is reportedly proposing new revenue-sharing terms and seeking multi-year commitments from cloud providers for its upcoming Vera Rubin 200 chips.
+- 2026-12-17 22:31 UTC | AMD | Advanced Micro Devices Insider Sold Shares Worth $4,165,304
+  An insider at Advanced Micro Devices, Inc. has sold shares of the company's stock valued at approximately $4.17 million, as disclosed in a recent SEC filing.
+- 2026-12-17 22:31 UTC | MU | Micron Reports Record Fiscal Q1 2027 Financial Results
+  Micron Technology reported record revenue of $63.61 billion and EPS of $41.19 for the first quarter of fiscal 2027, exceeding guidance.

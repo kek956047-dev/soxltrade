@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T09:25:11.847779-05:00",
+ "prev_close": {
+  "SOXL": 45.1,
+  "SOXS": 32.29,
+  "NVDA": 137.77,
+  "AMD": 507.18,
+  "TSM": 357.07,
+  "QQQ": 667.39
+ },
+ "premarket": {
+  "SOXL": 42.84,
+  "SOXS": 34.24,
+  "NVDA": 136.54,
+  "AMD": 502.8575,
+  "TSM": 351.52,
+  "QQQ": 664.8168
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -5.011086474501103,
+   "SOXS": 6.0390213688448435
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +6.0% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -0.8927923350511846,
+  "AMD": -0.8522615245080578,
+  "TSM": -1.5543170806844642,
+  "QQQ": -0.38556166559283733
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 13.45,
+  "prev_move": 26.5,
+  "gap_abs": 6.04,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-18T12:32:08Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
+   "summary": "The US Department of Justice is reportedly seeking to question a senior Commerce official as part of its ongoing investigation into NVIDIA's export practices with China.",
+   "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c"
+  },
+  {
+   "time": "2026-12-18T12:31:39Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program",
+   "summary": "Micron Technology, Inc. reported record revenue and earnings for the first quarter of fiscal 2027, beating analyst expectations, and announced a new $36 billion share repurchase program alongside a quarterly dividend.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/micron-q1-results-surge-plans-$36-bln-buyback;-sees-strong-q2-but-stable-margin;-shares-drop-1036847160"
+  },
+  {
+   "time": "2026-12-18T11:31:55Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Releases Slim Bootloader 26.06",
+   "summary": "Intel has released version 26.06 of its open-source Slim Bootloader, introducing new platform support and enhanced capabilities.",
+   "url": "https://lxer.com/module/newswire/view/370385/index.html"
+  },
+  {
+   "time": "2026-12-18T11:31:55Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026",
+   "summary": "DFI is showcasing new Edge-AI platforms developed in collaboration with Intel, featuring Intel Core Ultra processors and integrated AI acceleration.",
+   "url": "https://www.moneyspecial.de/3473/news_news.htn?id=46961793&offset=315&sektion=cision"
+  },
+  {
+   "time": "2026-12-18T08:31:35Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations",
+   "summary": "The 920 MW Greater Changhua 2b and 4 offshore wind farms in Taiwan have officially entered commercial operation, fulfilling a long-term power supply agreement with TSMC.",
+   "url": "https://www.offshorewind.biz/2026/12/18/920-mw-taiwanese-offshore-wind-project-enters-commercial-operation"
+  },
+  {
+   "time": "2026-12-18T01:01:43Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+   "summary": "Micron Technology and Wolfspeed have entered a $600 million agreement involving a cleanroom lease, equity investment, and joint development of silicon carbide and gallium nitride technologies.",
+   "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24"
+  },
+  {
+   "time": "2026-12-17T22:32:00Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
+   "summary": "NVIDIA is reportedly proposing new revenue-sharing terms and seeking multi-year commitments from cloud providers for its upcoming Vera Rubin 200 chips.",
+   "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c"
+  },
+  {
+   "time": "2026-12-17T22:31:57Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Advanced Micro Devices Insider Sold Shares Worth $4,165,304",
+   "summary": "An insider at Advanced Micro Devices, Inc. has sold shares of the company's stock valued at approximately $4.17 million, as disclosed in a recent SEC filing.",
+   "url": "https://www.marketscreener.com/news/advanced-micro-devices-insider-sold-shares-worth-4-165-304-according-to-a-recent-sec-filing-ce7850dddc88f222"
+  },
+  {
+   "time": "2026-12-17T22:31:33Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Reports Record Fiscal Q1 2027 Financial Results",
+   "summary": "Micron Technology reported record revenue of $63.61 billion and EPS of $41.19 for the first quarter of fiscal 2027, exceeding guidance.",
+   "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027/2493960"
+  }
+ ]
+}
