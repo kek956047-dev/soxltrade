@@ -1,12 +1,27 @@
 {
- "opinion": {"lean": "SOXL", "text": "SOXL 프리장 +10.4% 갭, 엔비디아 +5.6%. 큰 갭이라 SOXL 매수 가능성이 높지만 갭 반납 여부는 지켜볼 필요."},
- "stop_risk": {"level": "높음", "text": "최근 5일 변동폭 14.5%, 전일 +19% 급등에 10% 갭이라 기준치(27%)대로 높게 봄."},
+ "opinion": {
+  "lean": "SOXL",
+  "text": "SOXL 프리장 +10.4% 갭, 엔비디아 +5.6%. 큰 갭이라 SOXL 매수 가능성이 높지만 갭 반납 여부는 지켜볼 필요."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 변동폭 14.5%, 전일 +19% 급등에 10% 갭이라 기준치(27%)대로 높게 봄."
+ },
  "headlines": {
   "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan": "대만 폭스콘 자회사에서 엔비디아 칩 도난 보도",
   "Wells Fargo Adjusts Price Target on Intel": "웰스파고, 인텔 목표주가 80달러→50달러로 하향",
   "Wells Fargo Downgrades Micron Technology to Equalweight": "웰스파고, 마이크론 투자의견 비중확대→중립으로 하향",
   "Reports of SpaceX-Broadcom AI Chip Partnership Denied": "스페이스X-브로드컴 AI 칩 협력 보도, 머스크가 부인",
   "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation": "하원 법사위 민주당 의원, 엔비디아 수사 현황 브리핑 요구",
-  "SpaceX Developing AI Chip With Broadcom": "스페이스X, 브로드컴과 AI 칩 개발 중"
+  "SpaceX Developing AI Chip With Broadcom": "스페이스X, 브로드컴과 AI 칩 개발 중",
+  "Micron and Wolfspeed Announce $600 Million Strategic Collaboration": "마이크론·울프스피드, 6억 달러 규모 전략적 협력 발표",
+  "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers": "엔비디아, 클라우드 업체에 새로운 수익 배분 모델 제안",
+  "Advanced Micro Devices Insider Sold Shares Worth $4,165,304": "AMD 내부자, 416만 5,304달러 상당 주식 매도",
+  "Micron Reports Record Fiscal Q1 2027 Financial Results": "마이크론, 2027 회계연도 1분기 사상 최대 실적 발표",
+  "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation": "미 상무부, 엔비디아-메가스피드 조사 경과 공개",
+  "Wells Fargo Maintains Buy Rating on Advanced Micro Devices": "웰스파고, AMD 매수 의견 유지",
+  "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility": "마이크론, 뉴욕 첨단 패키징 시설에 250억 달러 투자 발표",
+  "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls": "러트닉 상무장관, 엔비디아 수출통제 관련 증언 예정",
+  "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China": "미국 對중국 칩 수출 규제 완화 가능성 보도에 AMD 주가 급등"
  }
 }
