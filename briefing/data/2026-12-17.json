@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T20:10:02.823178-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 35.96,
+   "open": 39.995,
+   "high": 45.73,
+   "low": 39.87,
+   "close": 45.51,
+   "change_pct": 26.557285873192438,
+   "open_gap_pct": 11.220800889877625,
+   "afterhours_last": 42.3799,
+   "afterhours_pct": -6.877829048560757
+  },
+  "SOXS": {
+   "prev_close": 43.95,
+   "open": 39.15,
+   "high": 39.2,
+   "low": 32.06,
+   "close": 32.29,
+   "change_pct": -26.53014789533562,
+   "open_gap_pct": -10.921501706484648,
+   "afterhours_last": 34.53,
+   "afterhours_pct": 6.937132239083321
+  },
+  "NVDA": {
+   "prev_close": 123.28,
+   "open": 130.4,
+   "high": 138.46,
+   "low": 130.35,
+   "close": 137.97,
+   "change_pct": 11.91596365996106,
+   "open_gap_pct": 5.775470473718358,
+   "afterhours_last": 135.22,
+   "afterhours_pct": -1.9931869246937794
+  },
+  "AMD": {
+   "prev_close": 454.45,
+   "open": 472.99,
+   "high": 509.38,
+   "low": 471.92,
+   "close": 507.28,
+   "change_pct": 11.625041258664325,
+   "open_gap_pct": 4.0796567279128615,
+   "afterhours_last": 496.4873,
+   "afterhours_pct": -2.127562687273299
+  },
+  "AVGO": {
+   "prev_close": 360.68,
+   "open": 369.94,
+   "high": 389.64,
+   "low": 368.0,
+   "close": 389.05,
+   "change_pct": 7.865698125762455,
+   "open_gap_pct": 2.567372740379281,
+   "afterhours_last": 383.9331,
+   "afterhours_pct": -1.3152294049607938
+  },
+  "MU": {
+   "prev_close": 801.79,
+   "open": 816.31,
+   "high": 877.0,
+   "low": 811.67,
+   "close": 862.475,
+   "change_pct": 7.568690055999716,
+   "open_gap_pct": 1.810948003841406,
+   "afterhours_last": 804.52,
+   "afterhours_pct": -6.719615061306127
+  },
+  "TSM": {
+   "prev_close": 333.4,
+   "open": 344.81,
+   "high": 357.82,
+   "low": 343.6,
+   "close": 357.11,
+   "change_pct": 7.111577684463111,
+   "open_gap_pct": 3.4223155368926284,
+   "afterhours_last": 352.4,
+   "afterhours_pct": -1.318921340763357
+  },
+  "SOXX": {
+   "prev_close": 136.84,
+   "open": 141.765,
+   "high": 149.05,
+   "low": 141.65,
+   "close": 148.8,
+   "change_pct": 8.74013446360713,
+   "open_gap_pct": 3.5990938322127963,
+   "afterhours_last": 145.33,
+   "afterhours_pct": -2.3319892473118276
+  },
+  "QQQ": {
+   "prev_close": 638.94,
+   "open": 650.66,
+   "high": 667.68,
+   "low": 650.19,
+   "close": 667.51,
+   "change_pct": 4.471468369486953,
+   "open_gap_pct": 1.8342880395655126,
+   "afterhours_last": 662.66,
+   "afterhours_pct": -0.7265808751928837
+  },
+  "SPY": {
+   "prev_close": 696.15,
+   "open": 704.91,
+   "high": 719.24,
+   "low": 704.86,
+   "close": 719.09,
+   "change_pct": 3.2952668246786,
+   "open_gap_pct": 1.2583494936436068,
+   "afterhours_last": 716.57,
+   "afterhours_pct": -0.35044292091392926
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXL",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-18T01:01:43Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+   "summary": "Micron Technology and Wolfspeed have entered a $600 million agreement involving a cleanroom lease, equity investment, and joint development of silicon carbide and gallium nitride technologies.",
+   "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24"
+  },
+  {
+   "time": "2026-12-17T22:32:00Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
+   "summary": "NVIDIA is reportedly proposing new revenue-sharing terms and seeking multi-year commitments from cloud providers for its upcoming Vera Rubin 200 chips.",
+   "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c"
+  },
+  {
+   "time": "2026-12-17T22:31:57Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Advanced Micro Devices Insider Sold Shares Worth $4,165,304",
+   "summary": "An insider at Advanced Micro Devices, Inc. has sold shares of the company's stock valued at approximately $4.17 million, as disclosed in a recent SEC filing.",
+   "url": "https://www.marketscreener.com/news/advanced-micro-devices-insider-sold-shares-worth-4-165-304-according-to-a-recent-sec-filing-ce7850dddc88f222"
+  },
+  {
+   "time": "2026-12-17T22:31:33Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Reports Record Fiscal Q1 2027 Financial Results",
+   "summary": "Micron Technology reported record revenue of $63.61 billion and EPS of $41.19 for the first quarter of fiscal 2027, exceeding guidance.",
+   "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027/2493960"
+  },
+  {
+   "time": "2026-12-17T19:01:45Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
+   "summary": "Commerce Secretary Howard Lutnick provided a timeline regarding the investigation into Megaspeed, confirming NVIDIA terminated the customer's chip supply in June 2025.",
+   "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future"
+  },
+  {
+   "time": "2026-12-17T19:01:27Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Wells Fargo Maintains Buy Rating on Advanced Micro Devices",
+   "summary": "Wells Fargo analyst Joseph Quatrochi has maintained a 'Buy' rating and a $650 price target for Advanced Micro Devices, Inc.",
+   "url": "https://www.moomoo.com/news/post/1007917788/wells-fargo-maintains-advanced-micro-devices-amdus-with-buy-rating"
+  },
+  {
+   "time": "2026-12-17T16:01:46Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+   "summary": "Micron Technology plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for high-bandwidth memory (HBM) products.",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+  },
+  {
+   "time": "2026-12-17T14:31:50Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
+   "summary": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee regarding Nvidia's export compliance and chip shipments.",
+   "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future"
+  },
+  {
+   "time": "2026-12-17T14:31:26Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
+   "summary": "Advanced Micro Devices shares climbed significantly after reports indicated the U.S. may be willing to export more computing chips to China.",
+   "url": "https://triblive.com/news/wire-stories/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+  },
+  {
+   "time": "2026-12-17T13:02:24Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+   "summary": "NVIDIA chips were reportedly stolen from an Ingrasys facility, a subsidiary of Foxconn, in Taiwan.",
+   "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d"
+  },
+  {
+   "time": "2026-12-17T13:02:23Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Wells Fargo Adjusts Price Target on Intel",
+   "summary": "Wells Fargo has revised its price target for Intel Corporation, lowering it from $80 to $50.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-intel-to-50-from-80-ce7850ddd980f321"
+  },
+  {
+   "time": "2026-12-17T13:01:57Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
+   "summary": "Wells Fargo has downgraded Micron Technology's stock rating from Overweight to Equalweight.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725"
+  },
+  {
+   "time": "2026-12-17T12:31:55Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Reports of SpaceX-Broadcom AI Chip Partnership Denied",
+   "summary": "Media reports suggesting a collaboration between SpaceX and Broadcom to develop a proprietary AI chip were subsequently denied by Elon Musk.",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  },
+  {
+   "time": "2026-12-17T12:31:40Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
+   "summary": "Representative Jamie Raskin has requested that the DOJ and FBI brief the House Judiciary Committee on the status of investigations into NVIDIA and CEO Jensen Huang regarding chip smuggling.",
+   "url": "https://michaelwest.com.au/top-democrat-probes-whether-doj-fbi-shielded-huang-aap/"
+  },
+  {
+   "time": "2026-12-17T11:31:44Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "SpaceX Developing AI Chip With Broadcom",
+   "summary": "SpaceX is collaborating with Broadcom to develop a new artificial intelligence chip.",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  }
+ ]
+}
