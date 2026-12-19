@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T20:10:11.749343-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 45.1,
+   "open": 42.55,
+   "high": 45.47,
+   "low": 40.375,
+   "close": 45.29,
+   "change_pct": 0.4212860310421229,
+   "open_gap_pct": -5.654101995565419,
+   "afterhours_last": 45.89,
+   "afterhours_pct": 1.3247957606535632
+  },
+  "SOXS": {
+   "prev_close": 32.29,
+   "open": 34.415,
+   "high": 35.97,
+   "low": 32.33,
+   "close": 32.4686,
+   "change_pct": 0.5531124187054814,
+   "open_gap_pct": 6.580984825023228,
+   "afterhours_last": 31.987,
+   "afterhours_pct": -1.4832792297789332
+  },
+  "NVDA": {
+   "prev_close": 137.77,
+   "open": 137.65,
+   "high": 141.715,
+   "low": 134.57,
+   "close": 141.305,
+   "change_pct": 2.5658706539885223,
+   "open_gap_pct": -0.0871016912245115,
+   "afterhours_last": 141.88,
+   "afterhours_pct": 0.4069211988252386
+  },
+  "AMD": {
+   "prev_close": 507.18,
+   "open": 502.1,
+   "high": 515.64,
+   "low": 491.23,
+   "close": 513.02,
+   "change_pct": 1.151464963129456,
+   "open_gap_pct": -1.001616782996173,
+   "afterhours_last": 514.8124,
+   "afterhours_pct": 0.3493820903668565
+  },
+  "AVGO": {
+   "prev_close": 389.05,
+   "open": 385.04,
+   "high": 395.0,
+   "low": 381.96,
+   "close": 391.36,
+   "change_pct": 0.5937540161932819,
+   "open_gap_pct": -1.0307158462922517,
+   "afterhours_last": 391.38,
+   "afterhours_pct": 0.005110384300888171
+  },
+  "MU": {
+   "prev_close": 859.81,
+   "open": 797.51,
+   "high": 812.74,
+   "low": 764.38,
+   "close": 806.55,
+   "change_pct": -6.194391784231401,
+   "open_gap_pct": -7.245786859887648,
+   "afterhours_last": 805.4,
+   "afterhours_pct": -0.14258260492219232
+  },
+  "TSM": {
+   "prev_close": 357.07,
+   "open": 352.74,
+   "high": 357.805,
+   "low": 348.3173,
+   "close": 354.865,
+   "change_pct": -0.6175259752989604,
+   "open_gap_pct": -1.2126473800655235,
+   "afterhours_last": 357.55,
+   "afterhours_pct": 0.7566257590914782
+  },
+  "SOXX": {
+   "prev_close": 148.78,
+   "open": 145.67,
+   "high": 148.79,
+   "low": 143.2,
+   "close": 148.58,
+   "change_pct": -0.13442667025137522,
+   "open_gap_pct": -2.0903347224089375,
+   "afterhours_last": 149.1018,
+   "afterhours_pct": 0.3511912774262882
+  },
+  "QQQ": {
+   "prev_close": 667.39,
+   "open": 664.875,
+   "high": 678.0,
+   "low": 663.33,
+   "close": 677.8,
+   "change_pct": 1.5598076087445012,
+   "open_gap_pct": -0.37684112737679243,
+   "afterhours_last": 679.4654,
+   "afterhours_pct": 0.24570669814105717
+  },
+  "SPY": {
+   "prev_close": 719.14,
+   "open": 716.97,
+   "high": 728.45,
+   "low": 714.69,
+   "close": 727.32,
+   "change_pct": 1.1374697555413427,
+   "open_gap_pct": -0.3017493116778347,
+   "afterhours_last": 728.41,
+   "afterhours_pct": 0.14986525875817502
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-19T00:02:07Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
+   "summary": "NVIDIA disclosed that its board members communicated with Trump administration officials during the 11-day period between Jensen Huang's resignation and his subsequent reinstatement as CEO.",
+   "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo"
+  },
+  {
+   "time": "2026-12-18T14:31:48Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
+   "summary": "NVIDIA has reportedly requested that cloud service providers report any known or suspected violations of U.S. export controls to the company.",
+   "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321"
+  },
+  {
+   "time": "2026-12-18T12:32:08Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
+   "summary": "The US Department of Justice is reportedly seeking to question a senior Commerce official as part of its ongoing investigation into NVIDIA's export practices with China.",
+   "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c"
+  },
+  {
+   "time": "2026-12-18T12:31:39Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program",
+   "summary": "Micron Technology, Inc. reported record revenue and earnings for the first quarter of fiscal 2027, beating analyst expectations, and announced a new $36 billion share repurchase program alongside a quarterly dividend.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/micron-q1-results-surge-plans-$36-bln-buyback;-sees-strong-q2-but-stable-margin;-shares-drop-1036847160"
+  },
+  {
+   "time": "2026-12-18T11:31:55Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Releases Slim Bootloader 26.06",
+   "summary": "Intel has released version 26.06 of its open-source Slim Bootloader, introducing new platform support and enhanced capabilities.",
+   "url": "https://lxer.com/module/newswire/view/370385/index.html"
+  },
+  {
+   "time": "2026-12-18T11:31:55Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026",
+   "summary": "DFI is showcasing new Edge-AI platforms developed in collaboration with Intel, featuring Intel Core Ultra processors and integrated AI acceleration.",
+   "url": "https://www.moneyspecial.de/3473/news_news.htn?id=46961793&offset=315&sektion=cision"
+  },
+  {
+   "time": "2026-12-18T08:31:35Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations",
+   "summary": "The 920 MW Greater Changhua 2b and 4 offshore wind farms in Taiwan have officially entered commercial operation, fulfilling a long-term power supply agreement with TSMC.",
+   "url": "https://www.offshorewind.biz/2026/12/18/920-mw-taiwanese-offshore-wind-project-enters-commercial-operation"
+  },
+  {
+   "time": "2026-12-18T01:01:43Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+   "summary": "Micron Technology and Wolfspeed have entered a $600 million agreement involving a cleanroom lease, equity investment, and joint development of silicon carbide and gallium nitride technologies.",
+   "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24"
+  }
+ ]
+}
