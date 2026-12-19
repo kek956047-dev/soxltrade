@@ -1,12 +1,12 @@
 {
- "opinion": {"lean": "SOXS", "text": "SOXS 프리장 +6.0% 갭(과거 일치 81%), 마이크론 실적 후 주가 하락 보도·엔비디아 중국 조사 뉴스가 반도체 약세 배경."},
- "stop_risk": {"level": "높음", "text": "최근 5일 변동폭 13%대·전일 26% 급변 탓에 기준 27%. 마이크론 실적 반응 변동 가능."},
  "headlines": {
-  "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe": "美 법무부, 엔비디아 대중국 수사 관련 상무부 고위 관계자 조사 추진",
-  "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program": "마이크론, 2027 회계연도 1분기 사상 최대 실적 발표…360억 달러 자사주 매입 계획",
-  "Intel Releases Slim Bootloader 26.06": "인텔, 슬림 부트로더 26.06 공개",
-  "DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026": "DFI, 임베디드 월드 2026에서 인텔 기반 엣지 AI 플랫폼 선보여",
-  "Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations": "대만 그레이터 장화 2b·4 해상풍력단지 상업 가동 시작",
-  "Micron and Wolfspeed Announce $600 Million Strategic Collaboration": "마이크론·울프스피드, 6억 달러 규모 전략적 협력 발표"
+  "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement": "엔비디아, 젠슨 황 CEO 복귀 관련 세부 내용 공개",
+  "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers": "엔비디아, 클라우드 업체에 수출통제 위반 보고 의무 신규 도입",
+  "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe": "미 법무부, 엔비디아-중국 조사 관련 상무부 고위 관계자 조사 추진",
+  "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program": "마이크론, 2027 회계연도 1분기 사상 최대 실적 발표… $360억 자사주 매입 계획",
+  "Intel Releases Slim Bootloader 26.06": "인텔, 슬림 부트로더 26.06 출시",
+  "DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026": "DFI, 임베디드 월드 2026에서 인텔 기반 엣지 AI 플랫폼 공개",
+  "Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations": "그레이터 장화 2b·4 해상풍력단지 상업 운전 개시",
+  "Micron and Wolfspeed Announce $600 Million Strategic Collaboration": "마이크론-울프스피드, $6억 규모 전략적 협력 발표"
  }
 }
