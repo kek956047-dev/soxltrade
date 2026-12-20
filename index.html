@@ -243,6 +243,16 @@
     </nav>
   </header>
 
+  <section class="card">
+    <h2>한투 3계좌 누적 수익률 비교</h2>
+    <p class="card-sub">계좌당 기준금액 대비 누적 수익률 (%) — 2026-11-16부터 200만→400만원 인상, 그 이전 날짜는 200만원 기준으로 계산</p>
+    <div class="legend" id="legend-krw"></div>
+    <div class="chart-wrap">
+      <svg class="chart" id="chart-compare" viewBox="0 0 960 320" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="tooltip" id="tooltip-compare"></div>
+    </div>
+  </section>
+
   <section class="tiles" id="tiles"></section>
 
   <section class="card" id="flip-card">
@@ -257,16 +267,6 @@
     <p class="card-sub">2026-12-03부터 장 마감 매도를 15:58 → 15:45(ET)로 옮겼습니다. 연 계좌가 15:45에 실제로 판 주식을 같은 수량으로 ① 15:58에 팔았다면 ② 15:43→15:45가 하락일 때만 15:45, 아니면 15:58에 팔았다면 얼마였을지 매일 기록합니다. 플러스면 그 방식이 실제(15:45)보다 나았다는 뜻입니다.</p>
     <div id="eod-summary"></div>
     <div class="table-scroll" id="eod-table" style="margin-top:12px"></div>
-  </section>
-
-  <section class="card">
-    <h2>한투 3계좌 누적 수익률 비교</h2>
-    <p class="card-sub">계좌당 기준금액 대비 누적 수익률 (%) — 2026-11-16부터 200만→400만원 인상, 그 이전 날짜는 200만원 기준으로 계산</p>
-    <div class="legend" id="legend-krw"></div>
-    <div class="chart-wrap">
-      <svg class="chart" id="chart-compare" viewBox="0 0 960 320" preserveAspectRatio="xMidYMid meet"></svg>
-      <div class="tooltip" id="tooltip-compare"></div>
-    </div>
   </section>
 
   <section class="card">
