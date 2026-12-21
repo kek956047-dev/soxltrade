@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:25:11.804301-05:00",
+ "prev_close": {
+  "SOXL": 45.27,
+  "SOXS": 32.47,
+  "NVDA": 141.22,
+  "AMD": 512.84,
+  "TSM": 355.06,
+  "QQQ": 677.9
+ },
+ "premarket": {
+  "SOXL": 44.4922,
+  "SOXS": 33.0531,
+  "NVDA": 144.19,
+  "AMD": 507.2241,
+  "TSM": 361.16,
+  "QQQ": 679.7724
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": -1.7181356306605,
+   "SOXS": 1.7958115183246193
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": 2.1031015436906886,
+  "AMD": -1.095058887762268,
+  "TSM": 1.7180194896637246,
+  "QQQ": 0.2762059300781772
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 13.16,
+  "prev_move": 0.48,
+  "gap_abs": 1.8,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-21T14:01:23Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Completes Share Buyback Program",
+   "summary": "ASML Holding N.V. has officially concluded its current share buyback program following a series of transactions conducted in mid-December 2026.",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
+  },
+  {
+   "time": "2026-12-21T13:03:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+   "summary": "NVIDIA has removed several Southeast Asian customers from its partner list following reports that some chips were being used to provide remote computing power to Chinese firms.",
+   "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions"
+  },
+  {
+   "time": "2026-12-21T12:32:02Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Activist Investors Propose Board Changes at NVIDIA",
+   "summary": "Activist investors have introduced new proposals aimed at increasing board accountability at NVIDIA.",
+   "url": "https://www.marketscreener.com/news/activists-target-nvidia-board-accountability-with-new-proposals-reuters-reports-ce7850d3d888f725"
+  },
+  {
+   "time": "2026-12-21T12:32:01Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Citic Securities Adjusts Price Target on Micron Technology",
+   "summary": "Citic Securities has revised its price target for Micron Technology, Inc. to $1,093, down from the previous target of $1,625.",
+   "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-micron-technology-to-1-093-from-1-625-ce7850d3d98ef724"
+  },
+  {
+   "time": "2026-12-21T12:31:33Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment",
+   "summary": "Broadcom has agreed to provide financial guarantees for a significant portion of the tens of billions of dollars required by OpenAI to deploy its custom-developed AI chips.",
+   "url": "https://www.moomoo.com/news/post/1008181013/openai-faces-tighter-financing-conditions-reports-say-broadcom-avgous-pledges"
+  },
+  {
+   "time": "2026-12-21T11:32:12Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+   "summary": "The European Commission has announced it will assess NVIDIA's proposed acquisition of AI platform Hugging Face.",
+   "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223"
+  },
+  {
+   "time": "2026-12-21T11:32:12Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+   "summary": "NVIDIA is collaborating with Sheba Medical Center to establish an AI research facility in Sderot, Israel, focused on predictive health and preventive medicine.",
+   "url": "https://www.marketscreener.com/news/nvidia-teams-up-with-sheba-medical-to-establish-ai-research-center-in-israel-ce7850d2d08efe20"
+  },
+  {
+   "time": "2026-12-21T02:01:25Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Senate Passes AI Chip Export-Control Package",
+   "summary": "The US Senate passed legislation by unanimous consent on December 20, 2026, to tighten export controls on advanced AI chips to China, impacting Nvidia and other suppliers.",
+   "url": "https://digg.com/world-business/zby436ln"
+  }
+ ]
+}
