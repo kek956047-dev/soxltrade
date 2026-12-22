@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T20:10:11.632755-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 45.27,
+   "open": 44.71,
+   "high": 45.1,
+   "low": 41.17,
+   "close": 44.265,
+   "change_pct": -2.220013253810471,
+   "open_gap_pct": -1.2370223105809597,
+   "afterhours_last": 43.01,
+   "afterhours_pct": -2.8351971083248717
+  },
+  "SOXS": {
+   "prev_close": 32.47,
+   "open": 32.9,
+   "high": 35.43,
+   "low": 32.6,
+   "close": 33.19,
+   "change_pct": 2.217431475207876,
+   "open_gap_pct": 1.3242993532491587,
+   "afterhours_last": 34.15,
+   "afterhours_pct": 2.89243748116903
+  },
+  "NVDA": {
+   "prev_close": 141.22,
+   "open": 145.03,
+   "high": 145.93,
+   "low": 140.19,
+   "close": 141.475,
+   "change_pct": 0.18056932445829066,
+   "open_gap_pct": 2.6979181419062526,
+   "afterhours_last": 141.102,
+   "afterhours_pct": -0.2636508216999456
+  },
+  "AMD": {
+   "prev_close": 512.84,
+   "open": 506.335,
+   "high": 514.3,
+   "low": 494.18,
+   "close": 504.94,
+   "change_pct": -1.5404414632244068,
+   "open_gap_pct": -1.268426799781619,
+   "afterhours_last": 499.7,
+   "afterhours_pct": -1.0377470590565263
+  },
+  "AVGO": {
+   "prev_close": 391.05,
+   "open": 393.81,
+   "high": 403.0,
+   "low": 389.83,
+   "close": 399.91,
+   "change_pct": 2.2656949239227675,
+   "open_gap_pct": 0.7057920981971666,
+   "afterhours_last": 396.15,
+   "afterhours_pct": -0.9402115475982242
+  },
+  "MU": {
+   "prev_close": 806.37,
+   "open": 803.49,
+   "high": 807.77,
+   "low": 781.66,
+   "close": 800.83,
+   "change_pct": -0.6870295273881721,
+   "open_gap_pct": -0.35715614420179786,
+   "afterhours_last": 794.0,
+   "afterhours_pct": -0.8528651524043807
+  },
+  "TSM": {
+   "prev_close": 355.06,
+   "open": 361.36,
+   "high": 363.14,
+   "low": 353.84,
+   "close": 358.235,
+   "change_pct": 0.894215062243009,
+   "open_gap_pct": 1.7743479975215415,
+   "afterhours_last": 355.5,
+   "afterhours_pct": -0.7634653230421451
+  },
+  "SOXX": {
+   "prev_close": 148.74,
+   "open": 148.0,
+   "high": 148.42,
+   "low": 144.1,
+   "close": 147.5,
+   "change_pct": -0.8336694903859132,
+   "open_gap_pct": -0.4975124378109541,
+   "afterhours_last": 146.0729,
+   "afterhours_pct": -0.96752542372881
+  },
+  "QQQ": {
+   "prev_close": 677.9,
+   "open": 679.9,
+   "high": 681.6039,
+   "low": 672.93,
+   "close": 678.04,
+   "change_pct": 0.02065201357133173,
+   "open_gap_pct": 0.29502876530462796,
+   "afterhours_last": 676.71,
+   "afterhours_pct": -0.19615361925549024
+  },
+  "SPY": {
+   "prev_close": 727.39,
+   "open": 731.34,
+   "high": 733.445,
+   "low": 728.35,
+   "close": 731.57,
+   "change_pct": 0.5746573365045027,
+   "open_gap_pct": 0.5430374352135781,
+   "afterhours_last": 731.22,
+   "afterhours_pct": -0.047842311740509125
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-22T00:01:43Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+   "summary": "Law firms are investigating NVIDIA's use of extended payment terms and potential disclosure issues following a federal securities class action filing.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html"
+  },
+  {
+   "time": "2026-12-21T22:31:34Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects",
+   "summary": "NVIDIA CEO Jensen Huang sent an end-of-year letter to employees, addressing recent controversies and outlining future initiatives for 2027, including space-based AI computing.",
+   "url": "https://www.moomoo.com/news/post/1008212610/jensen-huang-s-year-end-letter-nvidia-to-expand-from"
+  },
+  {
+   "time": "2026-12-21T14:32:08Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
+   "summary": "Argus Research has revised its price target for Micron Technology, Inc. from $1,500 to $1,200.",
+   "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322"
+  },
+  {
+   "time": "2026-12-21T14:32:08Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "UBS Maintains Buy Rating on Micron Technology",
+   "summary": "UBS has reiterated its Buy rating on Micron Technology, Inc. with a price target of $1,100.",
+   "url": "https://www.finanzen.ch/analyse/micron-technology-buy-1125634"
+  },
+  {
+   "time": "2026-12-21T14:32:08Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Counterpoint Research Projects Micron HBM Market Share Growth",
+   "summary": "Counterpoint Research expects Micron Technology to increase its high-bandwidth memory (HBM) market share to 23% in 2027.",
+   "url": "https://www.moomoo.com/hans/news/post/1008191216/3-reasons-to-stay-optimistic-on-micron-stock-after-its"
+  },
+  {
+   "time": "2026-12-21T14:01:23Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Completes Share Buyback Program",
+   "summary": "ASML Holding N.V. has officially concluded its current share buyback program following a series of transactions conducted in mid-December 2026.",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
+  },
+  {
+   "time": "2026-12-21T13:03:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+   "summary": "NVIDIA has removed several Southeast Asian customers from its partner list following reports that some chips were being used to provide remote computing power to Chinese firms.",
+   "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions"
+  },
+  {
+   "time": "2026-12-21T12:32:02Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Activist Investors Propose Board Changes at NVIDIA",
+   "summary": "Activist investors have introduced new proposals aimed at increasing board accountability at NVIDIA.",
+   "url": "https://www.marketscreener.com/news/activists-target-nvidia-board-accountability-with-new-proposals-reuters-reports-ce7850d3d888f725"
+  },
+  {
+   "time": "2026-12-21T12:32:01Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Citic Securities Adjusts Price Target on Micron Technology",
+   "summary": "Citic Securities has revised its price target for Micron Technology, Inc. to $1,093, down from the previous target of $1,625.",
+   "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-micron-technology-to-1-093-from-1-625-ce7850d3d98ef724"
+  },
+  {
+   "time": "2026-12-21T12:31:33Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment",
+   "summary": "Broadcom has agreed to provide financial guarantees for a significant portion of the tens of billions of dollars required by OpenAI to deploy its custom-developed AI chips.",
+   "url": "https://www.moomoo.com/news/post/1008181013/openai-faces-tighter-financing-conditions-reports-say-broadcom-avgous-pledges"
+  },
+  {
+   "time": "2026-12-21T11:32:12Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+   "summary": "The European Commission has announced it will assess NVIDIA's proposed acquisition of AI platform Hugging Face.",
+   "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223"
+  },
+  {
+   "time": "2026-12-21T11:32:12Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+   "summary": "NVIDIA is collaborating with Sheba Medical Center to establish an AI research facility in Sderot, Israel, focused on predictive health and preventive medicine.",
+   "url": "https://www.marketscreener.com/news/nvidia-teams-up-with-sheba-medical-to-establish-ai-research-center-in-israel-ce7850d2d08efe20"
+  },
+  {
+   "time": "2026-12-21T02:01:25Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Senate Passes AI Chip Export-Control Package",
+   "summary": "The US Senate passed legislation by unanimous consent on December 20, 2026, to tighten export controls on advanced AI chips to China, impacting Nvidia and other suppliers.",
+   "url": "https://digg.com/world-business/zby436ln"
+  }
+ ]
+}
