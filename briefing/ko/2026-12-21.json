@@ -1,10 +1,23 @@
-{"opinion":{"lean":"HOLD","text":"SOXL -1.7%, SOXS +1.8%로 갭 3% 미만이고 예정 이벤트도 없어 방향 단정이 어렵습니다."},
-"stop_risk":{"level":"높음","text":"최근 5일 평균 변동폭 13%로 큰 데다 엔비디아 중국 관련 뉴스가 겹쳐 기준치 유지."},
-"headlines":{
-"ASML Completes Share Buyback Program":"ASML, 자사주 매입 프로그램 완료",
-"NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China":"엔비디아, 중국 간접 판매 보도 이후 파트너 심사 강화",
-"Activist Investors Propose Board Changes at NVIDIA":"행동주의 투자자들, 엔비디아 이사회 변경 제안",
-"Citic Securities Adjusts Price Target on Micron Technology":"중신증권, 마이크론 목표주가 1,625달러에서 1,093달러로 조정",
-"Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment":"브로드컴, OpenAI 맞춤형 칩 도입 자금 보증 합의",
-"European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face":"EU 집행위, 엔비디아의 허깅페이스 인수 계획 심사"
-}}
+{
+ "opinion": {
+  "lean": "HOLD",
+  "text": "SOXL -1.7%, SOXS +1.8%로 갭 3% 미만이고 예정 이벤트도 없어 방향 단정이 어렵습니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 평균 변동폭 13%로 큰 데다 엔비디아 중국 관련 뉴스가 겹쳐 기준치 유지."
+ },
+ "headlines": {
+  "ASML Completes Share Buyback Program": "ASML, 자사주 매입 프로그램 완료",
+  "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China": "엔비디아, 중국 간접 판매 보도 이후 파트너 심사 강화",
+  "Activist Investors Propose Board Changes at NVIDIA": "행동주의 투자자들, 엔비디아 이사회 변경 제안",
+  "Citic Securities Adjusts Price Target on Micron Technology": "중신증권, 마이크론 목표주가 1,625달러에서 1,093달러로 조정",
+  "Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment": "브로드컴, OpenAI 맞춤형 칩 도입 자금 보증 합의",
+  "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face": "EU 집행위, 엔비디아의 허깅페이스 인수 계획 심사",
+  "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms": "엔비디아, 결제 조건 관련 증권 소송·조사 지속",
+  "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects": "젠슨 황 엔비디아 CEO, 논란과 향후 프로젝트 담은 연말 서한 발표",
+  "Argus Research Adjusts Micron Technology Price Target to $1,200": "아거스리서치, 마이크론 목표주가 $1,200으로 조정",
+  "UBS Maintains Buy Rating on Micron Technology": "UBS, 마이크론 매수 의견 유지",
+  "Counterpoint Research Projects Micron HBM Market Share Growth": "카운터포인트리서치, 마이크론 HBM 점유율 확대 전망"
+ }
+}
