@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T09:25:11.809555-05:00",
+ "prev_close": {
+  "SOXL": 44.24,
+  "SOXS": 33.15,
+  "NVDA": 141.44,
+  "AMD": 504.94,
+  "TSM": 358.04,
+  "QQQ": 677.99
+ },
+ "premarket": {
+  "SOXL": 37.85,
+  "SOXS": 38.0579,
+  "NVDA": 134.75,
+  "AMD": 479.01,
+  "TSM": 344.1,
+  "QQQ": 670.2395
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -14.443942133815558,
+   "SOXS": 14.805128205128204
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +14.8% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -4.729920814479637,
+  "AMD": -5.135263595674733,
+  "TSM": -3.893419729639147,
+  "QQQ": -1.1431584536645056
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 11.5,
+  "prev_move": 2.26,
+  "gap_abs": 14.81,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-22T11:32:16Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants",
+   "summary": "Intel Corporation has reportedly secured purchase commitments totaling $20 billion for its AI-focused chips from major technology companies in China.",
+   "url": "https://www.marketscreener.com/news/intel-secures-major-china-ai-chip-commitments-from-tech-giants-ce7850d3de8af524"
+  },
+  {
+   "time": "2026-12-22T11:31:39Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "US Congress Passes New Export Restrictions on Advanced Microchips",
+   "summary": "The US House of Representatives has unanimously passed legislation imposing comprehensive export restrictions on advanced microchips and production equipment to countries including China.",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "2026-12-22T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
+   "summary": "The US Congress has passed legislation imposing strict export controls on advanced microchips and production equipment to countries including China, impacting major semiconductor companies like NVIDIA.",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "2026-12-22T10:01:35Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote",
+   "summary": "ASML has confirmed it will proceed with its planned expansion of DUV immersion lithography capacity for 2027, notwithstanding the recent vote on the MATCH Act.",
+   "url": "https://www.marketscreener.com/news/asml-maintains-2027-duv-immersion-capacity-expansion-plans-despite-match-act-vote-ce7850d3de8bf626"
+  },
+  {
+   "time": "2026-12-22T09:31:48Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Alchip Technologies Purchases Machinery and Equipment from TSMC",
+   "summary": "Alchip Technologies has acquired machinery and equipment from TSMC for a total value of NT$577 million.",
+   "url": "https://www.marketscreener.com/news/alchip-technologies-buys-nt-577-million-of-machinery-equipment-from-tsmc-ce7850d3df80f421"
+  },
+  {
+   "time": "2026-12-22T00:01:43Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+   "summary": "Law firms are investigating NVIDIA's use of extended payment terms and potential disclosure issues following a federal securities class action filing.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html"
+  },
+  {
+   "time": "2026-12-21T22:31:34Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects",
+   "summary": "NVIDIA CEO Jensen Huang sent an end-of-year letter to employees, addressing recent controversies and outlining future initiatives for 2027, including space-based AI computing.",
+   "url": "https://www.moomoo.com/news/post/1008212610/jensen-huang-s-year-end-letter-nvidia-to-expand-from"
+  }
+ ]
+}
