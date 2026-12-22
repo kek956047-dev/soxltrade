@@ -233,7 +233,7 @@
   <header class="page-head">
     <div>
       <h1>유지율 필터 비교</h1>
-      <p>직전 10거래일 방향 유지율이 60% 미만이면 그날 신규 매수를 쉬는 규칙 — 2026-12-21부터 연·준·희·LS 적용</p>
+      <p>직전 10거래일 봇 규칙 매매의 성공률(유지율)이 60% 미만이면 그날 신규 매수를 쉬는 규칙 — 2026-12-21부터 연·준·희·LS 적용, 12/22부터 실제 거래 기준</p>
       <div class="asof" id="asof"></div>
     </div>
     <nav class="site-nav" aria-label="페이지">
@@ -247,7 +247,7 @@
 
   <section class="card">
     <h2>규칙</h2>
-    <p class="card-sub">매일 장이 끝나면 SOXL의 09:30→09:35 방향이 09:35→15:45에도 이어졌는지(유지 O / 뒤집힘 X)를 기록합니다. 다음 날 09:35 매수 직전에 직전 10거래일 중 유지된 날이 6일 미만이면(유지율 60% 미만) 그날은 새로 사지 않습니다. 이미 들고 있는 절반은 평소대로 관리합니다. 이 봇은 아침 방향이 이어지는 날 벌고 뒤집히는 날 잃는 전략이라, 최근에 자주 뒤집힌 장에서는 쉬는 것입니다.</p>
+    <p class="card-sub">매일 장이 끝나면 그날 봇 규칙으로 고른 종목을 09:35 가격에 샀다고 보고, -6% 손절 없이 15:45에 수익이면 성공(O), 아니면 실패(X)로 기록합니다. 실제 쉬었던 날도 같은 방식으로 계산하고, 고를 종목이 없던 날은 세지 않습니다. 다음 날 09:35 매수 직전에 직전 10거래일 중 성공이 6일 미만이면(유지율 60% 미만) 그날은 새로 사지 않습니다. 이미 들고 있는 절반은 평소대로 관리합니다. 봇의 방식이 요즘 장에서 계속 안 맞으면 잠시 쉬는 규칙입니다. (12/21까지는 SOXL 방향 기준이었고, 12/22부터 실제 거래 기준으로 바꿨습니다.)</p>
   </section>
 
   <section class="card">
@@ -388,7 +388,7 @@ function drawLineChart(svgId, tooltipId, series, opts) {
 
 
 function buildTiles(rows) {
-  const last10 = rows.slice(-10);
+  const last10 = rows.filter(r => r.held === '0' || r.held === '1').slice(-10);
   const rate = last10.length === 10 ? last10.filter(r => r.held === '1').length / 10 : null;
   const marks = last10.map(r => `<span class="reason-chip" title="${r.date}">${r.held === '1' ? 'O' : 'X'}</span>`).join(' ');
   const live = rows.filter(r => r.date >= START);
@@ -416,7 +416,7 @@ function buildTiles(rows) {
 function buildBacktest() {
   const s = BT.summary;
   document.getElementById('bt-sub').textContent =
-    `${BT.period[0]} ~ ${BT.period[1]}, 5분봉 정밀 시뮬레이터 · 매수 1회 예산 대비 누적 수익률(%) · 15:45 매도 · 반대매수·이벤트 규칙 제외`;
+    `${BT.period[0]} ~ ${BT.period[1]}, 5분봉 정밀 시뮬레이터 · 실제 거래 기준 유지율 10일·60% · 매수 1회 예산 대비 누적 수익률(%) · 15:45 매도 · 반대매수·이벤트 규칙 제외`;
   document.getElementById('bt-legend').innerHTML =
     `<span class="legend-item"><span class="key" style="background:${C_FILT}"></span>유지율 필터 적용</span>` +
     `<span class="legend-item"><span class="key" style="background:${C_BASE}"></span>미적용 (기존 규칙)</span>`;
@@ -436,14 +436,14 @@ function buildBacktest() {
 function buildLive(rows) {
   const shown = rows.filter(r => r.rate_before !== '').slice(-30).reverse();
   document.getElementById('live-table').innerHTML = `<table class="daily-table"><thead><tr>
-    <th>날짜</th><th>직전 10일 유지율</th><th>판단</th><th>그날 방향</th><th>쉰 날: 샀다면</th></tr></thead><tbody>
+    <th>날짜</th><th>직전 10일 유지율</th><th>판단</th><th>그날 규칙 매매 (계산)</th><th>쉰 날: 샀다면 (분할 손절)</th></tr></thead><tbody>
     ${shown.map(r => {
       const live = r.date >= START;
       const dec = r.decision === 'skip' ? '쉼' : '매수';
       const est = r.est_return_pct === '' ? '–' : `<span class="trade-pct ${Number(r.est_return_pct) >= 0 ? 'pos' : 'neg'}">${Number(r.est_return_pct) > 0 ? '+' : ''}${Number(r.est_return_pct).toFixed(2)}% (${r.pick})</span>`;
       return `<tr style="${live ? '' : 'color:var(--ink-muted)'}"><td>${fmtDateWithWeekday(r.date)}${live ? '' : ' <span class="reason-chip">적용 전</span>'}</td>
         <td>${Math.round(Number(r.rate_before) * 100)}%</td><td><span class="reason-chip">${dec}</span></td>
-        <td>${r.held === '1' ? 'O 유지' : 'X 뒤집힘'}</td><td>${est}</td></tr>`;
+        <td>${r.held === '' || r.held === undefined ? '고를 종목 없음' : `${r.held === '1' ? 'O 성공' : 'X 실패'} ${r.rule_pick || ''} ${r.rule_return_pct !== '' && r.rule_return_pct !== undefined ? (Number(r.rule_return_pct) > 0 ? '+' : '') + Number(r.rule_return_pct).toFixed(1) + '%' : ''}`}</td><td>${est}</td></tr>`;
     }).join('')}</tbody></table>`;
 }
 
