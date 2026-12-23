@@ -1,25 +1,25 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-22, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-23, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 37.85 (prior close 44.24), -14.4%
-SOXS: 38.0579 (prior close 33.15), +14.8%
-Other premarket moves: NVDA -4.7%, AMD -5.1%, TSM -3.9%, QQQ -1.1%
-Rule-based call: SOXS - SOXS 프리장 +14.8% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.5%, prior-day SOXL move 2.26%, gap 14.81%)
+SOXL: 36.43 (prior close 38.15), -4.5%
+SOXS: 39.52 (prior close 37.76), +4.7%
+Other premarket moves: NVDA -0.6%, AMD -1.5%, TSM -2.4%, QQQ -0.2%
+Rule-based call: SOXS - SOXS 프리장 +4.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.05%, prior-day SOXL move 13.71%, gap 4.66%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-22 11:32 UTC | INTC | Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants
-  Intel Corporation has reportedly secured purchase commitments totaling $20 billion for its AI-focused chips from major technology companies in China.
-- 2026-12-22 11:31 UTC | AMD | US Congress Passes New Export Restrictions on Advanced Microchips
-  The US House of Representatives has unanimously passed legislation imposing comprehensive export restrictions on advanced microchips and production equipment to countries including China.
-- 2026-12-22 11:31 UTC | NVDA | US Congress Passes New Export Restrictions on Advanced Semiconductors
-  The US Congress has passed legislation imposing strict export controls on advanced microchips and production equipment to countries including China, impacting major semiconductor companies like NVIDIA.
-- 2026-12-22 10:01 UTC | ASML | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote
-  ASML has confirmed it will proceed with its planned expansion of DUV immersion lithography capacity for 2027, notwithstanding the recent vote on the MATCH Act.
-- 2026-12-22 09:31 UTC | TSM | Alchip Technologies Purchases Machinery and Equipment from TSMC
-  Alchip Technologies has acquired machinery and equipment from TSMC for a total value of NT$577 million.
-- 2026-12-22 00:01 UTC | NVDA | NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms
-  Law firms are investigating NVIDIA's use of extended payment terms and potential disclosure issues following a federal securities class action filing.
-- 2026-12-21 22:31 UTC | NVDA | NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects
-  NVIDIA CEO Jensen Huang sent an end-of-year letter to employees, addressing recent controversies and outlining future initiatives for 2027, including space-based AI computing.
+- 2026-12-23 12:31 UTC | NVDA | NVIDIA Reports $70 Billion in 2026 AI Investments
+  NVIDIA disclosed that it invested at least $70 billion in the AI sector during 2026, though management signals a more prudent capital allocation strategy for 2027.
+- 2026-12-23 12:31 UTC | AVGO | Erste Group Upgrades Broadcom to Buy Rating
+  Analyst Hans Engel of Erste Group has upgraded Broadcom Inc. (AVGO) to a 'Buy' rating.
+- 2026-12-23 11:31 UTC | MU | Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950
+  Phillip Securities has revised its price target for Micron Technology, Inc. downward from $1,950 to $1,800.
+- 2026-12-23 11:31 UTC | NVDA | SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027
+  Reports indicate that SpaceX is expected to purchase approximately $250 billion worth of NVIDIA chips in 2027.
+- 2026-12-23 11:31 UTC | NVDA | NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges
+  A report has emerged regarding a chip smuggling scandal involving NVIDIA products, highlighting delays in U.S. firm blacklisting.
+- 2026-12-23 03:01 UTC | NVDA | Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition
+  Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.
+- 2026-12-23 03:01 UTC | AMD | HCLTech Launches AMD AI Factory Hub in Chennai
+  HCLTech has opened an AMD AI Factory Hub in Chennai, India, providing enterprises with a facility to test and validate AI solutions using AMD hardware and software.

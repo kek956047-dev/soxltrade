@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:25:11.798553-05:00",
+ "prev_close": {
+  "SOXL": 38.15,
+  "SOXS": 37.76,
+  "NVDA": 134.93,
+  "AMD": 475.64,
+  "TSM": 347.09,
+  "QQQ": 669.19
+ },
+ "premarket": {
+  "SOXL": 36.43,
+  "SOXS": 39.52,
+  "NVDA": 134.16,
+  "AMD": 468.44,
+  "TSM": 338.64,
+  "QQQ": 667.6299
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -4.508519003931843,
+   "SOXS": 4.661016949152552
+  },
+  "confident": false,
+  "hit_rate": 64,
+  "reason": "SOXS 프리장 +4.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)"
+ },
+ "context": {
+  "NVDA": -0.5706662713999888,
+  "AMD": -1.51374989487848,
+  "TSM": -2.434527067907455,
+  "QQQ": -0.23313259313498813
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 11.05,
+  "prev_move": 13.71,
+  "gap_abs": 4.66,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-23T12:31:28Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reports $70 Billion in 2026 AI Investments",
+   "summary": "NVIDIA disclosed that it invested at least $70 billion in the AI sector during 2026, though management signals a more prudent capital allocation strategy for 2027.",
+   "url": "https://www.moomoo.com/news/post/1008399244/nvidia-invests-at-least-70-billion-in-ai-sector-this"
+  },
+  {
+   "time": "2026-12-23T12:31:19Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Erste Group Upgrades Broadcom to Buy Rating",
+   "summary": "Analyst Hans Engel of Erste Group has upgraded Broadcom Inc. (AVGO) to a 'Buy' rating.",
+   "url": "https://www.moomoo.com/hans/news/post/1008401416/erste-group-upgrades-broadcom-avgous-to-buy-rating"
+  },
+  {
+   "time": "2026-12-23T11:31:58Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+   "summary": "Phillip Securities has revised its price target for Micron Technology, Inc. downward from $1,950 to $1,800.",
+   "url": "https://www.marketscreener.com/news/phillip-securities-adjusts-price-target-on-micron-technology-to-1-800-from-1-950-ce7959dadd81f62d"
+  },
+  {
+   "time": "2026-12-23T11:31:45Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+   "summary": "Reports indicate that SpaceX is expected to purchase approximately $250 billion worth of NVIDIA chips in 2027.",
+   "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225"
+  },
+  {
+   "time": "2026-12-23T11:31:45Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+   "summary": "A report has emerged regarding a chip smuggling scandal involving NVIDIA products, highlighting delays in U.S. firm blacklisting.",
+   "url": "https://www.marketscreener.com/news/nvidia-linked-chip-smuggling-scandal-exposes-us-delays-in-blacklisting-firms-ce7959dadd8ef424"
+  },
+  {
+   "time": "2026-12-23T03:01:28Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+   "summary": "Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.",
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223"
+  },
+  {
+   "time": "2026-12-23T03:01:27Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "summary": "HCLTech has opened an AMD AI Factory Hub in Chennai, India, providing enterprises with a facility to test and validate AI solutions using AMD hardware and software.",
+   "url": "https://www.moomoo.com/news/post/1008290807/hcltech-launches-amd-ai-factory-hub"
+  }
+ ]
+}
