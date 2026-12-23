@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T20:10:06.418823-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 44.24,
+   "open": 37.94,
+   "high": 38.58,
+   "low": 35.81,
+   "close": 38.195,
+   "change_pct": -13.664104882459316,
+   "open_gap_pct": -14.240506329113934,
+   "afterhours_last": 38.83,
+   "afterhours_pct": 1.6625212724178606
+  },
+  "SOXS": {
+   "prev_close": 33.15,
+   "open": 37.98,
+   "high": 39.5586,
+   "low": 37.47,
+   "close": 37.76,
+   "change_pct": 13.906485671191549,
+   "open_gap_pct": 14.570135746606327,
+   "afterhours_last": 37.1105,
+   "afterhours_pct": -1.7200741525423613
+  },
+  "NVDA": {
+   "prev_close": 141.44,
+   "open": 134.895,
+   "high": 136.45,
+   "low": 133.89,
+   "close": 134.915,
+   "change_pct": -4.6132635746606425,
+   "open_gap_pct": -4.6274038461538325,
+   "afterhours_last": 135.82,
+   "afterhours_pct": 0.670792721343072
+  },
+  "AMD": {
+   "prev_close": 504.94,
+   "open": 479.29,
+   "high": 479.75,
+   "low": 463.0,
+   "close": 475.51,
+   "change_pct": -5.828415257258291,
+   "open_gap_pct": -5.07981146274804,
+   "afterhours_last": 479.2,
+   "afterhours_pct": 0.7760089167420325
+  },
+  "AVGO": {
+   "prev_close": 399.79,
+   "open": 385.35,
+   "high": 389.69,
+   "low": 378.66,
+   "close": 388.83,
+   "change_pct": -2.7414392556092015,
+   "open_gap_pct": -3.6118962455289005,
+   "afterhours_last": 390.25,
+   "afterhours_pct": 0.36519815857829485
+  },
+  "MU": {
+   "prev_close": 800.0,
+   "open": 758.28,
+   "high": 777.4,
+   "low": 747.85,
+   "close": 773.92,
+   "change_pct": -3.2600000000000073,
+   "open_gap_pct": -5.215000000000003,
+   "afterhours_last": 780.5377,
+   "afterhours_pct": 0.8550883812280308
+  },
+  "TSM": {
+   "prev_close": 358.04,
+   "open": 342.89,
+   "high": 347.19,
+   "low": 341.33,
+   "close": 347.19,
+   "change_pct": -3.0303876661825546,
+   "open_gap_pct": -4.2313707965590535,
+   "afterhours_last": 347.79,
+   "afterhours_pct": 0.17281603732826056
+  },
+  "SOXX": {
+   "prev_close": 147.52,
+   "open": 140.5,
+   "high": 142.3924,
+   "low": 138.11,
+   "close": 140.78,
+   "change_pct": -4.568872017353587,
+   "open_gap_pct": -4.758676789587857,
+   "afterhours_last": 141.5,
+   "afterhours_pct": 0.5114362835630049
+  },
+  "QQQ": {
+   "prev_close": 677.99,
+   "open": 670.2,
+   "high": 670.27,
+   "low": 663.36,
+   "close": 669.23,
+   "change_pct": -1.2920544550804602,
+   "open_gap_pct": -1.1489844982964348,
+   "afterhours_last": 670.22,
+   "afterhours_pct": 0.1479312045186365
+  },
+  "SPY": {
+   "prev_close": 731.48,
+   "open": 728.89,
+   "high": 729.06,
+   "low": 724.55,
+   "close": 728.68,
+   "change_pct": -0.38278558538853424,
+   "open_gap_pct": -0.35407666648439307,
+   "afterhours_last": 729.02,
+   "afterhours_pct": 0.046659713454477725
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": "SOXS",
+ "bot_stopped": false,
+ "news": [
+  {
+   "time": "2026-12-22T20:02:36Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+   "summary": "S&P Global Ratings has downgraded NVIDIA Corporation's credit rating from 'AA' to 'AA-', citing elevated management and governance risks.",
+   "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23"
+  },
+  {
+   "time": "2026-12-22T16:01:52Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Congress Passes Export Controls Modernization Act of 2026",
+   "summary": "The U.S. Congress has unanimously passed the Export Controls Modernization Act of 2026, which restricts the export of advanced artificial intelligence chips and related manufacturing equipment to U.S. adversaries, including China.",
+   "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222"
+  },
+  {
+   "time": "2026-12-22T16:01:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+   "summary": "NVIDIA CEO Jensen Huang has confirmed that the company has established a formal succession plan.",
+   "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports"
+  },
+  {
+   "time": "2026-12-22T14:31:50Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
+   "summary": "Mizuho has updated its price target for Advanced Micro Devices, Inc. (AMD), raising it from $610 to $620.",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-advanced-micro-devices-to-620-from-610-ce7850d3d18bf12d"
+  },
+  {
+   "time": "2026-12-22T14:31:31Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Semiconductor Stocks Decline Following Export-Controls Legislation",
+   "summary": "Micron Technology shares fell 5.3% following the unanimous passage of the Export Controls Modernization Act of 2026 by the U.S. Congress.",
+   "url": "https://www.marketscreener.com/news/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-ce7850d3d08df72c"
+  },
+  {
+   "time": "2026-12-22T14:31:28Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
+   "summary": "Wells Fargo has designated Broadcom Inc. as one of its top investment picks for 2027, setting a price target of $475 for the company's stock.",
+   "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for"
+  },
+  {
+   "time": "2026-12-22T11:32:16Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants",
+   "summary": "Intel Corporation has reportedly secured purchase commitments totaling $20 billion for its AI-focused chips from major technology companies in China.",
+   "url": "https://www.marketscreener.com/news/intel-secures-major-china-ai-chip-commitments-from-tech-giants-ce7850d3de8af524"
+  },
+  {
+   "time": "2026-12-22T11:31:39Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "US Congress Passes New Export Restrictions on Advanced Microchips",
+   "summary": "The US House of Representatives has unanimously passed legislation imposing comprehensive export restrictions on advanced microchips and production equipment to countries including China.",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "2026-12-22T11:31:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
+   "summary": "The US Congress has passed legislation imposing strict export controls on advanced microchips and production equipment to countries including China, impacting major semiconductor companies like NVIDIA.",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "2026-12-22T10:01:35Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote",
+   "summary": "ASML has confirmed it will proceed with its planned expansion of DUV immersion lithography capacity for 2027, notwithstanding the recent vote on the MATCH Act.",
+   "url": "https://www.marketscreener.com/news/asml-maintains-2027-duv-immersion-capacity-expansion-plans-despite-match-act-vote-ce7850d3de8bf626"
+  },
+  {
+   "time": "2026-12-22T09:31:48Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Alchip Technologies Purchases Machinery and Equipment from TSMC",
+   "summary": "Alchip Technologies has acquired machinery and equipment from TSMC for a total value of NT$577 million.",
+   "url": "https://www.marketscreener.com/news/alchip-technologies-buys-nt-577-million-of-machinery-equipment-from-tsmc-ce7850d3df80f421"
+  }
+ ]
+}
