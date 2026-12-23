@@ -1,10 +1,24 @@
-{"opinion":{"lean":"SOXS","text":"미 의회 첨단 반도체 수출 규제 법안 통과로 SOXS 프리장 +14.8% 갭, 반도체주 일제히 약세."},
-"stop_risk":{"level":"높음","text":"5일 평균 변동폭 11.5%에 갭 14.8%, 수출규제 뉴스 후속 해석에 따라 반전 가능."},
-"headlines":{
-"Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants":"인텔, 중국 대형 기술기업들로부터 AI 칩 200억 달러 구매 약정 확보",
-"US Congress Passes New Export Restrictions on Advanced Microchips":"미 의회, 첨단 마이크로칩 수출 제한 신규 법안 통과",
-"US Congress Passes New Export Restrictions on Advanced Semiconductors":"미 의회, 첨단 반도체 수출 제한 신규 법안 통과",
-"ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote":"ASML, MATCH법 표결에도 2027년 DUV 액침 생산능력 확대 계획 유지",
-"Alchip Technologies Purchases Machinery and Equipment from TSMC":"알칩 테크놀로지스, TSMC로부터 기계·장비 매입",
-"NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms":"엔비디아, 결제 조건 관련 증권 소송·조사 계속"
-}}
+{
+ "opinion": {
+  "lean": "SOXS",
+  "text": "미 의회 첨단 반도체 수출 규제 법안 통과로 SOXS 프리장 +14.8% 갭, 반도체주 일제히 약세."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "5일 평균 변동폭 11.5%에 갭 14.8%, 수출규제 뉴스 후속 해석에 따라 반전 가능."
+ },
+ "headlines": {
+  "Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants": "인텔, 중국 대형 기술기업들로부터 AI 칩 200억 달러 구매 약정 확보",
+  "US Congress Passes New Export Restrictions on Advanced Microchips": "미 의회, 첨단 마이크로칩 수출 제한 신규 법안 통과",
+  "US Congress Passes New Export Restrictions on Advanced Semiconductors": "미 의회, 첨단 반도체 수출 제한 신규 법안 통과",
+  "ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote": "ASML, MATCH법 표결에도 2027년 DUV 액침 생산능력 확대 계획 유지",
+  "Alchip Technologies Purchases Machinery and Equipment from TSMC": "알칩 테크놀로지스, TSMC로부터 기계·장비 매입",
+  "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms": "엔비디아, 결제 조건 관련 증권 소송·조사 계속",
+  "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook": "S&P, 엔비디아 신용등급 'AA-'로 강등…전망 부정적",
+  "Congress Passes Export Controls Modernization Act of 2026": "미 의회, 2026 수출통제 현대화법 통과",
+  "CEO Jensen Huang Confirms Succession Plan for NVIDIA": "젠슨 황 CEO, 엔비디아 후계 계획 있다고 확인",
+  "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610": "미즈호, AMD 목표주가 $610에서 $620으로 조정",
+  "Semiconductor Stocks Decline Following Export-Controls Legislation": "수출통제 법안 여파로 반도체주 하락",
+  "Wells Fargo Names Broadcom a Top Pick for 2027": "웰스파고, 브로드컴을 2027년 최선호주로 지목"
+ }
+}
