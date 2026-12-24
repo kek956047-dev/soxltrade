@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:25:11.774755-05:00",
+ "prev_close": {
+  "SOXL": 40.05,
+  "SOXS": 35.91,
+  "NVDA": 140.81,
+  "AMD": 487.62,
+  "TSM": 349.85,
+  "QQQ": 677.26
+ },
+ "premarket": {
+  "SOXL": 39.7813,
+  "SOXS": 36.1686,
+  "NVDA": 140.24,
+  "AMD": 485.21,
+  "TSM": 350.77,
+  "QQQ": 679.54
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": -0.6709113607989869,
+   "SOXS": 0.7201336675020986
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": -0.4048007953980526,
+  "AMD": -0.4942373159427471,
+  "TSM": 0.262969844218941,
+  "QQQ": 0.3366506216224252
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 10.94,
+  "prev_move": 4.87,
+  "gap_abs": 0.72,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-24T13:01:38Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Tigress Financial Partners Adjusts NVIDIA Price Target",
+   "summary": "Analyst Ivan Feinseth of Tigress Financial Partners lowered the price target for NVIDIA Corporation from $425 to $360.",
+   "url": "https://www.moomoo.com/news/post/1008511824/mp-materials-nvidia-strategy-and-other-stocks-that-explain-today"
+  },
+  {
+   "time": "2026-12-24T11:31:58Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
+   "summary": "NVIDIA hardware has been identified as a central component in a criminal proceeds investigation involving a cloud firm named Megaspeed in Singapore.",
+   "url": "https://www.marketscreener.com/news/nvidia-chips-at-center-of-singapore-criminal-proceeds-case-against-megaspeed-ce7959dbd981f522"
+  },
+  {
+   "time": "2026-12-24T11:31:42Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Extends Long-Term Memory Supply Agreements to Seven Years",
+   "summary": "Micron Technology has extended the duration of its long-term supply agreements for memory chips from five to seven years in response to customer demand.",
+   "url": "https://www.moomoo.com/news/post/1008495167/is-the-memory-cycle-peak-theory-untenable-top-three-players"
+  },
+  {
+   "time": "2026-12-24T11:31:42Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Micron Director Executes Insider Stock Sale",
+   "summary": "Micron Technology Director MaryAnn Wright sold 5,000 shares of company stock for approximately $3.9 million.",
+   "url": "https://news.futunn.com/hk/post/1008225183/micron-technology-insider-sold-shares-worth-3916185-according-to-a"
+  },
+  {
+   "time": "2026-12-24T11:31:34Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Executives Report Insider Stock Sales",
+   "summary": "Broadcom Inc. executives, including the President of the Semiconductor Solutions Group and the Chief Legal & Corporate Affairs Officer, disclosed recent sales of company common stock in SEC filings.",
+   "url": "https://www.moomoo.com/news/post/1008492075/broadcom-insider-sold-shares-worth-3635667-according-to-a-recent"
+  },
+  {
+   "time": "2026-12-24T03:01:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
+   "summary": "Freedom Holding Corp. plans to purchase approximately $400 million in NVIDIA computing equipment to support its AI infrastructure projects in Kazakhstan.",
+   "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html"
+  }
+ ]
+}

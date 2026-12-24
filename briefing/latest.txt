@@ -1,25 +1,23 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-23, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-24, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 36.43 (prior close 38.15), -4.5%
-SOXS: 39.52 (prior close 37.76), +4.7%
-Other premarket moves: NVDA -0.6%, AMD -1.5%, TSM -2.4%, QQQ -0.2%
-Rule-based call: SOXS - SOXS 프리장 +4.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 64% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 11.05%, prior-day SOXL move 13.71%, gap 4.66%)
+SOXL: 39.7813 (prior close 40.05), -0.7%
+SOXS: 36.1686 (prior close 35.91), +0.7%
+Other premarket moves: NVDA -0.4%, AMD -0.5%, TSM +0.3%, QQQ +0.3%
+Rule-based call: HOLD (no gap >= 3%) - 두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 10.94%, prior-day SOXL move 4.87%, gap 0.72%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-23 12:31 UTC | NVDA | NVIDIA Reports $70 Billion in 2026 AI Investments
-  NVIDIA disclosed that it invested at least $70 billion in the AI sector during 2026, though management signals a more prudent capital allocation strategy for 2027.
-- 2026-12-23 12:31 UTC | AVGO | Erste Group Upgrades Broadcom to Buy Rating
-  Analyst Hans Engel of Erste Group has upgraded Broadcom Inc. (AVGO) to a 'Buy' rating.
-- 2026-12-23 11:31 UTC | MU | Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950
-  Phillip Securities has revised its price target for Micron Technology, Inc. downward from $1,950 to $1,800.
-- 2026-12-23 11:31 UTC | NVDA | SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027
-  Reports indicate that SpaceX is expected to purchase approximately $250 billion worth of NVIDIA chips in 2027.
-- 2026-12-23 11:31 UTC | NVDA | NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges
-  A report has emerged regarding a chip smuggling scandal involving NVIDIA products, highlighting delays in U.S. firm blacklisting.
-- 2026-12-23 03:01 UTC | NVDA | Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition
-  Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.
-- 2026-12-23 03:01 UTC | AMD | HCLTech Launches AMD AI Factory Hub in Chennai
-  HCLTech has opened an AMD AI Factory Hub in Chennai, India, providing enterprises with a facility to test and validate AI solutions using AMD hardware and software.
+- 2026-12-24 13:01 UTC | NVDA | Tigress Financial Partners Adjusts NVIDIA Price Target
+  Analyst Ivan Feinseth of Tigress Financial Partners lowered the price target for NVIDIA Corporation from $425 to $360.
+- 2026-12-24 11:31 UTC | NVDA | NVIDIA Chips Involved in Singapore Criminal Proceeds Case
+  NVIDIA hardware has been identified as a central component in a criminal proceeds investigation involving a cloud firm named Megaspeed in Singapore.
+- 2026-12-24 11:31 UTC | MU | Micron Extends Long-Term Memory Supply Agreements to Seven Years
+  Micron Technology has extended the duration of its long-term supply agreements for memory chips from five to seven years in response to customer demand.
+- 2026-12-24 11:31 UTC | MU | Micron Director Executes Insider Stock Sale
+  Micron Technology Director MaryAnn Wright sold 5,000 shares of company stock for approximately $3.9 million.
+- 2026-12-24 11:31 UTC | AVGO | Broadcom Executives Report Insider Stock Sales
+  Broadcom Inc. executives, including the President of the Semiconductor Solutions Group and the Chief Legal & Corporate Affairs Officer, disclosed recent sales of company common stock in SEC filings.
+- 2026-12-24 03:01 UTC | NVDA | Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order
+  Freedom Holding Corp. plans to purchase approximately $400 million in NVIDIA computing equipment to support its AI infrastructure projects in Kazakhstan.
