@@ -1,9 +1,14 @@
-{"opinion":{"lean":"HOLD","text":"SOXS 갭 +4.7%지만 갭을 설명할 뚜렷한 뉴스·일정이 없어 방향 판단은 보류합니다."},
-"stop_risk":{"level":"높음","text":"최근 5일 변동폭 11%, 전일 13.7% 급변동 등 통계상 높음 유지, 뉴스 근거는 약함"},
-"headlines":{
-"NVIDIA Reports $70 Billion in 2026 AI Investments":"엔비디아, 2026년 AI 분야에 700억 달러 투자 공개",
-"Erste Group Upgrades Broadcom to Buy Rating":"에르스테그룹, 브로드컴 투자의견 '매수'로 상향",
-"Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950":"필립증권, 마이크론 목표주가 1,950달러→1,800달러로 하향",
-"SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027":"스페이스X, 2027년 엔비디아 칩 2,500억 달러어치 구매 예정",
-"NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges":"엔비디아 연루 칩 밀반입 파문, 수출통제 과제 부각",
-"Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition":"워런 상원의원, 엔비디아의 허깅페이스 인수에 법무부 조사 촉구"}}
+{
+ "headlines": {
+  "ASML Plans to Lobby for Changes to US MATCH Act": "ASML, 미국 MATCH Act 수정 위한 로비 추진",
+  "U.S. House Passes MATCH Act, Impacting ASML's China Operations": "미 하원, MATCH Act 통과…ASML 중국 사업에 영향",
+  "NVIDIA CEO Announces New Supply Chain Control Measures": "엔비디아 CEO, 공급망 통제 강화 조치 발표",
+  "NVIDIA Reports $70 Billion in 2026 AI Investments": "엔비디아, 2026년 AI 투자 700억 달러 공개",
+  "Erste Group Upgrades Broadcom to Buy Rating": "에르스테그룹, 브로드컴 '매수'로 상향",
+  "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950": "필립증권, 마이크론 목표가 1,950달러→1,800달러 하향",
+  "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027": "SpaceX, 2027년 엔비디아 칩 2500억 달러어치 구매 예정",
+  "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges": "엔비디아 연루 칩 밀반입 사건, 수출통제 과제 부각",
+  "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition": "워런 상원의원, 엔비디아의 허깅페이스 인수 DOJ 조사 촉구",
+  "HCLTech Launches AMD AI Factory Hub in Chennai": "HCLTech, 첸나이에 AMD AI 팩토리 허브 개설"
+ }
+}
