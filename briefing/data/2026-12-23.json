@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T20:10:11.676367-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 38.15,
+   "open": 36.51,
+   "high": 40.48,
+   "low": 36.1,
+   "close": 40.055,
+   "change_pct": 4.993446920052436,
+   "open_gap_pct": -4.298820445609442,
+   "afterhours_last": 39.22,
+   "afterhours_pct": -2.084633628760457
+  },
+  "SOXS": {
+   "prev_close": 37.76,
+   "open": 39.47,
+   "high": 39.8566,
+   "low": 35.495,
+   "close": 35.9002,
+   "change_pct": -4.925317796610173,
+   "open_gap_pct": 4.528601694915246,
+   "afterhours_last": 36.65,
+   "afterhours_pct": 2.0885677517116896
+  },
+  "NVDA": {
+   "prev_close": 134.93,
+   "open": 133.9,
+   "high": 141.33,
+   "low": 133.6065,
+   "close": 140.72,
+   "change_pct": 4.291113910916766,
+   "open_gap_pct": -0.7633587786259555,
+   "afterhours_last": 139.83,
+   "afterhours_pct": -0.6324616259238081
+  },
+  "AMD": {
+   "prev_close": 475.64,
+   "open": 469.44,
+   "high": 490.21,
+   "low": 467.3965,
+   "close": 487.37,
+   "change_pct": 2.466150870406203,
+   "open_gap_pct": -1.303506853923131,
+   "afterhours_last": 483.3,
+   "afterhours_pct": -0.8350944867349219
+  },
+  "AVGO": {
+   "prev_close": 388.94,
+   "open": 385.18,
+   "high": 400.68,
+   "low": 384.0,
+   "close": 399.36,
+   "change_pct": 2.6790764642361298,
+   "open_gap_pct": -0.9667300869028672,
+   "afterhours_last": 398.5,
+   "afterhours_pct": -0.21534455128205954
+  },
+  "MU": {
+   "prev_close": 773.915,
+   "open": 760.97,
+   "high": 778.65,
+   "low": 755.5,
+   "close": 770.41,
+   "change_pct": -0.4528921134749897,
+   "open_gap_pct": -1.6726643106801053,
+   "afterhours_last": 764.6398,
+   "afterhours_pct": -0.7489778170065242
+  },
+  "TSM": {
+   "prev_close": 347.09,
+   "open": 339.53,
+   "high": 350.35,
+   "low": 338.97,
+   "close": 349.83,
+   "change_pct": 0.7894206113688185,
+   "open_gap_pct": -2.178109424068686,
+   "afterhours_last": 348.76,
+   "afterhours_pct": -0.3058628476688696
+  },
+  "SOXX": {
+   "prev_close": 140.61,
+   "open": 138.77,
+   "high": 143.63,
+   "low": 138.18,
+   "close": 143.13,
+   "change_pct": 1.7921911670577995,
+   "open_gap_pct": -1.3085840267406335,
+   "afterhours_last": 142.08,
+   "afterhours_pct": -0.7335988262418658
+  },
+  "QQQ": {
+   "prev_close": 669.19,
+   "open": 668.0,
+   "high": 677.74,
+   "low": 666.39,
+   "close": 677.23,
+   "change_pct": 1.201452502278877,
+   "open_gap_pct": -0.17782692508855336,
+   "afterhours_last": 676.0,
+   "afterhours_pct": -0.1816221962996356
+  },
+  "SPY": {
+   "prev_close": 728.7,
+   "open": 728.51,
+   "high": 734.82,
+   "low": 726.94,
+   "close": 734.475,
+   "change_pct": 0.7925072046109483,
+   "open_gap_pct": -0.02607383010841957,
+   "afterhours_last": 734.51,
+   "afterhours_pct": 0.004765308553733583
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-23T19:02:48Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Plans to Lobby for Changes to US MATCH Act",
+   "summary": "ASML Holding N.V. is initiating a lobbying effort to seek modifications to the implementation mechanisms of the U.S. Multilateral Alignment of Technology Controls on Hardware (MATCH) Act to safeguard its operations in China.",
+   "url": "https://www.marketscreener.com/news/asml-plans-to-lobby-for-changes-to-us-chip-bill-ce7959dade80f527"
+  },
+  {
+   "time": "2026-12-23T18:01:30Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+   "summary": "The U.S. House of Representatives passed the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, which proposes new restrictions on the export and servicing of DUV lithography machines in China.",
+   "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers"
+  },
+  {
+   "time": "2026-12-23T16:01:27Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+   "summary": "NVIDIA CEO Jensen Huang announced on December 23, 2026, that the company will implement stricter supply chain controls to monitor its AI chips.",
+   "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap"
+  },
+  {
+   "time": "2026-12-23T12:31:28Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reports $70 Billion in 2026 AI Investments",
+   "summary": "NVIDIA disclosed that it invested at least $70 billion in the AI sector during 2026, though management signals a more prudent capital allocation strategy for 2027.",
+   "url": "https://www.moomoo.com/news/post/1008399244/nvidia-invests-at-least-70-billion-in-ai-sector-this"
+  },
+  {
+   "time": "2026-12-23T12:31:19Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Erste Group Upgrades Broadcom to Buy Rating",
+   "summary": "Analyst Hans Engel of Erste Group has upgraded Broadcom Inc. (AVGO) to a 'Buy' rating.",
+   "url": "https://www.moomoo.com/hans/news/post/1008401416/erste-group-upgrades-broadcom-avgous-to-buy-rating"
+  },
+  {
+   "time": "2026-12-23T11:31:58Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+   "summary": "Phillip Securities has revised its price target for Micron Technology, Inc. downward from $1,950 to $1,800.",
+   "url": "https://www.marketscreener.com/news/phillip-securities-adjusts-price-target-on-micron-technology-to-1-800-from-1-950-ce7959dadd81f62d"
+  },
+  {
+   "time": "2026-12-23T11:31:45Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+   "summary": "Reports indicate that SpaceX is expected to purchase approximately $250 billion worth of NVIDIA chips in 2027.",
+   "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225"
+  },
+  {
+   "time": "2026-12-23T11:31:45Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+   "summary": "A report has emerged regarding a chip smuggling scandal involving NVIDIA products, highlighting delays in U.S. firm blacklisting.",
+   "url": "https://www.marketscreener.com/news/nvidia-linked-chip-smuggling-scandal-exposes-us-delays-in-blacklisting-firms-ce7959dadd8ef424"
+  },
+  {
+   "time": "2026-12-23T03:01:28Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+   "summary": "Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.",
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223"
+  },
+  {
+   "time": "2026-12-23T03:01:27Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "summary": "HCLTech has opened an AMD AI Factory Hub in Chennai, India, providing enterprises with a facility to test and validate AI solutions using AMD hardware and software.",
+   "url": "https://www.moomoo.com/news/post/1008290807/hcltech-launches-amd-ai-factory-hub"
+  }
+ ]
+}
