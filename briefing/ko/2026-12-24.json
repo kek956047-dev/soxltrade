@@ -1,9 +1,22 @@
-{"opinion":{"lean":"HOLD","text":"갭이 모두 1% 미만이고 예정된 발표도 없어 방향을 가리킬 만한 구체적 재료가 없습니다."},
-"stop_risk":{"level":"높음","text":"최근 5일 변동폭 10.9%로 큰 편이라 기준치 유지, 뚜렷한 뉴스 재료는 없음."},
-"headlines":{
-"Tigress Financial Partners Adjusts NVIDIA Price Target":"티그리스 파이낸셜, 엔비디아 목표주가 조정",
-"NVIDIA Chips Involved in Singapore Criminal Proceeds Case":"엔비디아 칩, 싱가포르 범죄수익 사건에 연루",
-"Micron Extends Long-Term Memory Supply Agreements to Seven Years":"마이크론, 메모리 장기 공급계약 기간 7년으로 연장",
-"Micron Director Executes Insider Stock Sale":"마이크론 이사, 내부자 주식 매도",
-"Broadcom Executives Report Insider Stock Sales":"브로드컴 임원들, 내부자 주식 매도 공시",
-"Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order":"프리덤 홀딩, 4억 달러 규모 엔비디아 장비 주문 발표"}}
+{
+ "opinion": {
+  "lean": "HOLD",
+  "text": "갭이 모두 1% 미만이고 예정된 발표도 없어 방향을 가리킬 만한 구체적 재료가 없습니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "최근 5일 변동폭 10.9%로 큰 편이라 기준치 유지, 뚜렷한 뉴스 재료는 없음."
+ },
+ "headlines": {
+  "Tigress Financial Partners Adjusts NVIDIA Price Target": "티그리스 파이낸셜, 엔비디아 목표주가 조정",
+  "NVIDIA Chips Involved in Singapore Criminal Proceeds Case": "엔비디아 칩, 싱가포르 범죄수익 사건에 연루",
+  "Micron Extends Long-Term Memory Supply Agreements to Seven Years": "마이크론, 메모리 장기 공급계약 기간 7년으로 연장",
+  "Micron Director Executes Insider Stock Sale": "마이크론 이사, 내부자 주식 매도",
+  "Broadcom Executives Report Insider Stock Sales": "브로드컴 임원들, 내부자 주식 매도 공시",
+  "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order": "프리덤 홀딩, 4억 달러 규모 엔비디아 장비 주문 발표",
+  "JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027": "JP모건, 브로드컴을 2027년 반도체 최선호주로 지정",
+  "NVIDIA Joins Frontier Model Forum": "엔비디아, 프런티어 모델 포럼 가입",
+  "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips": "규제 대상 엔비디아 칩, 중국 기업 계약 계속됐다는 보도",
+  "Micron Technology Completes $200 Million Equity Investment in Wolfspeed": "마이크론, 울프스피드에 2억 달러 지분 투자 완료"
+ }
+}
