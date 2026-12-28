@@ -1,0 +1,10 @@
+{
+ "opinion": {"lean": "SOXS", "text": "트럼프 대통령이 AI 칩 수출통제법을 서명 없이 통과시키기로 해 반도체 약세, SOXS 프리장 +5.7% 갭이 뚜렷합니다."},
+ "stop_risk": {"level": "높음", "text": "최근 변동폭이 크고 갭이 단일 정책 뉴스 중심이라 번복·해석 변화 가능성이 있어 기준치 유지."},
+ "headlines": {
+  "US Policy Developments Regarding AI Chip Export Controls": "AI 칩 수출통제 관련 미국 정책 동향",
+  "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions": "트럼프 대통령의 칩 수출 제한 결정 이후 AMD 주가 하락",
+  "U.S. Legislation on Advanced AI Chip Export Controls to Proceed": "첨단 AI 칩 수출통제 법안, 그대로 추진",
+  "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing": "엔비디아, AI 칩 테스트 담당 엔지니어링 조직 개편"
+ }
+}
