@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T09:25:11.566268-05:00",
+ "prev_close": {
+  "SOXL": 38.77,
+  "SOXS": 36.97,
+  "NVDA": 141.83,
+  "AMD": 481.1,
+  "TSM": 348.11,
+  "QQQ": 680.84
+ },
+ "premarket": {
+  "SOXL": 36.62,
+  "SOXS": 39.0836,
+  "NVDA": 139.0,
+  "AMD": 473.43,
+  "TSM": 344.01,
+  "QQQ": 676.2
+ },
+ "prediction": {
+  "symbol": "SOXS",
+  "gaps": {
+   "SOXL": -5.545524890379172,
+   "SOXS": 5.71706789288613
+  },
+  "confident": true,
+  "hit_rate": 81,
+  "reason": "SOXS 프리장 +5.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)"
+ },
+ "context": {
+  "NVDA": -1.9953465416343574,
+  "AMD": -1.5942631469548996,
+  "TSM": -1.1777886300307405,
+  "QQQ": -0.6815110745549635
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 9.36,
+  "prev_move": 4.64,
+  "gap_abs": 5.72,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-28T13:01:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Policy Developments Regarding AI Chip Export Controls",
+   "summary": "President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655"
+  },
+  {
+   "time": "2026-12-28T12:31:42Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
+   "summary": "Advanced Micro Devices, Inc. shares fell following reports that President Trump will allow new legislation restricting U.S. chip exports to move forward.",
+   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23"
+  },
+  {
+   "time": "2026-12-28T12:31:37Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
+   "summary": "President Trump announced he will allow legislation tightening export controls on advanced AI chips to China to become law without his signature.",
+   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23"
+  },
+  {
+   "time": "2026-12-28T11:32:00Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
+   "summary": "NVIDIA has reportedly reorganized its internal engineering division responsible for the testing and quality assurance of its artificial intelligence chips.",
+   "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323"
+  }
+ ]
+}
