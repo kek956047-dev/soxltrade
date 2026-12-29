@@ -1,19 +1,15 @@
-SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-28, generated 09:25 ET
+SOXL/SOXS premarket briefing - date (US Eastern): 2026-12-29, generated 09:25 ET
 
 [Premarket at 09:25 ET vs prior close]
-SOXL: 36.62 (prior close 38.77), -5.5%
-SOXS: 39.0836 (prior close 36.97), +5.7%
-Other premarket moves: NVDA -2.0%, AMD -1.6%, TSM -1.2%, QQQ -0.7%
-Rule-based call: SOXS - SOXS 프리장 +5.7% 갭. 09:35까지 갭의 20% 넘게 반납하지 않으면 매수 (과거 81% 일치)
--6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 9.36%, prior-day SOXL move 4.64%, gap 5.72%)
+SOXL: 38.27 (prior close 39.64), -3.5%
+SOXS: 37.1264 (prior close 36.15), +2.7%
+Other premarket moves: NVDA -0.0%, AMD -1.1%, TSM -0.3%, QQQ -0.2%
+Rule-based call: HOLD (no gap >= 3%) - 두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)
+-6% intraday stop risk if SOXS is bought (statistical baseline): 높음 (historically ~27% of such days stopped out; 5-day avg SOXL range 9.02%, prior-day SOXL move 3.8%, gap 2.7%)
 Scheduled today (ET): none
 
 [Overnight news, newest first]
-- 2026-12-28 13:01 UTC | NVDA | US Policy Developments Regarding AI Chip Export Controls
-  President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.
-- 2026-12-28 12:31 UTC | AMD | AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions
-  Advanced Micro Devices, Inc. shares fell following reports that President Trump will allow new legislation restricting U.S. chip exports to move forward.
-- 2026-12-28 12:31 UTC | MU | U.S. Legislation on Advanced AI Chip Export Controls to Proceed
-  President Trump announced he will allow legislation tightening export controls on advanced AI chips to China to become law without his signature.
-- 2026-12-28 11:32 UTC | NVDA | NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing
-  NVIDIA has reportedly reorganized its internal engineering division responsible for the testing and quality assurance of its artificial intelligence chips.
+- 2026-12-29 14:01 UTC | ASML | ASML Reports Strong Gross Margins and Outlines Production Expansion Plans
+  ASML reported a 57.5% gross margin driven by productivity upgrades and announced plans to increase production capacity for its EUV and DUV systems by 30% in 2027.
+- 2026-12-29 11:31 UTC | AVGO | Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs
+  Broadcom has partnered with Frore Systems to integrate LiquidJet advanced liquid-cooling coldplates into its next-generation 3.5D XDSiP AI accelerators.

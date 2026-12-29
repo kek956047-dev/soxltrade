@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T09:25:06.612978-05:00",
+ "prev_close": {
+  "SOXL": 39.64,
+  "SOXS": 36.15,
+  "NVDA": 141.85,
+  "AMD": 484.13,
+  "TSM": 348.03,
+  "QQQ": 678.67
+ },
+ "premarket": {
+  "SOXL": 38.27,
+  "SOXS": 37.1264,
+  "NVDA": 141.84,
+  "AMD": 478.68,
+  "TSM": 346.91,
+  "QQQ": 677.2201
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": -3.456104944500493,
+   "SOXS": 2.7009681881051018
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": -0.007049700387729008,
+  "AMD": -1.1257306921694576,
+  "TSM": -0.32181133810301743,
+  "QQQ": -0.21363843988977393
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "높음",
+  "observed_pct": 27,
+  "vol5": 9.02,
+  "prev_move": 3.8,
+  "gap_abs": 2.7,
+  "symbol": "SOXS"
+ },
+ "news": [
+  {
+   "time": "2026-12-29T14:01:31Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Reports Strong Gross Margins and Outlines Production Expansion Plans",
+   "summary": "ASML reported a 57.5% gross margin driven by productivity upgrades and announced plans to increase production capacity for its EUV and DUV systems by 30% in 2027.",
+   "url": "https://www.barchart.com/story/news/9461849/asml-has-more-to-lose-in-china-than-chipmaking-equipment-sales"
+  },
+  {
+   "time": "2026-12-29T11:31:41Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+   "summary": "Broadcom has partnered with Frore Systems to integrate LiquidJet advanced liquid-cooling coldplates into its next-generation 3.5D XDSiP AI accelerators.",
+   "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024"
+  }
+ ]
+}
