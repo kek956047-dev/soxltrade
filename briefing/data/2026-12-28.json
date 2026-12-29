@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T20:10:11.664496-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 38.77,
+   "open": 36.9,
+   "high": 40.205,
+   "low": 36.4104,
+   "close": 39.65,
+   "change_pct": 2.269796234201693,
+   "open_gap_pct": -4.823316997678628,
+   "afterhours_last": 39.77,
+   "afterhours_pct": 0.3026481715006524
+  },
+  "SOXS": {
+   "prev_close": 36.97,
+   "open": 38.89,
+   "high": 39.33,
+   "low": 35.71,
+   "close": 36.21,
+   "change_pct": -2.0557208547470895,
+   "open_gap_pct": 5.193400054097919,
+   "afterhours_last": 36.13,
+   "afterhours_pct": -0.2209334438000532
+  },
+  "NVDA": {
+   "prev_close": 141.83,
+   "open": 138.655,
+   "high": 142.29,
+   "low": 137.71,
+   "close": 141.87,
+   "change_pct": 0.028202777973618254,
+   "open_gap_pct": -2.238595501656926,
+   "afterhours_last": 141.85,
+   "afterhours_pct": -0.014097413124702918
+  },
+  "AMD": {
+   "prev_close": 481.1,
+   "open": 473.28,
+   "high": 486.5299,
+   "low": 467.79,
+   "close": 484.4,
+   "change_pct": 0.6859280814799362,
+   "open_gap_pct": -1.6254416961130835,
+   "afterhours_last": 485.5,
+   "afterhours_pct": 0.22708505367465825
+  },
+  "AVGO": {
+   "prev_close": 398.38,
+   "open": 398.72,
+   "high": 404.65,
+   "low": 393.6216,
+   "close": 404.29,
+   "change_pct": 1.4835082082433892,
+   "open_gap_pct": 0.0853456498820293,
+   "afterhours_last": 404.85,
+   "afterhours_pct": 0.1385144327092025
+  },
+  "MU": {
+   "prev_close": 760.19,
+   "open": 725.66,
+   "high": 752.88,
+   "low": 725.3201,
+   "close": 746.161,
+   "change_pct": -1.8454596877096607,
+   "open_gap_pct": -4.542285481261277,
+   "afterhours_last": 747.2907,
+   "afterhours_pct": 0.15140164120077682
+  },
+  "TSM": {
+   "prev_close": 348.11,
+   "open": 345.0,
+   "high": 349.21,
+   "low": 341.385,
+   "close": 348.04,
+   "change_pct": -0.020108586366374137,
+   "open_gap_pct": -0.8933957657062508,
+   "afterhours_last": 348.58,
+   "afterhours_pct": 0.15515457993333648
+  },
+  "SOXX": {
+   "prev_close": 141.76,
+   "open": 139.3,
+   "high": 143.425,
+   "low": 138.8,
+   "close": 142.78,
+   "change_pct": 0.7195259593679504,
+   "open_gap_pct": -1.7353273137697411,
+   "afterhours_last": 142.96,
+   "afterhours_pct": 0.12606807676145415
+  },
+  "QQQ": {
+   "prev_close": 680.84,
+   "open": 676.189,
+   "high": 679.38,
+   "low": 672.19,
+   "close": 678.72,
+   "change_pct": -0.31138005992596973,
+   "open_gap_pct": -0.6831267258093021,
+   "afterhours_last": 679.1,
+   "afterhours_pct": 0.0559877416313137
+  },
+  "SPY": {
+   "prev_close": 740.23,
+   "open": 736.54,
+   "high": 739.12,
+   "low": 734.78,
+   "close": 738.65,
+   "change_pct": -0.2134471718249764,
+   "open_gap_pct": -0.49849371141402754,
+   "afterhours_last": 738.33,
+   "afterhours_pct": -0.043322277127177955
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-28T19:01:56Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
+   "summary": "The U.S. Department of Defense has removed ChangXin Memory Technologies (CXMT) from its list of companies allegedly supporting China's military, a move that may increase competitive pressure on Micron Technology.",
+   "url": "https://www.barchart.com/story/news/9456597/what-to-know-about-the-pentagon-changes-sending-micron-stock-falling-today"
+  },
+  {
+   "time": "2026-12-28T14:31:33Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law",
+   "summary": "President Donald Trump announced he will allow legislation restricting the export of advanced AI chips to China and other adversaries to become law without his signature.",
+   "url": "https://www.barchart.com/story/news/9451252/u-s-futures-slip-as-looming-chip-curbs-cuba-strike-sour-sentiment"
+  },
+  {
+   "time": "2026-12-28T13:01:30Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "US Policy Developments Regarding AI Chip Export Controls",
+   "summary": "President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655"
+  },
+  {
+   "time": "2026-12-28T12:31:42Z",
+   "symbols": [
+    "AMD"
+   ],
+   "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
+   "summary": "Advanced Micro Devices, Inc. shares fell following reports that President Trump will allow new legislation restricting U.S. chip exports to move forward.",
+   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23"
+  },
+  {
+   "time": "2026-12-28T12:31:37Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
+   "summary": "President Trump announced he will allow legislation tightening export controls on advanced AI chips to China to become law without his signature.",
+   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23"
+  },
+  {
+   "time": "2026-12-28T11:32:00Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
+   "summary": "NVIDIA has reportedly reorganized its internal engineering division responsible for the testing and quality assurance of its artificial intelligence chips.",
+   "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323"
+  }
+ ]
+}
