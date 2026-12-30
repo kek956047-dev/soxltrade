@@ -1,4 +1,15 @@
-{"opinion":{"lean":"HOLD","text":"SOXL·SOXS 갭 모두 3% 미만이고 예정된 지표도 없어, 09:30~09:35 움직임에 달려 방향 예측이 어렵습니다."},
-"stop_risk":{"level":"높음","text":"SOXS 기준 5일 평균 변동폭 9%로 높고, 뚜렷한 악재·일정이 없어 기준선 유지."},
-"headlines":{"ASML Reports Strong Gross Margins and Outlines Production Expansion Plans":"ASML, 견조한 매출총이익률 발표…2027년 생산 확대 계획 제시",
-"Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs":"브로드컴, 프로어 시스템즈와 손잡고 차세대 AI XPU 냉각"}}
+{
+ "opinion": {
+  "lean": "HOLD",
+  "text": "SOXL·SOXS 갭 모두 3% 미만이고 예정된 지표도 없어, 09:30~09:35 움직임에 달려 방향 예측이 어렵습니다."
+ },
+ "stop_risk": {
+  "level": "높음",
+  "text": "SOXS 기준 5일 평균 변동폭 9%로 높고, 뚜렷한 악재·일정이 없어 기준선 유지."
+ },
+ "headlines": {
+  "ASML Reports Strong Gross Margins and Outlines Production Expansion Plans": "ASML, 견조한 매출총이익률 발표…2027년 생산 확대 계획 제시",
+  "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs": "브로드컴, 프로어 시스템즈와 손잡고 차세대 AI XPU 냉각",
+  "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment": "디지 파워 X, 엔비디아 GPU 구축 위한 고객 보증금 2,140만 달러 확보"
+ }
+}
