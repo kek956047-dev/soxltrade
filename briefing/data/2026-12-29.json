@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T20:10:11.679556-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 39.64,
+   "open": 38.07,
+   "high": 39.08,
+   "low": 36.66,
+   "close": 37.16,
+   "change_pct": -6.256306760847641,
+   "open_gap_pct": -3.9606458123107924,
+   "afterhours_last": 37.2,
+   "afterhours_pct": 0.10764262648010892
+  },
+  "SOXS": {
+   "prev_close": 36.15,
+   "open": 37.3,
+   "high": 38.58,
+   "low": 36.37,
+   "close": 38.12,
+   "change_pct": 5.449515905947444,
+   "open_gap_pct": 3.181189488243419,
+   "afterhours_last": 38.05,
+   "afterhours_pct": -0.1836306400839427
+  },
+  "NVDA": {
+   "prev_close": 141.85,
+   "open": 141.83,
+   "high": 143.1506,
+   "low": 139.33,
+   "close": 140.1,
+   "change_pct": -1.2336975678533646,
+   "open_gap_pct": -0.014099400775458015,
+   "afterhours_last": 139.775,
+   "afterhours_pct": -0.23197715917201434
+  },
+  "AMD": {
+   "prev_close": 484.13,
+   "open": 477.72,
+   "high": 483.75,
+   "low": 474.5,
+   "close": 477.06,
+   "change_pct": -1.4603515584657,
+   "open_gap_pct": -1.324024538863522,
+   "afterhours_last": 477.44,
+   "afterhours_pct": 0.07965455079026462
+  },
+  "AVGO": {
+   "prev_close": 404.12,
+   "open": 400.0,
+   "high": 405.65,
+   "low": 397.5,
+   "close": 398.09,
+   "change_pct": -1.4921310501831209,
+   "open_gap_pct": -1.0194991586657487,
+   "afterhours_last": 398.99,
+   "afterhours_pct": 0.226079529754597
+  },
+  "MU": {
+   "prev_close": 746.26,
+   "open": 739.075,
+   "high": 746.87,
+   "low": 708.87,
+   "close": 712.35,
+   "change_pct": -4.543992710315436,
+   "open_gap_pct": -0.9628011684935434,
+   "afterhours_last": 712.35,
+   "afterhours_pct": 0.0
+  },
+  "TSM": {
+   "prev_close": 348.03,
+   "open": 346.5,
+   "high": 347.7,
+   "low": 342.37,
+   "close": 342.67,
+   "change_pct": -1.5400971180645207,
+   "open_gap_pct": -0.43961727437289433,
+   "afterhours_last": 343.04,
+   "afterhours_pct": 0.10797560335016332
+  },
+  "SOXX": {
+   "prev_close": 142.61,
+   "open": 141.045,
+   "high": 142.29,
+   "low": 139.38,
+   "close": 139.99,
+   "change_pct": -1.837178318490995,
+   "open_gap_pct": -1.0973984994039898,
+   "afterhours_last": 140.08,
+   "afterhours_pct": 0.06429030645045408
+  },
+  "QQQ": {
+   "prev_close": 678.67,
+   "open": 676.47,
+   "high": 679.33,
+   "low": 673.295,
+   "close": 674.69,
+   "change_pct": -0.5864411274993597,
+   "open_gap_pct": -0.3241634373111979,
+   "afterhours_last": 675.31,
+   "afterhours_pct": 0.09189405504748116
+  },
+  "SPY": {
+   "prev_close": 738.58,
+   "open": 737.67,
+   "high": 738.67,
+   "low": 734.55,
+   "close": 736.25,
+   "change_pct": -0.3154702266511489,
+   "open_gap_pct": -0.12320940182513063,
+   "afterhours_last": 736.38,
+   "afterhours_pct": 0.017657045840402397
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-29T14:31:51Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
+   "summary": "Digi Power X has secured a $21.4 million customer deposit specifically for the deployment of NVIDIA graphics processing units.",
+   "url": "https://www.marketscreener.com/news/digi-power-x-secures-21-4-million-customer-deposit-for-nvidia-gpu-deployment-ce7959d8da89f222"
+  },
+  {
+   "time": "2026-12-29T14:01:31Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "ASML Reports Strong Gross Margins and Outlines Production Expansion Plans",
+   "summary": "ASML reported a 57.5% gross margin driven by productivity upgrades and announced plans to increase production capacity for its EUV and DUV systems by 30% in 2027.",
+   "url": "https://www.barchart.com/story/news/9461849/asml-has-more-to-lose-in-china-than-chipmaking-equipment-sales"
+  },
+  {
+   "time": "2026-12-29T11:31:41Z",
+   "symbols": [
+    "AVGO"
+   ],
+   "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+   "summary": "Broadcom has partnered with Frore Systems to integrate LiquidJet advanced liquid-cooling coldplates into its next-generation 3.5D XDSiP AI accelerators.",
+   "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024"
+  }
+ ]
+}
