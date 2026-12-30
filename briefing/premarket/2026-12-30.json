@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T09:25:03.313704-05:00",
+ "prev_close": {
+  "SOXL": 37.2,
+  "SOXS": 38.06,
+  "NVDA": 140.11,
+  "AMD": 476.95,
+  "TSM": 342.59,
+  "QQQ": 674.72
+ },
+ "premarket": {
+  "SOXL": 38.19,
+  "SOXS": 37.06,
+  "NVDA": 140.701,
+  "AMD": 481.25,
+  "TSM": 349.6,
+  "QQQ": 677.62
+ },
+ "prediction": {
+  "symbol": null,
+  "gaps": {
+   "SOXL": 2.661290322580623,
+   "SOXS": -2.6274303730951076
+  },
+  "confident": false,
+  "hit_rate": null,
+  "reason": "두 종목 모두 갭 3% 미만 → 09:30~09:35 움직임으로 결정 (미리 알 수 없음, 과거 51%)"
+ },
+ "context": {
+  "NVDA": 0.4218114338733647,
+  "AMD": 0.9015620085963016,
+  "TSM": 2.0461776467497694,
+  "QQQ": 0.42980792032250026
+ },
+ "events": [],
+ "stop_risk": {
+  "level": "보통",
+  "observed_pct": 17,
+  "vol5": 8.54,
+  "prev_move": 6.28,
+  "gap_abs": 2.66,
+  "symbol": "SOXL"
+ },
+ "news": [
+  {
+   "time": "2026-12-30T11:32:11Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
+   "summary": "Itau BBA has revised its price target for NVIDIA Corporation, lowering it from $256 to $168.",
+   "url": "https://www.marketscreener.com/news/itau-bba-adjusts-price-target-on-nvidia-to-168-from-256-ce7959d8de88ff2d"
+  },
+  {
+   "time": "2026-12-30T10:02:13Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
+   "summary": "SK Hynix has announced a plan to acquire deep ultraviolet (DUV) lithography systems and related equipment from ASML for approximately 9.31 trillion KRW to support its memory semiconductor production.",
+   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520"
+  },
+  {
+   "time": "2026-12-30T09:31:32Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+   "summary": "TSMC is reportedly planning a 25% increase in its capital expenditure for 2027, signaling robust demand for advanced semiconductor and hardware technologies.",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20"
+  }
+ ]
+}
