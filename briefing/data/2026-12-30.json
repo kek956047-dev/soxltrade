@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T20:10:11.681501-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 37.2,
+   "open": 37.87,
+   "high": 38.17,
+   "low": 34.56,
+   "close": 35.3738,
+   "change_pct": -4.9091397849462375,
+   "open_gap_pct": 1.8010752688171872,
+   "afterhours_last": 35.3,
+   "afterhours_pct": -0.20862898529421248
+  },
+  "SOXS": {
+   "prev_close": 38.06,
+   "open": 37.42,
+   "high": 40.8,
+   "low": 37.09,
+   "close": 39.99,
+   "change_pct": 5.070940620073561,
+   "open_gap_pct": -1.6815554387808684,
+   "afterhours_last": 40.0485,
+   "afterhours_pct": 0.14628657164290626
+  },
+  "NVDA": {
+   "prev_close": 140.11,
+   "open": 140.43,
+   "high": 140.4799,
+   "low": 135.24,
+   "close": 136.575,
+   "change_pct": -2.523017629005797,
+   "open_gap_pct": 0.22839197773176778,
+   "afterhours_last": 136.19,
+   "afterhours_pct": -0.28189639392274257
+  },
+  "AMD": {
+   "prev_close": 476.95,
+   "open": 479.73,
+   "high": 487.99,
+   "low": 469.06,
+   "close": 472.25,
+   "change_pct": -0.9854282419540783,
+   "open_gap_pct": 0.5828703218366815,
+   "afterhours_last": 471.0984,
+   "afterhours_pct": -0.24385389094758736
+  },
+  "AVGO": {
+   "prev_close": 397.98,
+   "open": 399.75,
+   "high": 402.04,
+   "low": 390.6105,
+   "close": 393.47,
+   "change_pct": -1.1332227750138202,
+   "open_gap_pct": 0.44474596713401926,
+   "afterhours_last": 392.6108,
+   "afterhours_pct": -0.2183648054489673
+  },
+  "MU": {
+   "prev_close": 712.35,
+   "open": 716.28,
+   "high": 720.25,
+   "low": 694.16,
+   "close": 697.68,
+   "change_pct": -2.0593809222994364,
+   "open_gap_pct": 0.5516950937039411,
+   "afterhours_last": 696.185,
+   "afterhours_pct": -0.2142816190803809
+  },
+  "TSM": {
+   "prev_close": 342.59,
+   "open": 349.74,
+   "high": 349.74,
+   "low": 339.94,
+   "close": 341.4,
+   "change_pct": -0.34735397997606166,
+   "open_gap_pct": 2.087042820864604,
+   "afterhours_last": 341.4,
+   "afterhours_pct": 0.0
+  },
+  "SOXX": {
+   "prev_close": 139.97,
+   "open": 140.89,
+   "high": 141.27,
+   "low": 136.73,
+   "close": 137.75,
+   "change_pct": -1.586054154461669,
+   "open_gap_pct": 0.6572837036507684,
+   "afterhours_last": 137.65,
+   "afterhours_pct": -0.07259528130670878
+  },
+  "QQQ": {
+   "prev_close": 674.72,
+   "open": 676.37,
+   "high": 677.92,
+   "low": 665.42,
+   "close": 669.5,
+   "change_pct": -0.7736542565805138,
+   "open_gap_pct": 0.244545885700731,
+   "afterhours_last": 669.4301,
+   "afterhours_pct": -0.010440627333829777
+  },
+  "SPY": {
+   "prev_close": 736.27,
+   "open": 736.42,
+   "high": 736.9763,
+   "low": 726.931,
+   "close": 729.59,
+   "change_pct": -0.9072758634739886,
+   "open_gap_pct": 0.020372961006143164,
+   "afterhours_last": 729.4764,
+   "afterhours_pct": -0.015570388848529237
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-31T00:02:06Z",
+   "symbols": [
+    "MU"
+   ],
+   "headline": "Competitive Landscape Shifts Impacting Micron Technology",
+   "summary": "Micron Technology faces increased competitive pressure following the removal of ChangXin Memory Technologies from a U.S. blacklist and a major equipment investment by rival SK Hynix.",
+   "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside"
+  },
+  {
+   "time": "2026-12-30T16:03:58Z",
+   "symbols": [
+    "INTC"
+   ],
+   "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+   "summary": "Intel Corporation's CEO has reportedly indicated that the company is considering the acquisition of a startup chip firm.",
+   "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520"
+  },
+  {
+   "time": "2026-12-30T11:32:11Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
+   "summary": "Itau BBA has revised its price target for NVIDIA Corporation, lowering it from $256 to $168.",
+   "url": "https://www.marketscreener.com/news/itau-bba-adjusts-price-target-on-nvidia-to-168-from-256-ce7959d8de88ff2d"
+  },
+  {
+   "time": "2026-12-30T10:02:13Z",
+   "symbols": [
+    "ASML"
+   ],
+   "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
+   "summary": "SK Hynix has announced a plan to acquire deep ultraviolet (DUV) lithography systems and related equipment from ASML for approximately 9.31 trillion KRW to support its memory semiconductor production.",
+   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520"
+  },
+  {
+   "time": "2026-12-30T09:31:32Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+   "summary": "TSMC is reportedly planning a 25% increase in its capital expenditure for 2027, signaling robust demand for advanced semiconductor and hardware technologies.",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20"
+  }
+ ]
+}
