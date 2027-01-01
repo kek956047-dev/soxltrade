@@ -1,6 +1,7 @@
-{"opinion":{"lean":"HOLD","text":"SOXL -2.6%, SOXS +2.9%로 갭이 3% 미만이고 뚜렷한 지표·대형 호재/악재가 없어 판단 보류."},
-"stop_risk":{"level":"높음","text":"최근 5일 변동폭 약 9%로 큰 편이고 SOXS 매수 시 기준치가 높음. 당일 일정은 없음."},
-"headlines":{
-"Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers":"하이퍼스케일 데이터 자회사, 엔비디아 B300 서버 설치 완료",
-"TSMC Reports Equipment Shortages Impacting Wafer Production Capacity":"TSMC, 장비 부족으로 웨이퍼 생산능력 차질 밝혀",
-"Competitive Landscape Shifts Impacting Micron Technology":"경쟁 구도 변화, 마이크론에 영향"}}
+{"headlines": {
+"Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers": "엔비디아 투자 스타클라우드, 궤도 데이터센터 FCC 승인 획득",
+"Securities Class Action Lawsuit Filed Against NVIDIA Corporation": "엔비디아 상대 증권 집단소송 제기",
+"Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers": "하이퍼스케일 데이터 자회사, 엔비디아 B300 서버 설치 완료",
+"TSMC Reports Equipment Shortages Impacting Wafer Production Capacity": "TSMC, 장비 부족으로 웨이퍼 생산능력 제약 밝혀",
+"Competitive Landscape Shifts Impacting Micron Technology": "경쟁 구도 변화, 마이크론에 부담"
+}}
