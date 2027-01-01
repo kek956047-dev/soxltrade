@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T20:10:10.107976-05:00",
+ "note": "SOXL = 3x semiconductor bull ETF, SOXS = 3x bear. Times are US Eastern. change_pct = regular close vs prior close; afterhours_pct = last afterhours trade vs regular close.",
+ "prices": {
+  "SOXL": {
+   "prev_close": 35.42,
+   "open": 34.72,
+   "high": 35.4,
+   "low": 32.7,
+   "close": 33.69,
+   "change_pct": -4.884246188594021,
+   "open_gap_pct": -1.976284584980248,
+   "afterhours_last": 33.46,
+   "afterhours_pct": -0.6826951617690646
+  },
+  "SOXS": {
+   "prev_close": 39.85,
+   "open": 40.76,
+   "high": 42.9886,
+   "low": 39.98,
+   "close": 41.87,
+   "change_pct": 5.069008782935991,
+   "open_gap_pct": 2.283563362609775,
+   "afterhours_last": 42.1204,
+   "afterhours_pct": 0.5980415572008679
+  },
+  "NVDA": {
+   "prev_close": 136.67,
+   "open": 135.44,
+   "high": 136.64,
+   "low": 133.91,
+   "close": 134.78,
+   "change_pct": -1.382893100168281,
+   "open_gap_pct": -0.8999780493158638,
+   "afterhours_last": 134.355,
+   "afterhours_pct": -0.3153286837809799
+  },
+  "AMD": {
+   "prev_close": 473.05,
+   "open": 469.51,
+   "high": 473.77,
+   "low": 459.07,
+   "close": 466.25,
+   "change_pct": -1.4374801817989669,
+   "open_gap_pct": -0.7483352711129987,
+   "afterhours_last": 465.1,
+   "afterhours_pct": -0.2466487935656736
+  },
+  "AVGO": {
+   "prev_close": 393.69,
+   "open": 391.18,
+   "high": 391.845,
+   "low": 385.25,
+   "close": 386.71,
+   "change_pct": -1.7729685793390737,
+   "open_gap_pct": -0.6375574690746455,
+   "afterhours_last": 387.2088,
+   "afterhours_pct": 0.1289855447234478
+  },
+  "MU": {
+   "prev_close": 698.22,
+   "open": 685.67,
+   "high": 698.0,
+   "low": 672.47,
+   "close": 680.21,
+   "change_pct": -2.5794162298415912,
+   "open_gap_pct": -1.797427744836877,
+   "afterhours_last": 675.5,
+   "afterhours_pct": -0.6924332191529103
+  },
+  "TSM": {
+   "prev_close": 341.38,
+   "open": 341.83,
+   "high": 343.0312,
+   "low": 336.67,
+   "close": 339.2,
+   "change_pct": -0.6385845685160207,
+   "open_gap_pct": 0.13181791551934996,
+   "afterhours_last": 338.4,
+   "afterhours_pct": -0.2358490566037763
+  },
+  "SOXX": {
+   "prev_close": 137.82,
+   "open": 136.88,
+   "high": 137.82,
+   "low": 134.345,
+   "close": 135.62,
+   "change_pct": -1.5962850094325853,
+   "open_gap_pct": -0.6820490494848341,
+   "afterhours_last": 135.375,
+   "afterhours_pct": -0.18065182126529855
+  },
+  "QQQ": {
+   "prev_close": 669.63,
+   "open": 668.31,
+   "high": 669.53,
+   "low": 656.97,
+   "close": 662.47,
+   "change_pct": -1.0692471962128303,
+   "open_gap_pct": -0.19712378477667603,
+   "afterhours_last": 661.95,
+   "afterhours_pct": -0.07849412048847038
+  },
+  "SPY": {
+   "prev_close": 729.61,
+   "open": 728.31,
+   "high": 729.1799,
+   "low": 718.71,
+   "close": 723.11,
+   "change_pct": -0.8908869121859619,
+   "open_gap_pct": -0.1781773824372057,
+   "afterhours_last": 722.59,
+   "afterhours_pct": -0.07191160404363961
+  }
+ },
+ "events_today": [],
+ "events_next": [],
+ "bot_pick": null,
+ "bot_stopped": null,
+ "news": [
+  {
+   "time": "2026-12-31T22:32:24Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+   "summary": "Starcloud, a company backed by Nvidia, has secured U.S. Federal Communications Commission (FCC) approval to deploy orbital data centers.",
+   "url": "https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027"
+  },
+  {
+   "time": "2026-12-31T21:31:24Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Securities Class Action Lawsuit Filed Against NVIDIA Corporation",
+   "summary": "A securities class action lawsuit, Cannon v. NVIDIA Corporation et al., was filed on December 31, 2026, alleging that the company made materially false and misleading statements regarding its business practices and executive conduct.",
+   "url": "https://www.reflector.com/news/national/nvda-class-action-notice-bragar-eagel-squire-p-c-announces-the-filing-of-a-class/article_7f087750-34ae-5d51-8656-f7fcd0d46561.html"
+  },
+  {
+   "time": "2026-12-31T13:01:22Z",
+   "symbols": [
+    "NVDA"
+   ],
+   "headline": "Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers",
+   "summary": "Alliance Cloud Services, a subsidiary of Hyperscale Data, Inc., has completed the first installation of NVIDIA B300 servers at its Michigan data center for an existing cloud services customer.",
+   "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-announces-existing-neocloud-customer-has-completed-first-installation-of-nvidia-b300-servers-at-michigan-data-center-302976784.html"
+  },
+  {
+   "time": "2026-12-31T09:31:38Z",
+   "symbols": [
+    "TSM"
+   ],
+   "headline": "TSMC Reports Equipment Shortages Impacting Wafer Production Capacity",
+   "summary": "TSMC leadership has indicated that equipment shortages are currently constraining the company's wafer production capacity at its new Arizona facility.",
+   "url": "https://www.moomoo.com/news/post/1008938597/global-research-daily-digest-1231-goldman-sachs-cooling-ai-investment"
+  }
+ ]
+}
